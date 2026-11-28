@@ -1,0 +1,2474 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>바통 BATON · 세계 지도 위 주제 릴레이</title>
+<meta name="description" content="같은 주제로 세계 친구들이 사진과 글로 바통을 이어받는 곳. 시연(Bobo)이 기획한 글로벌 주제 교류 페이지 — 지금 바로 내 동네 이야기를 올려 보세요.">
+<meta name="theme-color" content="#0E7C7B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="바통 BATON · 세계 지도 위 주제 릴레이">
+<meta property="og:description" content="내 일상이 세계로 이어지는 곳. 사진 한 장과 세 줄로 세계 친구들과 바통을 주고받아요.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230E7C7B'/%3E%3Cpath d='M9 21 L21 11' stroke='%23FBF6EC' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='21' r='3' fill='%23F2B33D'/%3E%3C/svg%3E">
+<style>
+  /* ============ tokens ============ */
+  :root{
+    --cream:#FBF6EC;
+    --cream-2:#F4EDDF;
+    --ink:#1F302D;
+    --ink-2:#49605A;
+    --ink-3:#7C8F89;
+    --paper:#FFFFFF;
+    --line:rgba(31,48,45,.11);
+    --line-strong:rgba(31,48,45,.2);
+    --teal:#0E7C7B;
+    --teal-deep:#0A5F5E;
+    --coral:#E4572E;
+    --mustard:#F2B33D;
+    --violet:#6C5CE7;
+    --topic:#0E7C7B;
+    --topic-soft:#E3F1ED;
+    --shadow:0 22px 45px -28px rgba(20,48,43,.45);
+    --shadow-sm:0 10px 24px -16px rgba(20,48,43,.5);
+    --r-lg:26px;
+    --r-md:18px;
+    --r-sm:12px;
+    --font:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+    --wrap:1160px;
+  }
+
+  /* ============ base ============ */
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:var(--font);
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 620px at 8% -10%, #FCEBCF 0%, rgba(252,235,207,0) 62%),
+      radial-gradient(900px 560px at 96% 2%, #DEF0E9 0%, rgba(222,240,233,0) 58%),
+      radial-gradient(700px 700px at 50% 120%, #F7E6DC 0%, rgba(247,230,220,0) 60%),
+      var(--cream);
+    background-attachment:fixed;
+    line-height:1.6;
+    word-break:keep-all;
+    overflow-x:hidden;
+  }
+  img,svg{max-width:100%}
+  button{font:inherit;color:inherit}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,p{margin:0}
+  ul,ol{margin:0;padding:0;list-style:none}
+  :focus-visible{outline:3px solid rgba(14,124,123,.45);outline-offset:3px;border-radius:8px}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ============ nav ============ */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:saturate(1.4) blur(14px);
+    -webkit-backdrop-filter:saturate(1.4) blur(14px);
+    background:rgba(251,246,236,.78);
+    border-bottom:1px solid rgba(31,48,45,.07);
+  }
+  .nav-in{display:flex;align-items:center;gap:18px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}
+  .brand svg{width:30px;height:30px;flex:none}
+  .brand b{font-size:1.02rem}
+  .brand .sub{font-size:.68rem;font-weight:600;color:var(--ink-3);letter-spacing:0;line-height:1.3}
+  .brand b span{letter-spacing:.2em;font-size:.62em;opacity:.55}
+  .nav-links{display:flex;gap:4px;margin-left:auto}
+  .nav-links a{
+    font-size:.86rem;font-weight:600;color:var(--ink-2);
+    padding:8px 12px;border-radius:999px;transition:.2s;
+  }
+  .nav-links a:hover{background:rgba(14,124,123,.09);color:var(--teal-deep)}
+  .nav-tag{
+    font-size:.7rem;font-weight:800;letter-spacing:.02em;color:var(--teal-deep);
+    background:var(--topic-soft);border:1px solid rgba(14,124,123,.2);
+    padding:6px 10px;border-radius:999px;white-space:nowrap;
+  }
+  @media (max-width:760px){
+    .nav-links{display:none}
+    .nav-in{height:58px}
+    .nav-tag{margin-left:auto;font-size:.66rem}
+  }
+
+  /* ============ hero ============ */
+  .hero{padding-top:clamp(30px,5vw,66px);padding-bottom:clamp(20px,3vw,34px)}
+  .hero-in{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(300px,.82fr);gap:clamp(20px,3vw,40px);align-items:start}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.76rem;font-weight:700;color:var(--teal-deep);
+    background:rgba(255,255,255,.72);border:1px solid rgba(14,124,123,.18);
+    padding:7px 13px;border-radius:999px;margin-bottom:20px;
+  }
+  .eyebrow .pip{width:7px;height:7px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 3px rgba(228,87,46,.16)}
+  h1{
+    font-size:clamp(2.2rem,5.4vw,3.5rem);
+    line-height:1.14;letter-spacing:-.035em;font-weight:800;
+  }
+  h1 .mark{
+    background:linear-gradient(180deg, rgba(242,179,61,0) 58%, rgba(242,179,61,.5) 58%, rgba(242,179,61,.5) 94%, rgba(242,179,61,0) 94%);
+    padding:0 .08em;border-radius:4px;
+  }
+  .lede{margin-top:18px;font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--ink-2);max-width:34em}
+  .lede b{color:var(--ink);font-weight:700;white-space:nowrap}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border:0;border-radius:999px;padding:13px 22px;
+    font-size:.94rem;font-weight:700;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--teal);color:#FDFBF4;box-shadow:0 12px 24px -12px rgba(14,124,123,.75)}
+  .btn-primary:hover{background:var(--teal-deep)}
+  .btn-primary[disabled]{background:#C6D3CE;box-shadow:none;cursor:not-allowed;color:#7C8F89}
+  .btn-ghost{background:rgba(255,255,255,.75);border:1px solid var(--line-strong);color:var(--ink)}
+  .btn-ghost:hover{background:#fff}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;padding-top:22px;border-top:1px dashed rgba(31,48,45,.16)}
+  .hero-stats div{display:flex;flex-direction:column;gap:2px}
+  .hero-stats b{font-size:1.3rem;letter-spacing:-.03em;line-height:1}
+  .hero-stats span{font-size:.76rem;color:var(--ink-3);font-weight:600}
+
+  /* capsule */
+  .capsule{
+    position:relative;background:var(--paper);border:1px solid var(--line);
+    border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow);overflow:hidden;
+  }
+  .capsule::before{
+    content:"";position:absolute;inset:8px;border:1.5px dashed rgba(31,48,45,.14);
+    border-radius:calc(var(--r-lg) - 8px);pointer-events:none;
+  }
+  .cap-top{display:flex;align-items:center;gap:8px;font-size:.74rem;font-weight:800;letter-spacing:.06em;color:var(--coral);text-transform:uppercase}
+  .cap-top .clock{width:16px;height:16px;flex:none}
+  .cap-label{margin-top:14px;font-size:.82rem;font-weight:700;color:var(--ink-3)}
+  .cap-clock{display:flex;align-items:baseline;gap:6px;margin-top:2px}
+  .cap-clock b{font-size:clamp(2rem,4.6vw,2.6rem);letter-spacing:-.04em;line-height:1.1;font-variant-numeric:tabular-nums}
+  .cap-clock span{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+  .cap-when{margin-top:4px;font-size:.74rem;font-weight:600;color:var(--ink-3)}
+  .cap-flags{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;padding-top:14px;border-top:1px dashed rgba(31,48,45,.14);font-size:.72rem;font-weight:600;color:var(--ink-3)}
+  .cap-flags .row{display:inline-flex;align-items:center;gap:4px}
+  .cap-flags b{font-size:.7rem;color:var(--ink-2);margin-left:2px}
+  .cap-q{
+    margin-top:16px;background:var(--cream);border:1px solid rgba(31,48,45,.08);
+    border-radius:14px;padding:13px 15px;
+  }
+  .cap-q small{display:block;font-size:.7rem;font-weight:800;color:var(--teal-deep);letter-spacing:.04em;margin-bottom:3px}
+  .cap-q p{font-size:.95rem;font-weight:700;letter-spacing:-.01em;line-height:1.45}
+  .cap-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+  .cap-people{font-size:.76rem;color:var(--ink-3);font-weight:600}
+  .cap-people b{color:var(--ink);font-weight:800}
+  .cap-btn{
+    border:1px solid rgba(14,124,123,.25);background:rgba(14,124,123,.07);
+    color:var(--teal-deep);font-size:.8rem;font-weight:800;border-radius:999px;
+    padding:9px 14px;cursor:pointer;transition:.2s;white-space:nowrap;
+  }
+  .cap-btn:hover{background:rgba(14,124,123,.14)}
+
+  /* relay ribbon */
+  .ribbon{
+    display:flex;align-items:center;gap:10px;overflow-x:auto;scrollbar-width:none;
+    margin-top:clamp(22px,4vw,38px);padding:12px 2px;border-top:1px dashed rgba(31,48,45,.14);
+    border-bottom:1px dashed rgba(31,48,45,.14);font-size:.82rem;font-weight:700;color:var(--ink-2);
+  }
+  .ribbon::-webkit-scrollbar{display:none}
+  .ribbon .stop{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+  .ribbon .arrow{color:var(--ink-3);font-weight:400;letter-spacing:2px}
+  .flag{width:20px;height:13.3px;border-radius:2.5px;display:inline-block;flex:none;box-shadow:0 0 0 1px rgba(20,40,36,.12);vertical-align:-1px;background:#fff}
+  .flag-sm{width:17px;height:11.3px}
+  .flag-lg{width:26px;height:17.3px;border-radius:3px}
+
+  /* ============ section head ============ */
+  section{scroll-margin-top:80px}
+  .sec{padding-top:clamp(34px,5.5vw,68px)}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+  .sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.035em;line-height:1.2}
+  .sec-head p{margin-top:8px;color:var(--ink-2);font-size:.95rem;max-width:42em}
+  .sec-num{
+    font-size:.72rem;font-weight:800;letter-spacing:.16em;color:var(--ink-3);
+    display:block;margin-bottom:8px;
+  }
+
+  /* ============ tabs ============ */
+  .tabs{
+    display:inline-flex;gap:4px;padding:5px;border-radius:999px;
+    background:rgba(255,255,255,.78);border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+  }
+  .tab{
+    border:0;background:transparent;cursor:pointer;
+    padding:10px 16px;border-radius:999px;font-size:.86rem;font-weight:700;color:var(--ink-2);
+    display:inline-flex;align-items:center;gap:7px;transition:.2s;white-space:nowrap;
+  }
+  .tab .em{font-size:1rem;line-height:1}
+  .tab .kr{font-size:.74rem;font-weight:600;color:var(--ink-3)}
+  .tab:hover{background:rgba(31,48,45,.05)}
+  .tab[aria-selected="true"]{background:var(--topic);color:#fff;box-shadow:0 8px 16px -10px rgba(0,0,0,.55)}
+  .tab[aria-selected="true"] .kr{color:rgba(255,255,255,.72)}
+  .tabs-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+  @media (max-width:620px){
+    .tabs{padding:4px;gap:2px;max-width:100%}
+    .tab{padding:9px 12px;font-size:.82rem}
+    .tab .kr{display:none}
+    .tab .em{font-size:.95rem}
+  }
+  @media (max-width:390px){
+    .tab{padding:8px 10px;font-size:.78rem}
+  }
+  .tabs-note{font-size:.78rem;color:var(--ink-3);font-weight:600}
+
+  /* ============ playground ============ */
+  .playground{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(310px,1fr);gap:18px;align-items:start}
+  .map-card{
+    position:relative;border-radius:var(--r-lg);overflow:hidden;
+    border:1px solid rgba(14,124,123,.16);box-shadow:var(--shadow);
+    background:#E9F3EE;
+  }
+  .map-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:16px 18px 4px}
+  .map-q{font-size:.84rem;font-weight:600;color:var(--ink-2);line-height:1.5}
+  .map-q b{display:block;font-size:.96rem;color:var(--ink);font-weight:800;letter-spacing:-.01em;margin-top:3px}
+  .map-q .tagline{display:inline-flex;align-items:center;gap:6px;font-size:.7rem;font-weight:800;letter-spacing:.08em;color:var(--teal-deep);text-transform:uppercase}
+  .map-count{
+    flex:none;text-align:right;font-size:.72rem;font-weight:700;color:var(--ink-3);line-height:1.5;
+  }
+  .map-count b{display:block;font-size:1.1rem;color:var(--ink);font-weight:800;letter-spacing:-.02em}
+  #worldmap{display:block;width:100%;height:auto;touch-action:manipulation}
+  .land{fill:#C6DED1;stroke:#A6C9B6;stroke-width:.7;stroke-linejoin:round}
+    .relay-line{fill:none;stroke:var(--topic);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:6 8;opacity:.9;animation:dash 7s linear infinite}
+  .relay-glow{fill:none;stroke:var(--topic);stroke-width:8;stroke-linecap:round;opacity:.1}
+  @keyframes dash{to{stroke-dashoffset:-140}}
+  .pin{cursor:pointer}
+  .pin-inner{transition:transform .22s ease;transform:scale(var(--ps,1))}
+  .pin:hover .pin-inner,.pin.is-active .pin-inner{transform:scale(calc(var(--ps,1) * 1.12))}
+  @media (max-width:640px){ .pin{--ps:1.3} }
+  .pin-body{fill:#FFFDF7;stroke:var(--topic);stroke-width:2.2}
+  .pin.is-mine .pin-body{stroke:var(--coral)}
+  .pin.is-mine .pin-ring{stroke:var(--coral)}
+  .pin.is-mine .pin-no-bg{fill:var(--coral)}
+  .pin-ring{fill:none;stroke:var(--topic);stroke-width:1.3;opacity:0}
+  .pin.is-active .pin-ring{animation:ring 2.4s ease-out infinite}
+  @keyframes ring{
+    0%{opacity:.55;transform:scale(1)}
+    70%{opacity:0;transform:scale(2.1)}
+    100%{opacity:0;transform:scale(2.1)}
+  }
+  .pin-flag{font-size:11px;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+  .pin-no{font-size:8.4px;font-weight:800;fill:#fff;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+  .pin-no-bg{fill:var(--topic);stroke:#FFFDF7;stroke-width:1.1}
+  .pin-label{
+    font-family:var(--font);font-size:12.5px;font-weight:800;fill:#16352E;
+    paint-order:stroke;stroke:#F3FAF6;stroke-width:3.4;stroke-linejoin:round;
+    pointer-events:none;letter-spacing:.01em;
+  }
+  .map-legend{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    padding:8px 18px 14px;font-size:.74rem;color:var(--ink-2);font-weight:600;
+  }
+  .map-legend .hint{display:inline-flex;align-items:center;gap:6px}
+  .map-legend .k{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--topic);box-shadow:0 0 0 3px rgba(14,124,123,.14)}
+  .map-legend .me{color:var(--ink-3)}
+  @media (max-width:560px){
+    .pin-label{display:none}
+    .map-head{flex-wrap:wrap;padding-bottom:2px}
+    .map-count{margin-left:auto;text-align:right}
+    .map-count b{display:inline;font-size:1rem;margin-right:1px}
+    .map-legend{font-size:.7rem}
+  }
+  @media (max-width:640px){
+    .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 10px}
+    .hero-stats b{font-size:1.15rem}
+  }
+
+  /* relay card */
+  .panel{display:flex;flex-direction:column;gap:12px}
+  .relay-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);
+    padding:20px;box-shadow:var(--shadow);position:relative;min-height:100%;
+  }
+  .rc-head{display:flex;align-items:center;gap:11px}
+  .rc-no{
+    flex:none;width:34px;height:34px;border-radius:50%;background:var(--topic);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:800;
+    box-shadow:0 8px 16px -10px rgba(14,124,123,.9);
+  }
+  .rc-flag{font-size:1.5rem;line-height:1;display:flex;align-items:center}
+  .rc-who{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+  .rc-who b{font-size:1rem;letter-spacing:-.01em}
+  .rc-who span{font-size:.76rem;color:var(--ink-3);font-weight:600}
+  .rc-topic{
+    margin-left:auto;font-size:.68rem;font-weight:800;letter-spacing:.04em;
+    background:var(--topic-soft);color:var(--teal-deep);padding:5px 9px;border-radius:999px;white-space:nowrap;
+  }
+  .rc-mine{background:rgba(228,87,46,.12);color:#B23E1C}
+  .rc-en{
+    margin-top:16px;font-size:1.02rem;line-height:1.72;color:var(--ink);
+    letter-spacing:-.006em;
+  }
+  .rc-en::first-letter{font-weight:800}
+  .rc-toggle{
+    margin-top:14px;border:1px solid var(--line-strong);background:#FFFDF8;
+    border-radius:999px;padding:8px 14px;font-size:.79rem;font-weight:700;color:var(--teal-deep);
+    cursor:pointer;transition:.2s;
+  }
+  .rc-toggle:hover{background:var(--topic-soft)}
+  .rc-ko{
+    margin-top:12px;background:var(--cream);border-left:3px solid var(--topic);
+    border-radius:0 12px 12px 0;padding:12px 14px;font-size:.9rem;line-height:1.7;color:var(--ink-2);
+  }
+  .rc-ko[hidden]{display:none}
+  .rc-hint{
+    position:relative;margin-top:16px;background:#FEF4DF;border:1px solid rgba(242,179,61,.42);
+    border-radius:16px;padding:12px 14px;
+  }
+  .rc-hint::before{
+    content:"";position:absolute;left:22px;top:-7px;width:12px;height:12px;
+    background:#FEF4DF;border-left:1px solid rgba(242,179,61,.42);border-top:1px solid rgba(242,179,61,.42);
+    transform:rotate(45deg);
+  }
+  .rc-hint b{display:flex;align-items:center;gap:6px;font-size:.72rem;font-weight:800;color:#8A5C00;letter-spacing:.02em}
+  .rc-hint p{margin-top:5px;font-size:.85rem;line-height:1.62;color:#6C4A08}
+  .rc-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;padding-top:14px;border-top:1px dashed rgba(31,48,45,.14);flex-wrap:wrap}
+  .rc-pass{font-size:.76rem;color:var(--ink-3);font-weight:600}
+  .rc-pass b{color:var(--ink);font-weight:800}
+  .rc-next{
+    border:0;background:transparent;color:var(--teal-deep);font-size:.8rem;font-weight:800;
+    cursor:pointer;padding:6px 2px;
+  }
+  .rc-next:hover{text-decoration:underline}
+
+  /* feed */
+  .feed{margin-top:16px}
+  .feed-head{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+  .feed-head h3{font-size:.86rem;font-weight:800;letter-spacing:-.01em}
+  .feed-head span{font-size:.76rem;color:var(--ink-3);font-weight:600}
+  .feed-track{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent 100%)}
+  .feed-track::-webkit-scrollbar{height:6px}
+  .feed-track::-webkit-scrollbar-thumb{background:rgba(31,48,45,.16);border-radius:99px}
+  .feed-item{
+    flex:0 0 auto;width:210px;text-align:left;background:rgba(255,255,255,.86);
+    border:1px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;
+    scroll-snap-align:start;transition:.18s;display:flex;flex-direction:column;gap:5px;
+  }
+  .feed-item:hover{background:#fff;transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+  .feed-item.is-active{border-color:var(--topic);background:#fff;box-shadow:0 0 0 2px rgba(14,124,123,.14)}
+  .fi-top{display:flex;align-items:center;gap:7px;font-size:.76rem;color:var(--ink-3);font-weight:700}
+  .fi-top .no{width:19px;height:19px;border-radius:50%;background:var(--cream-2);display:inline-flex;align-items:center;justify-content:center;font-size:.68rem;color:var(--ink-2)}
+  .fi-who{font-size:.88rem;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+  .fi-snip{font-size:.78rem;color:var(--ink-2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+  @media (max-width:980px){
+    .hero-in{grid-template-columns:1fr}
+    .playground{grid-template-columns:1fr}
+  }
+
+  /* ============ compose ============ */
+  .compose{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;align-items:stretch}
+  .compose-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow)}
+  .steps{display:flex;flex-direction:column;gap:20px}
+  .step{display:grid;grid-template-columns:26px 1fr;gap:12px}
+  .step-no{
+    width:26px;height:26px;border-radius:50%;background:var(--cream-2);color:var(--ink-2);
+    display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:800;margin-top:2px;
+  }
+  .step-label{font-size:.82rem;font-weight:800;color:var(--ink-2);letter-spacing:.01em;display:block;margin-bottom:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{
+    border:1px solid var(--line-strong);background:#FFFDF8;border-radius:999px;
+    padding:8px 13px;font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .chip:hover{border-color:var(--tone,var(--teal));color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--tone,var(--teal));border-color:var(--tone,var(--teal));color:#fff}
+  .select{
+    width:100%;appearance:none;-webkit-appearance:none;
+    border:1px solid var(--line-strong);border-radius:12px;background:#FFFDF8;
+    padding:11px 38px 11px 13px;font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2349605A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 14px center;cursor:pointer;
+  }
+  .select:focus{outline:3px solid rgba(14,124,123,.25);border-color:var(--teal)}
+  textarea{
+    width:100%;min-height:118px;resize:vertical;border:1px solid var(--line-strong);
+    border-radius:14px;background:#FFFDF8;padding:13px 14px;font:inherit;font-size:.94rem;
+    line-height:1.65;color:var(--ink);
+  }
+  textarea:focus{outline:3px solid rgba(14,124,123,.25);border-color:var(--teal)}
+  textarea::placeholder{color:var(--ink-3)}
+  .ta-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:7px;font-size:.74rem;color:var(--ink-3);font-weight:600}
+  .ta-meta b{font-variant-numeric:tabular-nums;color:var(--ink-2)}
+  .week-badge{
+    display:none;align-items:center;gap:7px;margin-bottom:9px;
+    font-size:.74rem;font-weight:700;color:#8A5C00;background:#FEF4DF;
+    border:1px solid rgba(242,179,61,.4);border-radius:10px;padding:7px 10px;
+  }
+  .week-badge.on{display:inline-flex}
+  .examples{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:9px}
+  .ex-label{font-size:.72rem;font-weight:700;color:var(--ink-3);margin-right:2px}
+  .ex{
+    border:1px dashed rgba(31,48,45,.28);background:#FFFDF8;border-radius:999px;
+    padding:5px 11px;font-size:.76rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.16s;
+  }
+  .ex:hover{border-style:solid;border-color:var(--teal);color:var(--teal-deep);background:#fff}
+  .compose-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .compose-note{font-size:.72rem;color:var(--ink-3);line-height:1.5;max-width:22em}
+
+  .preview{
+    background:linear-gradient(160deg,#123C36 0%,#0C2F2B 100%);
+    color:#F6EFDF;border-radius:var(--r-lg);padding:22px;
+    display:flex;flex-direction:column;box-shadow:0 26px 50px -30px rgba(12,47,43,.85);
+    position:relative;overflow:hidden;
+  }
+  .preview::after{
+    content:"";position:absolute;right:-60px;bottom:-70px;width:240px;height:240px;border-radius:50%;
+    background:radial-gradient(circle,rgba(242,179,61,.18),rgba(242,179,61,0) 70%);
+  }
+  .pv-head{display:flex;align-items:center;gap:9px;font-size:.76rem;font-weight:800;letter-spacing:.06em;color:#F2B33D;text-transform:uppercase}
+  .pv-pill{
+    margin-left:auto;font-size:.66rem;font-weight:700;letter-spacing:0;text-transform:none;
+    color:rgba(246,239,223,.75);border:1px solid rgba(246,239,223,.25);border-radius:999px;padding:3px 9px;
+  }
+  .pv-en{
+    margin-top:16px;font-size:1.1rem;line-height:1.65;letter-spacing:-.01em;min-height:3em;
+    font-weight:600;color:#FFFCF4;
+  }
+  .pv-en.empty{color:rgba(246,239,223,.45);font-weight:500;font-style:italic}
+  .pv-ko{
+    margin-top:12px;padding-top:12px;border-top:1px dashed rgba(246,239,223,.22);
+    font-size:.82rem;color:rgba(246,239,223,.66);line-height:1.6;min-height:1.6em;
+  }
+  .pv-note{margin-top:auto;padding-top:16px;font-size:.7rem;color:rgba(246,239,223,.5);line-height:1.5}
+  .pv-hint{
+    margin-top:16px;background:rgba(246,239,223,.09);border:1px solid rgba(246,239,223,.16);
+    border-radius:14px;padding:11px 13px;font-size:.8rem;line-height:1.6;color:#F7E7C4;
+  }
+  .pv-hint b{display:block;font-size:.68rem;letter-spacing:.06em;color:#F2B33D;margin-bottom:4px}
+  .pv-flow{display:flex;align-items:stretch;gap:6px;margin-top:14px;padding-top:14px;border-top:1px dashed rgba(246,239,223,.18)}
+  .pv-step{flex:1;text-align:center;border:1px solid rgba(246,239,223,.14);border-radius:12px;padding:8px 4px;background:rgba(246,239,223,.04)}
+  .pv-step span{display:block;font-size:.62rem;font-weight:800;color:#F2B33D;letter-spacing:.06em}
+  .pv-step b{display:block;font-size:.76rem;margin-top:2px;color:#FFF9EA}
+  .pv-step em{display:block;font-size:.64rem;font-style:normal;color:rgba(246,239,223,.55);margin-top:1px;line-height:1.35}
+  .pv-arrow{display:flex;align-items:center;color:rgba(246,239,223,.4);font-size:.8rem}
+  .pv-warn{
+    margin-top:10px;font-size:.72rem;color:#F6C06A;display:none;
+  }
+  .pv-warn.on{display:block}
+  @media (max-width:980px){
+    .compose{grid-template-columns:1fr}
+  }
+
+  /* ============ atlas ============ */
+  .atlas-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3vw,28px);box-shadow:var(--shadow)}
+  .atlas-top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .atlas-top h2{font-size:clamp(1.3rem,2.4vw,1.6rem);letter-spacing:-.03em}
+  .atlas-top p{margin-top:6px;font-size:.86rem;color:var(--ink-2)}
+  .atlas-count{text-align:right;line-height:1}
+  .atlas-count b{font-size:2rem;letter-spacing:-.04em}
+  .atlas-count span{font-size:.9rem;color:var(--ink-3);font-weight:700}
+  .atlas-count em{display:block;font-size:.72rem;color:var(--ink-3);font-style:normal;margin-top:4px;font-weight:600}
+  .bar{height:10px;border-radius:99px;background:var(--cream-2);overflow:hidden;margin:16px 0 20px;position:relative}
+  .bar span{
+    display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--teal),#37A391);
+    transition:width .7s cubic-bezier(.2,.8,.2,1);
+  }
+  .stamps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+  .stamp{
+    border-radius:16px;border:1px solid var(--line);background:#FFFDF8;
+    padding:12px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;
+    position:relative;transition:.25s;
+  }
+  .stamp .flag{width:26px;height:17.3px;border-radius:3px}
+  .stamp .stamp-plus{font-size:1.1rem;line-height:1.35;color:var(--ink-3);font-weight:700}
+  .stamp .nm{font-size:.7rem;font-weight:700;color:var(--ink-2);line-height:1.3}
+  .stamp .tick{position:absolute;top:6px;right:7px;font-size:.6rem;color:var(--teal);font-weight:800}
+  .stamp.empty{border-style:dashed;background:transparent;opacity:.55}
+  .stamp.empty .stamp-plus{color:var(--ink-3)}
+  .stamp.empty .nm{color:var(--ink-3);font-weight:600}
+  .stamp.mine{border-color:rgba(228,87,46,.4);background:#FFF6F1;animation:pop .5s ease}
+  .stamp.mine .tick{color:var(--coral)}
+  @keyframes pop{0%{transform:scale(.86);opacity:0}60%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+  .atlas-note{margin-top:14px;font-size:.76rem;color:var(--ink-3)}
+  @media (max-width:720px){.stamps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  @media (max-width:420px){.stamps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+  /* ============ why ============ */
+  .why-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:start}
+  .cmp{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
+  .cmp-row{display:grid;grid-template-columns:1fr 44px 1fr;align-items:stretch;border-top:1px solid var(--line)}
+  .cmp-row:first-child{border-top:0}
+  .cmp-cell{padding:16px 18px;font-size:.86rem;line-height:1.55}
+  .cmp-cell.old{color:var(--ink-3)}
+  .cmp-cell.old b{display:block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#B0BDB7;margin-bottom:4px}
+  .cmp-cell.new{color:var(--ink);background:rgba(14,124,123,.045);font-weight:600}
+  .cmp-cell.new b{display:block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+  .cmp-vs{display:flex;align-items:center;justify-content:center;color:var(--ink-3);font-size:.72rem;font-weight:800;background:rgba(31,48,45,.03)}
+  .devices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .device{
+    background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:18px;padding:16px;
+    box-shadow:var(--shadow-sm);
+  }
+  .device .ic{font-size:1.2rem;line-height:1}
+  .device h4{margin:8px 0 4px;font-size:.88rem;font-weight:800;letter-spacing:-.01em}
+  .device p{font-size:.78rem;color:var(--ink-2);line-height:1.55}
+  @media (max-width:900px){
+    .why-grid{grid-template-columns:1fr}
+    .cmp-row{grid-template-columns:1fr}
+    .cmp-vs{padding:2px 0;font-size:.66rem;letter-spacing:.1em}
+    .cmp-cell.old{padding-bottom:8px}
+    .cmp-cell.new{padding-top:8px}
+  }
+
+  /* ============ footer ============ */
+  footer{margin-top:clamp(44px,7vw,86px);background:#162926;color:#E9E3D3;padding:clamp(28px,4vw,44px) 0 26px}
+  .foot-in{display:flex;gap:26px;justify-content:space-between;flex-wrap:wrap;align-items:flex-start}
+  .foot-brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+  .foot-brand svg{width:28px;height:28px}
+  .foot-note{font-size:.78rem;color:rgba(233,227,211,.62);line-height:1.7;max-width:46em;margin-top:12px}
+  .foot-fine{font-size:.72rem;color:rgba(233,227,211,.42);line-height:1.7;margin-top:18px;padding-top:16px;border-top:1px solid rgba(233,227,211,.14)}
+  .foot-tags{display:flex;gap:6px;flex-wrap:wrap}
+  .foot-tags span{font-size:.7rem;font-weight:700;color:rgba(233,227,211,.7);border:1px solid rgba(233,227,211,.22);border-radius:999px;padding:5px 10px;white-space:nowrap}
+
+  /* ============ toast ============ */
+  .toast{
+    position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);
+    background:#162926;color:#FFF9EC;padding:12px 20px;border-radius:999px;
+    box-shadow:0 18px 36px -18px rgba(0,0,0,.7);font-size:.86rem;font-weight:700;z-index:99;
+    transition:transform .4s cubic-bezier(.2,.9,.2,1),opacity .3s;opacity:0;max-width:calc(100vw - 32px);text-align:center;
+  }
+  .toast.on{transform:translate(-50%,0);opacity:1}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  }
+  /* ============ real-service additions ============ */
+  [hidden]{display:none !important}
+  .nav-actions{display:flex;align-items:center;gap:8px}
+  .nav-share{
+    border:1px solid rgba(14,124,123,.28);background:rgba(255,255,255,.72);
+    border-radius:999px;padding:8px 14px;font-size:.8rem;font-weight:800;color:var(--teal-deep);
+    cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:.18s;
+  }
+  .nav-share:hover{background:#fff;box-shadow:var(--shadow-sm);transform:translateY(-1px)}
+  @media (max-width:760px){
+    .nav-actions{margin-left:auto}
+    .nav-share{padding:7px 11px;font-size:.74rem}
+  }
+
+  .svc-note{
+    display:none;align-items:flex-start;gap:9px;margin:0 auto 16px;
+    max-width:var(--wrap);padding:10px 14px;border-radius:14px;
+    background:#FEF4DF;border:1px solid rgba(242,179,61,.42);
+    font-size:.78rem;line-height:1.55;color:#7A5510;font-weight:600;
+  }
+  .svc-note.on{display:flex}
+  .svc-note b{font-weight:800}
+  .svc-note .x{margin-left:auto;border:0;background:transparent;cursor:pointer;color:#8A5C00;font-weight:800;font-size:.9rem;padding:0 2px}
+
+  .map-note{
+    display:flex;align-items:flex-start;gap:8px;margin:0 18px 8px;padding:9px 12px;border-radius:12px;
+    background:#FEF4DF;border:1px solid rgba(242,179,61,.34);
+    font-size:.73rem;line-height:1.5;color:#7A5510;font-weight:600;
+  }
+  .map-tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:0 18px 4px}
+  .switch{display:inline-flex;align-items:center;gap:7px;font-size:.74rem;font-weight:700;color:var(--ink-2);cursor:pointer;user-select:none}
+  .switch input{width:16px;height:16px;accent-color:var(--teal);cursor:pointer}
+  .map-tools .live{font-size:.72rem;font-weight:800;color:var(--teal-deep);display:inline-flex;align-items:center;gap:6px}
+  .map-tools .live .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(14,124,123,.16)}
+
+  /* pins */
+  .pin.is-demo .pin-body{fill:#F4F7F4;stroke:rgba(14,124,123,.42);stroke-width:1.7}
+  .pin.is-demo .pin-ring{stroke:rgba(14,124,123,.5);stroke-dasharray:2.6 3}
+  .pin.is-demo .pin-label{fill:#63776F;font-weight:700}
+  .pin.has-photo .pin-no-bg{fill:var(--coral)}
+
+  /* relay card */
+  .rc-photo{margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--cream-2)}
+  .rc-photo img{display:block;width:100%;max-height:430px;object-fit:cover}
+  .rc-when{margin-top:3px;font-size:.7rem;color:var(--ink-3);font-weight:600}
+  .rc-badge{
+    display:inline-flex;align-items:center;gap:4px;font-size:.64rem;font-weight:800;letter-spacing:.02em;
+    background:#FEF4DF;color:#8A5C00;border:1px solid rgba(242,179,61,.4);border-radius:999px;padding:3px 8px;
+  }
+  .rc-tagrow{display:flex;align-items:center;gap:6px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  .rc-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .btn-mini{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);background:#FFFDF8;
+    border-radius:999px;padding:8px 13px;font-size:.78rem;font-weight:700;color:var(--teal-deep);cursor:pointer;transition:.18s;
+  }
+  .btn-mini:hover{background:var(--topic-soft);border-color:rgba(14,124,123,.35)}
+  .btn-mini.solid{background:var(--topic);border-color:var(--topic);color:#fff}
+  .btn-mini.solid:hover{filter:brightness(1.06);background:var(--topic)}
+  .rc-empty{padding:26px;text-align:center;color:var(--ink-3);font-size:.88rem;line-height:1.7}
+
+  /* feed */
+  .fi-demo{font-size:.6rem;font-weight:800;color:#8A5C00;background:#FEF4DF;border-radius:999px;padding:1px 6px;letter-spacing:.02em}
+  .feed-item .fi-thumb{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:2px;display:block;background:var(--cream-2)}
+
+  /* compose fields */
+  .field-row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:10px}
+  @media (max-width:520px){.field-row{grid-template-columns:1fr}}
+  .input{
+    width:100%;border:1px solid var(--line-strong);border-radius:12px;background:#FFFDF8;
+    padding:11px 13px;font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);
+  }
+  .input:focus{outline:3px solid rgba(14,124,123,.25);border-color:var(--teal)}
+  .input::placeholder{font-weight:500;color:var(--ink-3)}
+  .photo-box{
+    border:1.5px dashed rgba(31,48,45,.26);border-radius:14px;background:#FFFDF8;
+    padding:13px 14px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:.16s;text-align:left;
+    width:100%;font:inherit;
+  }
+  .photo-box:hover,.photo-box.drag{border-color:var(--teal);background:#fff;box-shadow:var(--shadow-sm)}
+  .photo-box .ic{font-size:1.25rem;line-height:1}
+  .photo-box .tx{display:flex;flex-direction:column;line-height:1.4}
+  .photo-box .tx b{font-size:.84rem;font-weight:800;color:var(--ink)}
+  .photo-box .tx span{font-size:.72rem;color:var(--ink-3);font-weight:600}
+  .photo-prev{display:none;position:relative;margin-top:10px}
+  .photo-prev.on{display:block}
+  .photo-prev img{display:block;width:100%;max-height:230px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+  .photo-clear{
+    position:absolute;top:8px;right:8px;border:0;border-radius:999px;background:rgba(22,41,38,.78);
+    color:#fff;font-size:.72rem;font-weight:800;padding:6px 10px;cursor:pointer;
+  }
+  .photo-meta{margin-top:6px;font-size:.7rem;color:var(--ink-3);font-weight:600}
+  .lang-hint{font-size:.72rem;color:var(--ink-3);font-weight:600;margin-top:7px;line-height:1.5}
+  .lang-hint b{color:var(--teal-deep)}
+
+  .pv-pill.live{color:#B7F0D8;border-color:rgba(183,240,216,.4)}
+
+  /* atlas */
+  .stamp.demo{opacity:.6;border-style:dashed;background:transparent}
+  .stamp.demo .nm{color:var(--ink-3);font-weight:600}
+  .stamp.demo .tick{color:var(--ink-3)}
+  .atlas-legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:.72rem;color:var(--ink-3);font-weight:600}
+  .atlas-legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+  .atlas-legend .k1{background:var(--teal)}
+  .atlas-legend .k2{background:#C3D2CB}
+
+  /* 국기 대체 표시 (스프라이트에 없는 나라) */
+  .cc-badge{
+    display:inline-flex;align-items:center;justify-content:center;height:16px;min-width:24px;padding:0 5px;
+    border-radius:4px;background:var(--topic-soft);color:var(--teal-deep);
+    font-size:.58rem;font-weight:800;letter-spacing:.04em;line-height:1;
+    border:1px solid rgba(14,124,123,.22);font-family:var(--font);vertical-align:middle;
+  }
+  .cc-badge.flag-sm{height:12px;min-width:18px;font-size:.48rem;padding:0 3px}
+  .cc-badge.flag-lg{height:20px;min-width:30px;font-size:.72rem;padding:0 6px}
+  .stamp .cc-badge{width:26px;height:17.3px;padding:0;font-size:.6rem}
+  .pin .cc-badge{display:none}
+
+  /* skeleton */
+  .skel{height:14px;border-radius:8px;background:linear-gradient(90deg,#EDE6D8,#F7F2E8,#EDE6D8);background-size:200% 100%;animation:sh 1.4s linear infinite}
+  @keyframes sh{to{background-position:-200% 0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden">
+  <symbol id="f-kr" viewBox="0 0 24 16">
+    <rect width="24" height="16" fill="#FFFFFF"/>
+    <circle cx="12" cy="8" r="4.5" fill="#CD2E3A"/>
+    <path d="M7.5 8a4.5 4.5 0 0 0 9 0 2.25 2.25 0 0 0-4.5 0 2.25 2.25 0 0 1-4.5 0z" fill="#0047A0"/>
+  </symbol>
+  <symbol id="f-ca" viewBox="0 0 24 16">
+    <rect width="24" height="16" fill="#FFFFFF"/>
+    <rect width="6" height="16" fill="#D52B1E"/>
+    <rect x="18" width="6" height="16" fill="#D52B1E"/>
+    <path d="M12 3l.8 2.4 2.3-.7-1 2.1 2.1.3-1.7 1.5 1.3 2-2.4-.6.2 2.3-1.6-1.6-1.6 1.6.2-2.3-2.4.6 1.3-2-1.7-1.5 2.1-.3-1-2.1 2.3.7z" fill="#D52B1E"/>
+  </symbol>
+  <symbol id="f-de" viewBox="0 0 24 16">
+    <rect width="24" height="5.34" fill="#151515"/>
+    <rect y="5.34" width="24" height="5.33" fill="#DD0000"/>
+    <rect y="10.67" width="24" height="5.33" fill="#FFCE00"/>
+  </symbol>
+  <symbol id="f-jp" viewBox="0 0 24 16">
+    <rect width="24" height="16" fill="#FFFFFF"/>
+    <circle cx="12" cy="8" r="4.2" fill="#BC002D"/>
+  </symbol>
+  <symbol id="f-gb" viewBox="0 0 24 16">
+    <rect width="24" height="16" fill="#012169"/>
+    <path d="M0 0 24 16M24 0 0 16" stroke="#FFFFFF" stroke-width="3.4"/>
+    <path d="M0 0 24 16M24 0 0 16" stroke="#C8102E" stroke-width="1.7"/>
+    <path d="M12 0V16M0 8H24" stroke="#FFFFFF" stroke-width="5.2"/>
+    <path d="M12 0V16M0 8H24" stroke="#C8102E" stroke-width="2.8"/>
+  </symbol>
+  <symbol id="f-ke" viewBox="0 0 24 16">
+    <rect width="24" height="16" fill="#0B0B0B"/>
+    <rect y="5.6" width="24" height="4.8" fill="#BB0000"/>
+    <rect y="10.4" width="24" height="5.6" fill="#006600"/>
+    <rect y="5.1" width="24" height="0.5" fill="#FFFFFF"/>
+    <rect y="10.4" width="24" height="0.5" fill="#FFFFFF"/>
+    <ellipse cx="12" cy="8" rx="3" ry="4.2" fill="#0B0B0B" stroke="#FFFFFF" stroke-width=".8"/>
+  </symbol>
+  <symbol id="f-br" viewBox="0 0 24 16">
+    <rect width="24" height="16" fill="#009B3A"/>
+    <path d="M12 2.2 21.4 8 12 13.8 2.6 8z" fill="#FEDF00"/>
+    <circle cx="12" cy="8" r="3.2" fill="#002776"/>
+    <path d="M9.1 6.5c1.7-.7 4.7-.5 5.8.9" stroke="#FFFFFF" stroke-width=".9" fill="none"/>
+  </symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="바통 BATON 홈">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0E7C7B"/><path d="M9.5 22.5 L21.5 10.5" stroke="#FBF6EC" stroke-width="3.4" stroke-linecap="round"/><circle cx="22.6" cy="21.4" r="3.1" fill="#F2B33D"/></svg>
+      <span style="display:flex;flex-direction:column">
+        <b>바통 <span style="font-size:.62em;letter-spacing:.18em;opacity:.6">BATON</span></b>
+        <span class="sub">세계 지도 위 주제 릴레이</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="페이지 안내">
+      <a href="#map">지도</a>
+      <a href="#compose">내 차례</a>
+      <a href="#atlas">지구촌 도감</a>
+      <a href="#why">왜 다를까</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="nav-share" type="button" id="navShare" title="이 페이지 주소를 복사해 친구에게 보내세요">
+        <span aria-hidden="true">🔗</span> 친구에게 공유
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="svc-note" id="svcNote">
+    <span aria-hidden="true">🛠️</span>
+    <span id="svcNoteText"></span>
+    <button class="x" type="button" id="svcNoteClose" aria-label="안내 닫기">✕</button>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="hero-in">
+      <div>
+        <span class="eyebrow"><i class="pip"></i> 2026 코리아헤럴드 영어스피치 · 시연(Bobo)의 아이디어</span>
+        <h1 id="hero-title">좋아요를 기다리지 말고,<br><span class="mark">바통을 넘겨요.</span></h1>
+        <p class="lede">
+          인스타는 내 사진을 자랑하는 곳, <b>바통</b>은 내 일상이 세계로 이어지는 곳이에요.
+          <b>#비버</b> · <b>#AI실험</b> · <b>#우리동네일상</b> 같은 주제방에서 내가 사진 한 장과 세 줄을 올리면,
+          지구 반대편 친구가 자기 동네 버전으로 다음 장을 이어 씁니다. 그 선이 세계 지도 위에 그려져요.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#map">지도에서 릴레이 보기</a>
+          <a class="btn btn-ghost" href="#compose">내 차례 써보기</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt class="sr">참여 나라</dt><dd style="margin:0"><b id="statCountries">0</b> <span>개국 친구</span></dd></div>
+          <div><dt class="sr">올라온 카드</dt><dd style="margin:0"><b id="statPosts">0</b> <span>장 이어짐</span></dd></div>
+          <div><dt class="sr">주제방</dt><dd style="margin:0"><b>3</b> <span>개 주제방</span></dd></div>
+          <div><dt class="sr">타임캡슐</dt><dd style="margin:0"><b>주 1회</b> <span>금요일에 열림</span></dd></div>
+        </dl>
+      </div>
+
+      <aside class="capsule" aria-labelledby="cap-title">
+        <div class="cap-top">
+          <svg class="clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6" stroke-linecap="round"/></svg>
+          <span id="cap-title">이번 주 타임캡슐</span>
+        </div>
+        <p class="cap-label">열리기까지</p>
+        <div class="cap-clock"><b id="capDays">6</b><span>일</span><span id="capClock" style="font-variant-numeric:tabular-nums">12:00:00</span></div>
+        <p class="cap-when">매주 금요일 21:00에 열려요</p>
+        <div class="cap-q">
+          <small id="capTopicLabel">#Beaver · 이번 주 질문</small>
+          <p id="capQuestion">네 동네에 비버가 온다면, 어디에 댐을 지을까?</p>
+        </div>
+        <div class="cap-foot">
+          <span class="cap-people">지금 <b id="capPeople">0</b>명이 넣었어요</span>
+          <button class="cap-btn" id="capJoin" type="button">이 질문으로 쓰기</button>
+        </div>
+        <div class="cap-flags" id="capFlags" hidden>
+          <span>이번 주 함께한 친구</span>
+          <span class="row" id="capFlagsRow"></span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="ribbon" id="ribbon" aria-hidden="true"></div>
+  </section>
+
+  <!-- ================= MAP ================= -->
+  <section class="wrap sec" id="map" aria-labelledby="map-title">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">01 · RELAY MAP</span>
+        <h2 id="map-title">세계 지도 위 주제 릴레이</h2>
+        <p>주제를 고르면 지도 위 릴레이 경로와 카드가 바뀝니다. 핀을 누르면 그 친구의 글과 번역, 문화 힌트가 열려요.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="주제 선택">
+        <button class="tab" role="tab" id="tab-beaver" data-topic="beaver" aria-selected="true" aria-controls="map">
+          <span class="em" aria-hidden="true">🦫</span><span>#Beaver</span><span class="kr">비버</span>
+        </button>
+        <button class="tab" role="tab" id="tab-ai" data-topic="ai" aria-selected="false" aria-controls="map">
+          <span class="em" aria-hidden="true">🤖</span><span>#AI</span><span class="kr">AI실험</span>
+        </button>
+        <button class="tab" role="tab" id="tab-daily" data-topic="daily" aria-selected="false" aria-controls="map">
+          <span class="em" aria-hidden="true">🏘️</span><span>#Daily</span><span class="kr">우리동네 일상</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="playground">
+      <div class="map-card">
+        <div class="map-head">
+          <div class="map-q">
+            <span class="tagline"><span class="k"></span> 이번 주 질문</span>
+            <b id="mapQuestion">네 동네에 비버가 온다면, 어디에 댐을 지을까?</b>
+          </div>
+          <div class="map-count"><b id="mapCountries">0</b>개국 · <span id="mapStops">0</span>명 이어짐</div>
+        </div>
+
+                <svg id="worldmap" viewBox="0 0 1000 414.4" role="img" aria-labelledby="map-svg-title">
+          <title id="map-svg-title">세계 지도 위 주제 릴레이. 핀을 선택하면 친구의 카드가 열립니다.</title>
+          <defs>
+            <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1" fill="#93BAA9" opacity=".38"/>
+            </pattern>
+            <filter id="landShadow" x="-6%" y="-6%" width="112%" height="112%">
+              <feDropShadow dx="0" dy="1.6" stdDeviation="1.5" flood-color="#4C7A68" flood-opacity=".22"/>
+            </filter>
+            <linearGradient id="topfade" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#E9F3EE"/>
+              <stop offset="1" stop-color="#E9F3EE" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="pinShadow" x="-80%" y="-80%" width="260%" height="260%">
+              <feDropShadow dx="0" dy="1" stdDeviation="1.1" flood-color="#123C36" flood-opacity=".28"/>
+            </filter>
+          </defs>
+          <rect width="1000" height="100%" fill="#E9F3EE"/>
+          <rect width="1000" height="100%" fill="url(#dots)"/>
+          <g filter="url(#landShadow)"><path class="land" d="M339.6 403.0L343.4 404.9L346.9 405.6L346.4 407.1L344.2 407.3L342.6 406.2L342.3 407.4L340.6 408.4L337.9 408.0L335.9 407.1L333.2 406.7L329.6 405.0L326.6 403.4L322.0 399.9L324.2 400.6L328.3 402.6L331.9 403.7L332.6 402.3L332.7 400.2L334.4 398.9L336.3 399.3L337.7 400.7L339.6 403.0ZM359.1 394.6L361.4 396.0L361.0 397.0L358.0 398.0L356.6 396.9L355.0 398.3L353.4 396.9L355.7 395.0L358.0 395.8L359.1 394.6ZM672.6 390.2L668.8 390.4L669.2 388.8L670.0 387.5L670.4 386.8L671.7 387.8L673.8 388.2L673.7 388.8L672.6 390.2ZM872.9 362.0L874.8 363.1L876.4 362.6L878.7 362.0L880.1 362.2L878.3 366.0L876.8 367.1L875.1 369.7L874.7 368.8L871.6 371.1L871.2 370.9L869.7 370.8L869.7 368.1L870.5 365.9L870.5 363.1L871.4 361.7L872.9 362.0ZM943.3 362.4L943.0 363.7L945.7 362.4L945.6 363.7L944.7 365.1L942.8 366.6L939.6 368.9L937.4 370.2L937.3 371.8L935.4 371.8L932.4 373.0L930.3 375.1L926.6 378.3L923.7 379.7L921.8 380.6L919.5 380.5L918.7 379.5L916.1 379.3L916.5 378.1L919.5 375.8L924.7 372.6L926.7 372.0L929.4 370.8L932.6 369.1L935.2 367.5L937.9 365.1L939.4 364.3L940.9 362.5L943.6 361.0L943.3 362.4ZM956.3 347.0L956.4 350.4L957.6 348.2L958.3 349.1L957.3 351.5L958.8 352.6L960.4 352.8L962.6 351.6L963.7 352.0L961.4 354.8L959.5 356.7L957.5 356.7L956.3 357.6L955.7 359.0L954.9 359.6L952.8 361.4L950.2 363.6L947.4 364.8L947.5 364.0L946.7 363.5L949.9 360.9L950.1 359.1L948.1 357.8L948.9 356.7L951.4 355.5L953.3 353.1L954.4 351.0L954.5 348.8L954.9 348.2L954.4 346.9L953.9 344.0L953.9 341.8L955.0 341.5L955.5 343.3L957.1 344.1L956.3 347.0ZM955.3 301.7L954.0 302.4L952.8 301.6L951.3 300.1L950.0 298.4L948.9 296.1L948.8 295.0L950.0 295.1L951.2 296.2L952.1 297.3L952.7 298.2L954.3 300.2L955.3 301.7ZM990.4 286.1L991.1 287.0L990.2 288.7L988.4 289.1L987.0 288.7L987.1 287.3L988.4 286.2L989.6 286.6L990.4 286.1ZM639.0 273.8L639.3 277.7L639.9 279.2L639.5 280.8L639.0 281.7L638.2 279.8L637.6 280.8L637.9 283.2L637.6 284.6L636.8 285.3L636.4 288.0L635.1 291.8L633.4 296.3L631.2 302.4L629.7 306.9L628.2 310.7L625.9 311.4L623.4 312.8L621.9 312.0L619.9 310.8L619.3 309.1L619.4 306.2L618.6 303.7L618.6 301.3L619.2 299.0L620.5 298.4L620.6 297.4L622.1 294.9L622.5 292.8L622.0 291.3L621.6 289.3L621.5 286.3L622.6 284.5L623.1 282.4L624.5 282.3L626.1 281.7L627.1 281.1L628.3 281.0L630.0 279.2L632.4 277.2L633.3 275.6L633.0 274.2L634.1 274.6L635.8 272.3L635.9 270.4L636.9 269.0L637.8 270.3L638.5 271.7L639.0 273.8ZM896.9 274.5L897.5 277.0L899.5 275.8L900.2 277.2L901.3 278.5L900.7 279.9L900.8 282.7L900.9 284.3L901.5 284.7L901.7 287.4L901.1 289.1L901.5 291.3L904.1 293.0L905.6 294.5L907.1 295.9L906.6 296.7L907.6 298.7L907.7 302.3L909.0 301.5L909.7 302.9L910.5 302.4L910.0 305.9L911.4 307.9L912.2 309.1L913.5 311.7L913.4 314.3L912.9 316.2L912.0 318.2L912.3 320.9L911.1 323.8L910.1 325.3L908.3 328.2L907.6 330.1L906.1 332.4L903.7 335.3L901.1 336.9L899.1 339.4L897.5 341.0L895.5 343.8L893.7 345.4L891.9 347.9L890.6 350.1L890.2 351.1L888.2 352.2L885.2 352.4L882.2 353.7L880.4 354.9L878.1 356.3L876.7 354.9L875.4 354.3L876.6 352.6L874.9 353.2L871.5 355.6L869.7 354.7L868.5 354.2L867.1 354.0L865.0 353.0L864.3 351.0L864.9 348.6L865.0 347.0L864.3 345.6L861.9 345.3L863.4 343.7L863.8 341.3L861.6 343.5L859.0 344.1L861.1 342.3L862.3 340.5L863.9 338.9L864.6 336.5L861.4 339.2L859.3 340.3L857.3 342.9L855.8 341.6L856.5 339.9L855.8 337.5L854.9 336.3L855.6 335.6L853.0 333.6L851.1 333.5L849.1 331.9L844.3 332.2L840.5 333.4L837.1 334.5L834.6 334.3L831.3 335.9L828.7 336.7L827.6 338.4L826.2 339.7L823.9 339.8L822.2 340.0L820.0 339.5L818.0 339.8L816.2 340.0L814.0 341.7L813.3 341.5L811.6 342.5L810.0 343.5L808.2 343.4L806.4 343.4L804.3 341.3L803.1 340.7L803.8 338.8L805.3 338.4L805.9 337.6L806.2 336.5L807.3 334.2L807.6 332.3L807.2 329.0L807.3 327.2L807.9 325.3L807.4 323.2L807.6 322.3L806.8 321.0L807.1 318.4L806.2 315.9L806.2 314.5L807.0 315.9L806.9 312.9L808.0 313.8L808.5 315.1L808.8 313.4L808.1 310.9L808.1 309.8L807.7 308.9L808.4 307.0L809.1 306.2L809.8 304.6L810.0 302.7L811.6 300.3L811.3 302.8L812.9 300.6L815.3 299.5L816.9 298.1L819.2 296.9L820.5 296.7L821.2 297.1L823.6 295.9L825.3 295.5L825.8 294.8L826.6 294.5L828.1 294.6L831.2 293.6L832.9 292.2L834.0 290.5L835.9 288.8L836.2 287.5L836.6 285.8L839.0 283.0L839.7 285.8L841.0 285.2L840.2 283.7L841.3 282.1L842.4 282.8L843.2 280.3L844.9 278.7L845.8 277.5L847.3 276.9L847.4 276.0L848.6 276.4L848.7 275.6L850.0 275.1L851.4 274.7L853.2 276.2L854.5 278.1L856.2 278.1L857.9 278.4L857.6 276.6L859.3 274.0L860.7 273.2L860.3 272.4L861.8 270.6L863.6 269.4L865.0 269.8L867.4 269.2L867.5 267.5L865.6 266.5L867.2 266.0L868.9 266.8L870.2 268.1L872.4 269.0L873.3 268.6L874.8 269.6L876.6 268.7L877.6 269.0L878.3 268.4L879.4 270.0L878.4 271.7L877.2 273.0L876.2 273.1L876.3 274.4L875.3 276.0L874.0 277.6L874.1 278.5L876.0 280.3L877.9 281.3L879.1 282.4L880.8 284.3L881.5 284.3L882.8 285.2L883.0 286.2L885.4 287.3L887.5 286.2L888.4 284.4L889.2 283.0L889.8 281.2L891.1 278.7L891.0 277.1L891.4 276.2L891.3 274.3L892.1 271.9L892.7 271.2L892.4 270.1L893.3 268.4L894.1 266.7L894.3 265.7L895.5 264.5L896.0 266.1L896.0 268.1L896.6 268.5L896.5 269.9L897.3 271.5L897.2 273.3L896.9 274.5ZM835.2 263.1L834.1 263.2L830.6 260.9L833.3 260.3L834.6 261.3L835.5 262.3L835.2 263.1ZM845.6 262.8L843.1 263.5L842.9 263.1L843.2 262.1L844.6 260.1L847.4 258.8L847.8 258.0L850.3 257.3L852.2 257.2L853.1 256.8L854.1 257.2L853.1 258.1L850.0 259.5L847.6 260.4L845.6 262.8ZM828.0 256.2L829.0 257.1L830.7 256.8L831.3 258.2L828.0 258.9L826.1 259.3L824.6 259.3L825.7 257.4L827.2 257.4L828.0 256.2ZM841.9 256.2L841.4 258.0L837.1 258.9L833.5 258.5L833.6 257.4L835.8 256.7L837.5 257.7L839.3 257.4L841.9 256.2ZM802.6 252.0L807.9 252.3L808.6 251.0L813.6 252.5L814.5 254.6L818.6 255.2L821.9 257.1L818.6 258.4L815.7 257.1L813.2 257.1L810.3 256.9L807.8 256.3L804.6 255.1L802.6 254.8L801.4 255.2L796.5 253.9L796.1 252.5L793.5 252.2L795.6 249.2L799.0 249.3L801.1 250.6L802.3 250.8L802.6 252.0ZM933.8 252.1L933.0 252.5L931.9 251.2L930.8 249.2L930.4 246.7L930.8 246.4L931.1 247.4L931.9 248.1L933.1 250.1L934.3 251.2L933.8 252.1ZM923.3 247.8L921.8 248.1L921.3 249.0L919.8 249.8L918.3 250.5L916.8 250.5L914.6 249.6L913.1 248.7L913.4 247.7L915.8 248.1L917.4 247.9L917.9 246.4L918.3 246.3L918.5 248.0L920.0 247.7L920.9 246.6L922.5 245.5L922.3 243.6L924.0 243.5L924.5 244.1L924.4 245.8L923.3 247.8ZM863.9 240.1L864.8 242.6L862.5 241.3L860.2 241.0L858.6 241.2L856.7 241.1L857.4 239.3L860.8 239.2L863.9 240.1ZM926.7 244.7L925.8 245.5L925.4 243.6L924.8 242.4L923.6 241.3L922.0 239.9L920.1 239.0L920.9 238.2L922.3 239.1L923.3 239.8L924.4 240.6L925.5 242.0L926.5 243.0L926.7 244.7ZM874.2 233.9L874.9 239.1L877.7 241.0L880.1 237.6L883.4 235.7L885.8 235.6L888.2 236.8L890.2 237.9L893.2 238.5L898.0 240.8L903.0 242.6L904.9 244.2L906.3 245.9L906.6 247.8L911.1 249.8L911.7 251.5L909.1 251.8L909.5 254.0L911.8 256.1L913.3 259.5L914.9 259.4L914.6 260.8L916.7 261.4L915.8 262.0L918.5 263.3L918.1 264.3L916.3 264.5L915.7 263.6L913.4 263.3L910.6 262.8L908.7 260.7L907.3 259.0L906.2 256.1L902.7 254.7L900.2 255.7L898.4 256.7L898.6 259.1L896.3 260.2L894.8 259.7L891.9 259.5L889.7 256.9L887.0 256.2L886.2 257.2L882.7 257.3L884.1 254.6L885.9 253.7L885.4 250.2L884.3 247.5L879.0 244.8L876.7 244.5L872.7 241.6L871.8 243.1L870.7 243.4L870.2 242.2L870.2 240.8L868.1 239.2L871.1 238.1L873.1 238.1L872.9 237.3L868.8 237.3L867.8 235.4L865.3 234.8L864.2 233.2L867.9 232.4L869.3 231.4L873.8 232.7L874.2 233.9ZM849.4 225.6L847.2 228.8L845.1 229.4L842.5 228.8L837.8 228.9L835.4 229.4L835.0 231.8L837.5 234.7L839.0 233.2L844.2 232.1L843.9 233.6L842.7 233.2L841.5 235.1L839.0 236.3L841.6 240.4L841.0 241.5L843.4 245.2L843.2 247.4L841.7 248.3L840.7 247.2L842.1 244.5L839.4 245.8L838.7 244.9L839.1 243.7L837.2 241.8L837.5 238.6L835.6 239.6L835.7 243.4L835.6 248.0L833.8 248.4L832.7 247.5L833.6 244.5L833.3 241.4L832.1 241.4L831.3 239.2L832.5 237.1L833.0 234.5L834.4 229.7L835.0 228.3L837.3 226.0L839.5 226.9L843.0 227.3L846.2 227.2L848.9 224.9L849.4 225.6ZM859.0 226.5L858.9 229.3L857.5 229.0L857.1 231.0L858.2 232.7L857.4 233.1L856.3 231.0L855.5 226.9L856.0 224.3L856.9 223.2L857.1 224.9L858.8 225.2L859.0 226.5ZM795.0 249.0L791.9 249.1L789.6 246.4L786.2 243.8L785.1 241.8L783.0 239.2L781.7 236.8L779.6 232.3L777.2 229.6L776.3 226.8L775.3 224.3L772.8 222.3L771.2 219.5L769.1 217.7L766.1 214.2L765.8 212.5L767.6 212.7L771.9 213.3L774.5 216.4L776.7 218.6L778.2 219.9L781.0 223.4L783.8 223.5L786.2 225.7L787.8 228.4L789.9 229.8L788.8 232.5L790.4 233.6L791.4 233.7L791.8 235.9L792.8 237.7L794.8 238.0L796.1 240.0L795.3 244.0L795.0 249.0ZM828.9 224.3L832.1 227.3L828.8 227.6L827.9 229.8L828.0 232.8L825.3 235.0L825.2 238.2L823.9 243.1L823.6 241.9L820.3 243.4L819.3 241.4L817.3 241.2L816.0 240.2L812.6 241.4L811.7 239.8L809.8 240.0L807.6 239.6L807.2 235.3L805.8 234.4L804.5 231.6L804.1 228.8L804.4 225.8L806.1 223.7L808.1 224.8L810.3 224.2L810.8 221.5L811.9 220.9L815.3 220.2L817.2 217.6L818.5 215.6L819.5 214.4L821.8 212.6L823.8 210.4L825.1 207.9L826.2 207.9L827.7 209.5L827.9 210.9L829.8 211.8L832.2 212.8L832.0 214.0L830.2 214.2L830.7 215.8L828.7 216.8L827.3 219.8L829.4 222.8L828.9 224.3ZM851.5 203.1L851.9 205.2L852.2 207.0L851.5 210.0L850.3 206.7L849.1 208.3L850.1 210.7L849.4 212.2L846.0 210.3L845.1 208.0L845.8 206.5L844.0 204.9L843.2 206.3L841.9 206.2L839.9 207.9L839.4 207.0L840.3 204.3L842.0 203.4L843.4 202.2L844.5 203.6L846.5 202.7L846.9 201.3L848.8 201.2L848.4 198.7L850.8 200.3L851.2 201.9L851.5 203.1ZM726.6 210.2L724.2 210.9L722.7 208.4L722.0 203.8L723.0 198.5L725.0 200.3L726.4 202.6L727.9 205.9L727.7 209.3L726.6 210.2ZM844.3 197.1L843.4 198.1L842.7 200.2L841.9 201.1L840.0 198.9L840.5 198.0L841.1 197.1L841.2 195.1L842.7 194.9L842.5 197.1L844.2 194.0L844.3 197.1ZM829.4 200.2L826.0 203.2L827.1 201.0L829.0 199.0L830.4 196.7L831.5 193.5L832.3 196.2L830.7 197.9L829.4 200.2ZM837.9 191.9L839.7 192.9L841.4 192.8L841.5 194.2L840.4 195.6L838.7 196.5L838.5 195.0L838.5 193.4L837.9 191.9ZM847.8 191.0L849.0 194.6L846.8 193.7L846.9 194.8L847.8 196.8L846.6 197.5L846.2 195.3L845.4 195.1L844.7 193.1L846.4 193.4L846.2 192.2L844.2 189.7L846.9 189.8L847.8 191.0ZM833.2 170.5L835.0 171.4L835.7 170.6L836.1 171.4L835.9 172.7L837.2 175.1L837.0 177.7L835.5 178.8L835.5 181.4L836.5 184.0L838.0 184.4L839.1 184.0L842.8 185.8L842.8 187.5L843.8 188.3L843.7 189.8L841.4 188.2L840.1 186.5L839.6 187.7L837.6 185.7L835.1 186.2L833.6 185.5L833.6 184.2L834.3 183.4L833.4 182.6L833.2 183.8L831.6 181.9L831.0 180.5L830.4 177.4L831.7 178.5L831.1 173.4L831.5 170.5L833.2 170.5ZM290.1 172.6L289.2 173.1L287.7 172.6L286.3 171.4L286.7 170.7L287.9 170.4L288.5 170.5L290.3 170.8L291.7 171.6L292.0 172.5L290.1 172.6ZM302.7 166.1L305.0 166.6L305.4 166.0L307.5 166.1L309.0 166.9L309.8 166.8L310.1 167.9L311.6 167.9L311.4 168.9L312.6 169.0L313.9 170.2L312.7 171.5L311.5 170.8L310.2 170.9L309.3 170.8L308.8 171.3L307.7 171.5L307.4 170.8L306.4 171.2L305.1 173.4L304.4 172.9L304.4 172.0L302.6 171.4L301.3 171.7L299.7 171.4L298.3 172.0L297.0 171.0L297.3 170.0L299.8 170.4L301.8 170.7L302.9 170.0L301.8 168.6L302.0 167.3L300.3 166.8L301.0 165.9L302.7 166.1ZM803.0 169.9L800.9 171.5L798.5 170.5L797.9 167.7L799.0 166.2L801.9 165.3L803.4 165.4L804.3 166.7L803.3 168.1L803.0 169.9ZM75.4 168.6L74.9 169.2L74.3 168.7L74.6 167.8L74.4 166.6L74.7 166.3L75.3 165.7L75.3 165.1L75.5 164.8L75.7 164.9L76.6 165.4L77.0 165.7L77.3 166.1L77.8 167.3L77.6 167.4L76.4 168.1L75.4 168.6ZM284.6 156.7L285.5 157.9L288.1 157.5L288.9 158.3L290.9 160.3L292.4 161.8L293.3 161.7L294.9 162.4L294.6 163.3L296.6 163.4L298.5 164.7L298.0 165.5L296.2 165.9L294.3 166.1L292.5 165.8L288.5 166.1L290.6 164.3L289.6 163.5L287.8 163.3L287.0 162.3L286.6 160.5L285.1 160.6L282.7 159.7L281.9 159.1L278.5 158.6L277.6 157.9L278.8 157.1L276.1 157.0L273.9 158.6L272.8 158.7L272.3 159.5L270.9 159.8L269.8 159.5L271.3 158.5L272.1 157.4L273.5 156.6L274.9 156.0L277.0 155.7L277.7 155.3L280.1 155.6L282.2 155.6L284.6 156.7ZM829.9 156.6L829.4 159.3L827.3 156.6L826.5 154.2L827.3 151.0L828.9 148.5L830.3 149.5L830.3 151.4L829.9 156.6ZM854.7 119.8L855.5 120.9L854.7 122.9L853.3 121.8L852.2 122.6L852.2 124.5L850.2 123.6L849.6 122.0L850.3 120.1L852.0 120.5L852.5 119.1L854.7 119.8ZM591.3 114.9L589.6 116.3L589.9 116.9L590.0 117.1L587.4 118.4L586.1 118.0L585.4 116.7L586.6 116.6L586.8 116.6L587.1 115.8L589.0 115.8L591.3 114.9ZM562.8 114.8L564.4 115.9L566.4 115.7L568.3 115.9L568.3 116.5L569.7 116.1L569.5 117.0L565.7 117.3L565.7 116.8L562.5 116.2L562.8 114.8ZM541.1 106.6L540.3 109.2L540.7 110.2L540.2 111.8L538.2 110.6L536.9 110.3L533.2 108.6L533.5 107.0L536.5 107.2L539.1 106.9L541.1 106.6ZM524.4 97.0L526.0 99.3L525.8 103.6L524.7 103.4L523.6 104.4L522.6 103.6L522.4 99.7L521.8 97.9L523.2 98.0L524.4 97.0ZM867.2 110.1L867.4 112.7L868.5 114.3L868.1 116.6L865.4 118.1L860.9 118.3L858.6 122.0L856.4 120.8L855.3 118.4L851.0 119.1L848.5 120.6L845.4 120.7L849.0 123.1L849.2 128.6L848.0 129.9L846.2 128.7L845.9 125.7L843.9 124.8L842.0 122.6L844.1 121.6L844.7 119.5L846.7 117.9L847.8 115.7L852.6 114.7L855.6 115.4L855.9 109.6L858.3 111.1L860.7 107.9L861.6 106.7L861.4 102.7L859.1 99.1L859.2 97.1L861.6 96.5L865.3 100.9L866.5 103.6L865.6 106.8L867.2 110.1ZM525.2 94.0L524.5 96.5L523.3 95.8L522.6 93.7L523.1 92.5L524.7 91.3L525.2 94.0ZM863.2 87.6L865.4 88.2L866.4 86.9L869.0 90.5L865.7 91.3L865.2 94.5L860.0 92.3L860.5 95.8L857.7 95.9L855.7 92.7L855.6 90.2L858.2 90.1L856.5 85.7L855.8 83.2L860.7 86.5L863.2 87.6ZM342.6 80.0L344.3 80.4L346.6 80.4L345.1 81.7L344.1 81.9L341.3 80.5L341.0 79.5L342.2 78.5L342.6 80.0ZM349.4 72.0L348.2 72.0L345.3 71.1L343.5 69.6L344.4 69.3L347.4 70.1L349.5 71.4L349.4 72.0ZM197.1 73.9L195.6 74.3L192.4 72.9L192.3 71.8L190.7 70.7L190.8 69.8L188.6 69.2L188.7 67.5L189.4 66.8L191.5 67.5L192.7 67.9L194.8 68.3L195.0 69.3L195.4 70.8L197.1 72.1L197.1 73.9ZM364.6 67.1L362.3 69.8L364.1 68.7L365.6 69.4L364.5 70.5L366.4 71.3L367.7 70.6L369.9 71.5L368.6 73.8L370.5 73.3L370.4 75.0L370.7 76.9L369.0 79.7L367.9 79.8L366.4 79.2L367.5 76.6L366.9 76.2L363.4 79.0L362.0 78.9L364.1 77.4L361.9 76.6L359.2 76.8L354.4 76.7L354.3 75.8L356.1 74.7L355.2 73.8L357.8 71.9L361.7 67.0L363.6 65.2L366.0 64.1L367.1 64.3L366.4 65.1L364.6 67.1ZM185.4 56.7L187.9 56.5L184.8 60.0L185.3 62.4L184.3 62.4L183.8 61.0L183.8 59.6L183.3 58.6L183.8 57.3L184.6 56.3L185.4 56.7ZM849.6 66.9L855.8 72.4L851.5 71.4L852.9 75.9L857.3 79.1L858.5 81.3L855.5 79.4L855.3 81.9L853.3 79.2L851.7 76.1L849.3 72.8L848.3 70.4L845.7 66.2L842.2 63.2L839.4 59.0L840.6 57.6L838.6 56.2L839.4 55.7L841.5 57.8L844.4 60.7L846.5 63.7L849.6 66.9ZM484.6 62.2L480.3 64.0L476.9 63.5L479.0 60.3L477.9 57.2L481.2 54.8L483.1 53.4L485.0 53.3L487.5 55.2L486.2 57.3L486.5 59.4L484.6 62.2ZM530.8 52.0L529.5 54.4L526.9 52.7L526.5 51.4L529.9 50.4L530.8 52.0ZM144.7 47.4L141.5 48.6L140.9 47.8L141.8 46.4L144.8 45.3L146.4 44.9L147.8 45.1L148.0 46.0L144.7 47.4ZM494.0 42.9L491.5 46.1L493.8 45.7L496.4 45.7L495.7 48.2L493.6 50.9L496.0 51.1L498.3 54.9L499.9 55.4L501.4 58.9L502.1 60.1L505.0 60.7L504.7 62.7L503.5 63.6L504.4 65.2L502.3 66.8L499.0 66.8L494.9 67.6L493.7 67.0L492.1 68.5L489.9 68.1L488.1 69.3L486.9 68.7L490.5 65.4L492.7 64.8L488.9 64.2L488.2 63.0L490.8 62.1L489.5 60.4L490.0 58.4L493.5 58.7L493.9 56.9L492.3 55.0L489.5 54.4L488.9 53.6L489.8 52.3L489.1 51.4L487.8 52.9L487.7 50.0L486.6 48.4L487.5 45.3L489.4 42.9L491.2 43.1L494.0 42.9ZM318.2 31.0L314.8 32.6L313.2 32.5L313.1 31.7L315.5 30.4L318.5 30.4L318.2 31.0ZM121.1 27.9L121.8 28.5L123.5 28.2L124.5 28.9L126.3 29.3L125.8 29.6L123.5 30.2L122.4 29.6L122.1 29.1L120.0 29.2L119.8 29.0L121.1 27.9ZM315.5 22.6L315.2 23.8L316.6 23.4L317.4 24.1L319.3 25.1L321.3 26.0L320.8 27.3L322.6 27.1L323.7 28.1L321.2 29.0L318.1 28.3L317.6 27.0L314.6 28.5L310.6 30.0L310.8 28.3L307.6 28.6L310.3 27.2L311.8 25.0L314.0 22.4L315.5 22.6ZM469.5 20.4L468.9 22.2L471.2 24.1L468.1 26.3L461.5 28.2L459.6 28.7L456.7 28.3L450.7 27.4L453.0 26.1L448.4 24.8L452.4 24.2L452.4 23.4L447.9 22.7L449.7 20.9L453.0 20.5L456.1 22.4L459.6 20.9L462.3 21.7L466.0 20.2L469.5 20.4ZM337.8 18.4L335.4 18.6L335.5 17.2L337.3 15.7L339.4 15.3L340.7 16.0L340.1 17.2L339.6 17.6L337.8 18.4ZM120.2 13.4L122.8 15.5L125.1 18.3L122.8 20.0L123.5 20.7L125.4 18.7L130.7 19.1L132.0 21.7L128.4 22.9L124.5 23.2L121.4 26.0L119.8 26.6L117.9 26.5L117.3 25.5L115.3 24.7L116.2 23.4L114.6 23.0L111.7 23.3L111.6 22.4L113.3 21.3L109.9 22.0L109.4 23.3L106.7 24.5L895.1 24.5L893.8 25.8L890.7 25.6L894.4 27.1L898.4 29.4L900.3 30.2L901.9 31.4L902.1 32.2L897.3 31.5L893.4 33.7L891.7 34.0L890.4 36.1L889.0 37.9L889.5 39.2L884.2 37.2L880.5 39.5L878.4 38.4L877.5 39.7L874.0 39.3L875.1 41.2L875.0 44.1L876.2 45.3L879.5 45.9L883.1 50.3L881.0 50.4L882.2 52.9L884.3 54.2L881.4 55.8L883.5 59.3L880.5 60.0L882.2 63.2L880.9 66.0L878.4 63.9L873.9 59.4L867.2 52.6L864.8 48.5L865.2 46.7L864.1 45.3L867.1 44.6L867.8 40.9L868.9 37.9L870.7 35.5L868.4 31.4L865.9 31.7L867.0 34.1L864.3 37.3L859.0 33.7L854.2 34.7L853.0 39.6L856.6 41.4L852.1 42.2L848.8 42.5L847.1 40.3L843.2 39.9L841.6 41.3L834.2 40.8L827.3 41.7L824.5 47.5L820.7 54.6L824.7 55.0L827.2 56.9L830.0 57.6L830.5 56.1L833.2 56.3L839.1 59.6L841.0 62.2L841.2 65.3L843.5 69.0L845.6 74.0L844.6 78.6L845.1 80.8L843.8 84.5L842.4 88.1L841.8 90.0L839.4 91.9L837.8 91.9L835.4 90.4L833.2 92.7L833.3 93.8L832.2 93.6L831.7 94.7L831.4 95.8L832.6 98.1L831.6 98.8L831.4 99.4L830.9 100.3L829.4 100.8L828.7 101.7L829.2 103.1L829.1 103.5L830.3 104.0L832.4 105.4L836.2 109.2L837.8 111.3L839.3 115.0L839.0 116.8L836.8 117.4L835.3 118.8L833.0 119.0L832.0 117.3L831.6 114.8L829.1 111.5L830.8 110.9L827.9 108.2L826.4 107.6L826.4 108.2L825.7 108.4L825.4 107.8L824.6 107.5L823.7 107.0L823.8 105.6L824.2 105.2L823.8 104.6L823.7 102.9L823.3 102.4L821.6 102.0L820.0 101.2L816.9 102.1L815.6 103.6L813.2 104.5L813.9 103.0L812.9 101.7L814.0 99.6L811.9 97.9L810.2 99.0L808.2 101.3L807.5 103.3L805.0 103.5L804.3 105.0L806.5 107.2L808.8 107.7L809.5 109.1L811.9 110.1L813.9 107.8L816.7 109.0L818.4 109.1L819.5 110.8L816.2 111.7L815.6 113.5L813.7 115.1L813.2 117.4L816.6 119.1L818.7 122.3L821.3 125.3L824.0 127.8L824.7 130.2L823.3 131.1L824.5 132.8L826.4 133.8L826.7 136.4L826.8 139.0L825.4 139.3L824.4 142.8L823.3 147.1L821.8 150.9L818.8 153.9L815.6 156.7L812.6 157.0L811.3 158.5L810.1 157.4L808.9 159.0L805.4 160.6L802.6 161.1L802.3 164.6L800.9 164.8L799.7 162.4L800.1 161.2L796.3 160.1L795.1 160.6L792.0 163.4L790.2 166.5L790.0 168.7L792.6 172.1L795.8 176.3L798.6 178.3L800.6 180.9L802.7 186.9L802.9 192.6L800.8 194.7L797.8 196.8L795.8 199.5L792.6 202.5L791.4 200.4L792.0 198.2L789.8 196.4L787.4 195.9L786.2 194.2L784.5 190.9L781.8 189.4L779.5 189.5L779.6 187.0L777.2 187.0L777.3 190.5L776.3 195.2L775.6 198.1L776.0 200.4L777.8 200.5L779.1 203.5L779.8 206.2L781.5 208.1L783.2 208.5L784.7 210.1L785.3 210.4L787.1 212.4L788.3 214.5L788.6 216.7L788.3 218.2L788.6 219.3L788.9 221.2L789.9 222.1L791.0 224.9L791.0 226.0L789.0 226.2L786.3 223.8L783.0 221.3L782.6 219.6L781.0 217.5L780.5 214.8L779.4 213.1L779.6 210.7L778.9 209.4L777.8 208.1L777.2 206.5L775.6 204.7L774.2 203.2L773.8 205.1L773.2 203.3L773.4 201.3L773.9 198.2L773.5 195.8L774.1 193.3L773.0 191.4L772.9 187.9L771.6 186.2L770.3 182.4L769.3 178.3L767.7 175.6L766.1 177.2L763.3 179.5L761.7 179.2L759.9 178.5L760.4 174.5L759.4 171.4L756.7 167.7L756.9 166.5L755.2 166.1L752.8 163.5L751.8 161.8L751.4 160.2L750.6 158.6L749.2 156.7L746.6 156.6L747.1 157.9L746.5 159.7L745.3 159.1L745.0 159.7L744.2 159.3L743.0 159.0L742.9 160.2L741.0 160.2L737.7 160.8L738.3 163.3L737.1 165.2L733.5 167.4L730.9 171.2L729.1 173.2L726.6 175.3L726.7 176.8L725.5 177.6L723.1 178.8L721.8 178.9L721.3 181.4L722.2 185.6L722.6 188.3L721.7 191.3L722.1 196.8L720.6 197.0L719.5 199.4L720.4 200.5L718.0 201.4L717.2 203.6L716.1 204.5L713.3 201.5L711.8 197.0L710.5 193.7L709.4 192.2L707.7 189.1L706.7 185.1L706.0 183.1L703.1 178.6L701.4 172.4L700.1 168.2L699.6 164.3L698.7 161.3L695.0 163.2L693.0 162.8L689.0 158.9L690.2 157.7L689.2 156.5L685.7 153.7L683.6 152.9L682.4 150.6L680.0 148.1L675.1 148.7L670.7 148.8L667.0 149.2L661.8 148.2L658.8 147.5L655.7 147.1L654.0 143.1L652.7 142.5L650.7 143.1L648.2 144.7L644.7 143.6L641.7 141.1L639.0 140.2L636.9 137.1L634.4 132.8L633.0 133.3L631.2 132.2L630.3 133.5L628.7 133.3L629.5 134.8L629.3 135.5L630.5 138.0L631.8 140.8L633.2 141.5L633.8 142.6L635.8 144.0L636.1 145.3L636.0 146.4L636.4 147.5L637.3 148.4L637.8 149.5L638.2 150.3L637.8 147.9L638.4 146.2L639.1 145.9L640.0 146.9L640.3 148.8L639.9 150.7L640.5 151.9L641.0 151.8L641.2 152.7L643.2 152.1L645.5 152.2L647.1 152.3L648.7 150.1L650.5 148.0L652.0 146.1L652.6 144.9L653.0 145.2L652.9 146.6L652.6 147.2L653.3 149.7L654.8 151.9L656.4 153.1L658.4 153.5L660.1 154.1L661.5 156.0L662.4 157.1L663.4 157.5L663.5 158.2L662.7 160.1L662.4 161.0L661.3 162.1L660.5 164.3L659.3 164.1L658.8 164.9L658.5 166.5L659.0 168.7L658.8 169.1L657.5 169.1L655.9 170.3L655.8 171.9L655.2 172.5L653.5 172.5L652.5 173.3L652.6 174.6L651.4 175.5L649.8 175.2L648.1 176.3L646.8 176.5L644.9 177.4L644.5 178.8L644.5 179.9L641.8 181.3L637.5 182.8L635.2 185.0L634.0 185.2L633.1 185.0L631.6 186.4L629.9 187.0L627.5 187.2L626.9 187.3L626.3 188.2L625.6 188.4L625.2 189.3L623.8 189.2L623.0 189.6L621.0 189.5L620.2 187.6L620.2 185.8L619.7 184.9L619.1 182.5L618.2 181.1L618.8 181.0L618.4 179.5L618.7 178.9L618.5 177.5L618.1 176.1L617.2 175.1L616.9 173.8L615.4 172.7L613.8 170.0L612.8 167.3L610.8 165.1L609.5 164.6L607.5 161.5L607.1 159.2L607.0 157.3L605.2 153.7L603.9 152.5L602.4 151.8L601.3 149.9L601.4 149.2L600.5 147.5L599.7 146.8L598.4 144.4L596.6 141.8L595.1 139.5L593.7 139.6L594.0 137.8L594.0 136.6L594.2 135.3L594.1 134.9L593.5 136.2L593.1 138.6L592.5 140.3L591.9 140.9L590.9 139.8L589.6 138.4L587.3 133.7L587.1 134.0L588.5 137.5L590.4 140.7L592.8 145.8L593.9 147.5L594.9 149.4L597.6 153.0L597.1 153.5L597.3 155.6L600.7 158.5L601.2 159.2L602.3 162.4L601.7 163.0L602.3 166.3L603.6 170.1L604.6 170.9L606.2 172.1L608.0 175.9L608.9 178.8L610.5 180.4L614.4 183.5L616.0 185.3L617.6 187.2L618.5 188.3L619.9 189.3L620.6 190.2L620.6 191.6L619.0 192.4L620.3 193.2L621.2 193.8L621.8 195.2L623.1 196.5L624.5 196.5L627.0 195.7L630.0 195.3L632.4 194.3L633.8 194.1L634.8 193.5L636.3 193.4L637.2 193.3L638.5 192.9L639.9 192.5L641.2 191.4L642.2 191.4L642.3 192.3L642.2 194.2L642.2 195.9L641.7 197.1L641.1 200.5L639.9 204.1L638.3 208.3L636.0 213.0L633.7 216.6L630.5 221.0L627.7 223.6L623.6 226.8L621.0 229.2L617.9 233.1L617.3 234.8L616.6 235.6L614.7 236.9L614.0 238.2L612.9 238.5L612.5 240.7L611.6 242.0L611.1 244.2L609.9 245.2L608.6 249.2L608.7 251.0L610.5 252.2L610.5 253.0L609.7 255.0L609.8 256.0L609.6 257.5L610.5 259.5L611.6 262.7L612.6 263.4L613.0 264.8L612.7 268.1L613.0 270.9L612.9 275.9L613.3 277.5L612.3 279.8L611.1 282.1L609.3 284.1L606.7 285.3L603.5 286.9L600.3 290.3L599.2 290.9L597.1 293.2L596.0 294.0L595.6 296.3L596.8 298.7L597.2 300.6L597.1 301.6L597.6 301.4L597.3 304.6L596.8 306.1L597.4 306.7L596.9 308.0L595.7 309.2L593.4 310.3L590.0 312.0L588.8 313.2L588.9 314.6L589.6 314.8L589.2 316.5L588.4 318.9L587.8 321.6L587.0 323.0L585.1 324.7L584.5 325.1L583.3 326.8L582.4 328.4L580.7 330.8L577.5 334.1L575.4 336.1L573.3 337.5L570.5 338.8L569.1 339.0L568.7 339.9L567.2 339.4L565.8 340.0L563.0 339.4L561.4 339.8L560.3 339.6L557.5 340.9L555.2 341.4L553.5 342.6L552.3 342.7L551.3 341.5L550.4 341.5L549.4 340.0L549.2 340.5L548.9 339.6L549.0 337.7L548.3 335.5L549.2 334.9L549.2 332.5L547.6 329.4L546.4 326.7L546.4 326.7L544.7 322.5L542.8 320.0L541.8 317.6L541.3 314.5L540.7 312.1L540.0 307.1L540.0 303.3L539.7 301.5L538.7 300.2L537.3 297.5L536.0 293.6L535.4 291.6L533.3 288.4L533.1 285.9L532.9 283.9L533.3 281.1L534.3 278.1L534.5 276.7L535.4 273.8L536.1 272.5L537.7 270.4L538.6 268.9L538.9 266.6L538.8 264.7L538.0 263.6L537.3 261.6L536.6 259.7L536.8 259.0L537.6 257.7L536.8 254.6L536.3 252.5L534.9 250.4L535.2 249.8L534.8 248.8L534.0 246.4L531.8 243.0L528.9 239.7L527.1 237.1L525.4 233.7L525.5 232.7L526.1 231.6L526.8 229.3L527.3 226.9L526.8 226.4L527.8 222.8L528.2 220.3L527.1 218.1L525.8 217.6L525.2 216.2L524.5 215.7L524.6 214.8L521.7 216.0L520.6 215.8L519.6 216.5L517.3 216.4L515.8 214.4L514.9 212.1L512.9 210.0L510.9 210.0L508.4 210.0L506.1 210.4L503.9 211.1L499.5 213.0L498.0 214.1L495.5 215.0L493.0 214.1L491.7 214.1L489.8 213.5L488.0 213.5L484.7 214.1L482.8 215.0L480.0 216.2L479.5 216.1L478.7 216.1L475.9 214.6L473.4 212.2L471.0 210.4L469.2 208.3L468.4 208.1L466.4 206.8L465.0 205.1L464.5 203.9L464.2 201.5L463.0 199.6L461.9 198.3L461.2 197.9L460.5 197.3L460.2 195.8L459.8 195.1L459.1 194.6L457.6 193.3L456.4 193.0L455.8 192.1L455.8 191.6L455.0 191.0L454.8 190.3L454.4 187.8L454.8 186.4L453.7 183.8L452.4 182.7L453.6 182.1L455.0 179.8L455.7 178.2L455.5 176.4L456.3 174.8L456.7 171.8L456.5 168.6L456.2 167.0L456.5 165.4L455.8 163.8L454.4 162.4L454.6 161.1L454.8 159.6L455.8 158.7L456.8 157.0L456.6 155.9L457.6 153.6L459.2 151.5L460.1 151.0L460.9 149.1L461.0 147.4L462.0 145.4L463.9 144.2L465.7 140.9L467.1 139.6L469.6 139.3L471.8 137.0L473.1 136.2L475.4 133.5L474.9 129.4L476.0 126.7L476.4 124.9L478.1 122.8L480.8 121.3L482.8 119.9L484.6 116.6L485.4 114.6L487.4 114.6L488.9 116.0L491.4 115.8L494.1 116.5L495.2 116.5L497.8 114.7L500.6 114.2L502.2 112.9L504.7 111.9L509.2 111.3L513.4 111.0L514.8 111.5L517.2 110.2L520.0 110.2L521.1 111.0L522.8 110.8L525.6 109.5L527.4 109.8L527.4 111.5L529.6 110.3L529.8 110.9L528.5 112.5L528.6 114.0L529.5 114.8L529.3 117.6L527.6 119.2L528.1 121.0L529.5 121.0L530.2 122.6L531.2 123.1L534.4 124.2L535.5 123.9L537.7 124.5L541.2 125.9L542.6 128.8L545.0 129.4L548.8 130.8L551.7 132.4L553.0 131.6L554.2 130.1L553.4 127.6L554.2 126.0L556.0 124.5L557.8 124.0L561.4 124.7L562.4 126.2L563.4 126.2L564.3 126.7L566.9 127.1L567.6 128.2L571.2 128.1L573.8 129.0L576.5 129.9L577.7 130.4L579.7 129.4L580.7 128.5L583.0 128.2L585.0 128.6L585.8 130.2L586.4 129.2L588.5 129.9L590.6 130.1L591.9 129.3L592.5 128.2L592.3 128.1L592.9 126.5L593.2 124.1L593.5 123.3L593.6 123.2L594.2 120.6L595.3 118.3L595.3 118.2L594.8 115.7L595.3 114.4L594.2 112.9L595.1 111.7L593.5 112.0L591.2 111.3L589.6 113.1L585.7 113.5L583.4 111.7L580.6 111.6L580.2 113.0L578.4 113.4L575.7 111.6L572.9 111.7L571.1 108.5L569.0 106.7L570.0 104.2L568.3 102.6L570.8 99.6L574.8 99.4L575.6 97.0L580.5 97.4L583.3 95.3L586.2 94.4L590.4 94.4L595.1 96.6L599.0 97.9L601.9 97.4L604.1 97.7L606.9 96.0L607.0 94.6L606.1 92.4L604.4 91.3L603.0 90.9L601.9 89.9L598.2 87.2L595.2 86.0L592.8 84.2L594.5 83.6L596.2 81.0L594.6 79.7L598.0 78.5L597.8 77.8L595.7 78.3L593.7 78.5L592.3 79.6L590.0 79.7L588.0 80.9L588.4 82.9L589.8 83.6L592.3 83.4L592.0 84.6L589.3 85.1L586.1 87.0L584.7 86.3L585.0 84.8L582.1 83.9L582.5 83.3L584.8 82.2L583.9 81.5L579.9 80.7L579.6 79.5L577.4 79.9L576.7 81.7L575.0 84.0L575.2 84.8L574.0 85.5L573.3 85.2L573.0 89.0L571.8 90.4L571.1 92.7L572.1 94.5L572.6 95.7L574.9 96.7L574.5 97.5L571.5 97.7L570.5 98.7L568.5 100.4L567.6 98.9L567.6 98.3L566.0 98.2L564.6 97.9L561.6 98.7L563.5 100.5L562.3 101.0L560.9 101.0L559.4 99.4L559.0 100.1L559.7 102.0L561.1 103.5L560.2 104.2L561.7 105.7L563.1 106.7L563.3 108.5L560.8 107.6L561.7 109.3L560.1 109.6L561.3 112.5L559.5 112.5L557.3 111.1L556.1 108.5L555.5 106.4L554.4 104.9L553.0 103.0L552.7 102.1L552.3 101.9L552.2 101.2L550.7 100.1L550.4 98.6L550.4 96.4L550.7 95.4L550.2 94.9L549.7 94.6L548.9 93.6L547.8 93.0L545.3 91.8L543.7 90.6L541.4 89.7L539.1 87.3L539.6 87.1L538.4 85.8L538.3 84.7L536.6 84.2L535.9 85.6L535.1 84.5L535.1 83.4L535.2 83.3L535.8 83.1L533.7 82.6L531.8 83.7L532.0 85.3L531.7 86.2L532.6 87.8L535.1 89.4L536.5 92.1L539.5 94.6L541.4 94.6L542.1 95.3L541.4 96.0L543.8 97.1L545.7 98.1L548.0 99.8L548.3 100.4L547.9 101.5L546.4 100.0L544.1 99.5L543.2 101.6L545.1 102.8L544.9 104.5L543.8 104.6L542.6 107.4L541.5 107.7L541.5 106.7L541.9 104.9L542.5 104.3L541.4 102.4L540.5 100.8L539.4 100.4L538.6 99.0L536.9 98.4L535.7 97.1L533.8 96.9L531.8 95.4L529.3 93.4L527.5 91.5L526.6 88.4L525.4 88.0L523.3 86.9L522.1 87.4L520.7 88.9L519.7 89.1L517.4 90.9L512.4 90.0L508.8 91.1L508.5 93.0L508.7 94.8L506.3 97.0L503.0 97.7L502.8 98.7L501.2 100.5L500.2 103.1L501.2 105.0L499.7 106.4L499.2 108.5L497.2 109.2L495.3 111.6L492.0 111.7L489.6 111.6L487.9 112.8L486.9 114.0L485.6 113.7L484.7 112.6L484.0 110.8L481.6 110.3L480.5 111.1L479.1 110.7L477.8 111.0L478.2 108.5L478.1 106.5L476.9 106.2L476.3 105.0L476.6 102.9L477.7 101.7L477.9 100.4L478.5 98.5L478.5 97.1L478.0 96.0L477.9 94.9L478.1 92.6L477.1 91.2L480.8 88.9L483.9 89.5L487.3 89.5L489.9 90.0L492.0 89.8L496.1 90.0L497.4 88.0L497.9 81.7L495.4 78.4L493.6 76.8L489.8 75.6L489.6 73.3L492.8 72.6L496.9 73.4L496.2 69.9L498.5 71.2L504.2 68.8L504.9 66.2L507.0 65.6L508.9 65.0L510.2 64.2L512.2 59.6L515.4 58.3L517.4 58.4L517.8 57.8L519.8 57.6L520.3 58.3L521.9 56.8L521.3 55.6L521.1 53.9L520.0 52.2L519.8 49.2L520.2 48.3L520.8 47.4L522.9 47.3L523.6 46.4L525.4 45.6L525.5 47.1L524.8 48.1L525.2 48.9L526.4 49.4L525.9 50.5L525.2 50.2L523.6 52.4L524.4 53.9L524.5 55.0L526.9 55.7L526.9 56.8L529.3 56.2L530.6 55.4L533.4 56.6L534.6 57.6L536.1 56.7L539.7 55.3L542.6 54.3L545.0 54.8L545.3 55.5L547.6 55.5L548.0 54.2L551.1 53.2L550.3 50.7L550.1 48.4L551.1 46.5L553.1 45.5L555.3 47.8L557.1 47.7L557.2 45.4L557.3 43.6L556.5 44.0L554.9 43.0L554.4 41.3L557.2 40.4L560.0 40.0L562.6 40.5L564.9 40.4L567.3 38.8L564.7 37.4L560.6 37.6L556.7 38.7L553.1 39.3L551.6 37.7L549.2 36.8L549.4 33.9L548.0 31.3L548.8 29.6L550.6 27.8L555.1 24.7L556.5 24.1L556.1 22.9L552.8 21.6L549.2 22.4L547.4 24.4L547.9 26.1L544.7 28.4L540.7 30.9L539.5 35.0L541.4 37.0L543.7 38.6L542.0 42.0L539.6 42.6L539.2 47.6L538.2 50.5L535.3 50.2L534.1 52.6L531.4 52.7L530.5 49.9L528.3 46.4L526.3 42.2L524.6 40.4L520.3 43.9L517.2 44.5L514.0 43.0L513.1 39.9L512.1 33.1L514.1 31.3L519.9 28.8L524.1 25.9L527.8 22.0L532.5 16.6L535.8 14.5L541.2 11.1L545.6 9.9L549.1 10.1L551.9 7.8L555.7 7.9L559.3 7.4L566.2 9.4L563.7 10.1L566.4 11.8L568.3 10.9L572.1 12.5L578.1 13.1L586.9 16.3L589.0 17.6L589.6 19.4L587.6 20.9L584.3 21.6L574.1 19.5L572.6 19.9L576.6 21.9L577.8 26.1L580.9 27.0L582.8 27.7L582.7 26.3L581.0 25.1L582.2 24.0L588.0 25.8L589.6 25.1L587.6 23.0L591.9 20.3L594.0 20.5L596.3 21.4L597.0 19.5L594.7 17.9L595.2 16.2L593.2 14.5L599.4 15.4L601.1 16.9L598.5 17.3L599.0 18.8L601.0 19.8L604.1 19.2L604.1 17.4L608.1 16.1L614.7 13.7L616.3 13.8L614.8 15.5L617.6 15.8L618.8 14.9L622.7 14.8L625.4 13.6L628.5 15.3L630.1 13.5L627.3 11.9L628.0 11.0L634.5 11.8L637.8 12.7L647.0 15.8L647.7 14.4L644.9 12.9L644.5 12.3L641.9 12.1L641.9 10.8L639.8 8.7L639.3 7.8L641.9 5.4L642.0 3.0L643.2 2.5L649.0 3.2L650.3 4.7L649.5 6.8L651.2 7.7L652.9 9.5L654.3 13.3L657.5 14.9L657.5 16.8L655.3 20.7L657.9 21.1L658.3 20.1L660.3 19.4L660.2 18.0L661.4 16.7L659.3 15.2L659.4 13.4L657.0 13.1L655.7 11.6L655.9 8.9L652.0 6.7L654.7 4.9L653.2 3.0L654.2 3.0L656.1 4.4L656.7 7.0L659.2 7.5L657.2 5.6L660.0 4.5L664.2 4.4L668.9 5.9L665.7 3.7L663.8 0.9L666.9 0.4L671.9 0.5L676.0 0.2L673.4 -1.2L674.6 -2.9L676.8 -2.9L679.7 -4.2L684.7 -4.5L684.8 -5.2L689.8 -5.4L691.9 -4.9L695.2 -6.2L698.8 -6.2L698.4 -7.2L699.3 -8.3L703.0 -9.3L707.1 -8.5L705.0 -7.9L709.8 -7.5L711.4 -6.3L712.7 -6.9L718.4 -6.9L724.0 -5.7L726.5 -4.7L727.3 -3.4L725.8 -2.6L721.8 -1.2L721.0 -0.5L723.8 -0.1L727.4 0.6L728.7 0.1L731.3 1.7L731.6 1.1L734.4 0.6L741.3 1.1L742.9 2.3L751.8 2.7L750.0 0.7L754.7 1.1L758.0 1.1L762.6 2.5L765.2 4.2L765.1 5.3L769.7 7.4L774.0 8.5L773.2 5.7L777.7 6.9L780.5 6.2L785.4 7.0L786.1 6.2L789.9 6.6L785.8 4.1L787.3 3.0L807.7 4.7L811.2 6.3L818.9 8.3L826.7 7.8L831.4 8.3L834.4 9.4L836.4 11.4L839.9 12.1L842.1 11.6L845.7 11.5L850.3 12.0L853.9 11.7L860.5 14.2L862.1 13.3L858.3 11.5L857.7 10.3L865.3 11.1L869.5 10.9L877.2 12.2L120.2 13.4ZM626.3 96.8L628.0 99.1L629.2 99.2L630.1 100.1L628.1 100.4L628.1 102.9L627.8 104.0L627.0 104.7L627.3 106.3L628.5 108.7L631.1 109.4L633.2 111.0L636.9 111.6L640.9 110.7L641.0 109.9L640.1 107.7L639.9 104.3L637.7 103.2L637.9 101.0L636.2 100.8L636.2 98.1L638.8 98.9L640.9 97.9L638.6 95.9L637.5 94.1L635.6 94.9L635.8 97.3L634.6 95.2L634.3 94.4L634.7 93.1L634.0 92.0L630.8 90.9L629.1 88.0L627.6 87.2L627.3 86.2L629.8 86.5L629.4 84.1L631.4 83.6L633.7 84.1L633.5 81.0L632.6 79.1L630.1 79.2L627.9 78.4L625.3 79.8L623.1 80.5L622.4 82.4L620.0 82.9L618.2 86.2L621.0 89.2L621.2 91.3L624.6 95.1L626.3 96.8ZM298.9 13.0L296.9 14.0L294.6 13.2L292.7 13.5L290.7 12.2L293.1 11.4L295.4 10.2L297.1 11.0L298.0 11.5L298.3 12.0L298.9 13.0ZM129.2 6.5L129.6 6.4L131.3 6.4L133.3 7.2L132.6 7.6L129.7 8.2L126.7 8.4L129.2 6.5ZM310.3 12.0L308.5 14.8L312.7 12.6L314.2 14.4L312.3 16.4L313.2 18.3L316.7 16.3L319.6 13.9L321.5 10.9L324.4 11.1L327.3 11.5L329.3 12.9L328.7 14.2L326.3 15.7L326.9 17.2L325.9 18.5L320.6 20.5L317.4 20.9L315.6 20.1L314.1 21.5L310.7 23.8L309.4 25.1L305.7 27.0L302.5 27.2L300.0 28.4L298.8 30.3L296.0 30.6L291.9 33.0L287.6 36.2L285.4 38.5L283.4 42.0L286.5 42.5L286.1 45.2L286.0 47.5L289.6 46.9L293.3 48.2L295.0 49.4L296.0 50.8L298.6 51.6L300.5 52.9L304.3 53.1L306.8 53.4L305.2 56.0L304.7 59.1L305.0 62.5L307.5 65.4L309.7 64.4L312.2 61.3L312.9 56.4L311.9 54.8L316.3 53.4L319.8 51.3L322.0 49.2L322.7 47.2L322.2 44.6L320.4 42.4L324.5 39.3L324.7 36.6L326.1 32.1L328.0 31.4L331.4 32.2L333.6 32.5L335.8 31.8L337.5 32.7L339.5 34.4L339.7 35.5L343.6 35.8L342.5 38.2L341.8 41.9L343.7 42.4L344.7 44.2L348.6 42.5L352.1 39.2L354.1 37.9L354.9 40.5L356.5 44.3L357.8 47.9L356.3 49.8L358.8 51.5L360.4 53.2L363.9 54.0L365.1 54.9L365.3 57.5L367.1 57.9L367.7 59.1L366.9 62.5L364.8 63.7L362.8 64.8L358.5 65.9L354.7 68.4L350.5 68.9L345.5 68.3L341.8 68.3L339.2 68.5L336.5 70.7L332.9 72.1L328.1 76.3L324.4 79.2L326.6 78.6L331.9 74.5L337.8 71.9L341.6 71.6L343.3 73.1L340.4 75.2L340.2 78.6L340.3 81.0L343.2 82.6L347.4 82.1L350.8 78.6L350.4 80.9L351.7 82.0L348.1 84.1L342.1 86.0L339.3 87.3L335.9 89.6L334.0 89.3L334.6 86.6L339.7 84.0L335.6 84.1L332.7 84.5L332.9 85.5L329.8 87.1L326.9 88.2L324.0 89.1L322.0 91.2L321.5 91.7L321.0 93.4L321.4 95.1L322.5 95.2L322.5 94.0L323.1 94.7L322.6 95.7L320.8 96.2L319.6 96.1L317.5 96.7L316.4 96.8L314.9 97.0L312.5 97.9L316.4 97.3L317.0 97.9L313.2 98.9L311.5 98.9L311.7 98.5L310.7 99.4L311.4 99.5L310.3 101.9L307.7 104.3L307.8 103.5L307.2 103.3L306.6 102.5L306.7 104.3L307.2 104.8L306.9 106.1L305.8 107.3L303.7 109.9L303.5 109.8L304.8 107.6L303.8 106.3L304.2 103.7L303.3 105.0L303.4 107.1L301.9 106.6L303.3 107.6L302.7 110.7L303.3 110.9L303.3 112.0L303.0 115.3L300.7 117.7L297.8 118.6L295.7 120.5L294.3 120.7L292.7 121.9L292.1 123.0L288.7 125.1L286.9 126.7L285.2 128.6L284.3 130.9L284.3 133.1L284.7 135.9L285.4 138.2L285.1 139.6L285.7 143.4L285.3 145.6L284.9 146.8L283.9 148.8L283.0 149.2L281.8 148.8L281.6 147.4L280.7 146.7L279.8 143.9L279.0 141.4L278.8 140.1L279.8 138.0L279.4 136.2L277.9 133.5L276.9 133.0L273.9 134.4L273.5 134.3L272.5 132.8L271.0 132.0L267.9 132.4L265.7 132.0L263.6 132.2L262.3 132.7L262.6 133.6L262.3 134.9L262.7 135.6L262.1 136.0L261.2 135.5L260.1 136.1L258.2 136.0L256.6 134.3L254.2 134.7L252.4 134.0L250.7 134.2L248.3 134.9L245.3 137.4L242.3 138.8L240.5 140.3L239.5 141.8L239.0 144.0L238.8 145.6L239.1 146.7L239.1 146.7L239.1 146.7L237.5 149.5L236.5 151.8L235.5 156.2L235.0 157.8L235.1 159.5L235.7 161.1L235.8 163.6L237.3 166.0L237.6 167.9L238.5 169.5L241.2 170.3L242.2 171.7L244.7 170.8L246.8 170.4L249.0 169.9L250.8 169.3L252.7 168.0L253.6 166.1L254.2 163.4L254.9 162.4L256.8 161.6L259.8 160.8L262.2 160.9L263.9 160.7L264.5 161.4L264.1 162.9L262.4 164.8L261.5 166.8L261.9 167.4L261.3 168.8L260.3 171.3L259.7 170.5L259.1 170.5L259.1 171.0L259.6 171.0L259.4 171.9L258.8 173.3L259.0 173.8L258.5 174.9L258.7 175.2L258.2 176.9L257.5 177.7L257.0 177.8L256.3 179.0L257.2 179.5L257.5 179.1L258.2 179.5L258.5 179.6L259.2 179.0L259.9 179.0L260.2 179.3L260.6 179.1L261.9 179.4L263.1 179.3L264.1 178.9L264.4 178.6L265.3 178.7L265.9 179.0L266.7 178.9L267.2 178.6L268.4 179.1L268.9 179.1L269.6 179.7L270.4 180.5L271.3 181.0L271.9 181.8L271.7 182.1L271.5 182.9L271.6 184.1L270.9 185.2L270.5 186.4L270.3 187.9L270.3 188.7L270.3 190.2L269.8 190.5L269.5 191.9L269.6 192.7L269.0 193.5L269.0 194.4L269.4 194.9L270.0 196.7L271.0 198.0L272.2 199.4L273.1 200.5L273.0 201.2L274.1 201.3L274.4 201.1L275.1 201.9L276.5 201.6L277.7 200.8L279.4 200.2L280.4 199.2L281.9 199.4L281.8 199.7L283.4 199.8L284.6 200.4L285.4 201.4L286.4 202.2L287.8 202.3L290.0 200.1L291.2 199.8L291.3 198.7L292.0 196.0L293.6 194.5L295.4 194.4L295.7 193.7L297.8 194.0L300.1 192.4L301.2 191.7L302.7 190.1L303.6 190.3L304.3 191.1L303.7 192.2L303.5 193.0L301.9 193.4L302.7 194.8L302.6 196.5L301.2 198.4L302.2 200.9L303.4 200.7L304.1 198.4L303.3 197.3L303.3 194.8L306.9 193.5L306.6 192.0L307.6 191.0L308.5 193.3L310.4 193.3L312.1 195.1L312.1 196.2L314.6 196.2L317.6 195.9L319.1 197.3L321.2 197.7L322.8 196.7L322.9 195.9L326.3 195.7L329.6 195.6L327.2 196.6L328.1 198.1L330.3 198.4L332.3 200.0L332.7 202.5L334.1 202.5L335.2 203.2L336.9 204.4L338.6 206.5L338.6 208.2L339.6 208.2L341.1 209.8L342.1 210.9L345.5 211.6L345.8 211.0L348.0 210.8L351.0 211.6L351.9 212.0L354.0 212.7L356.8 215.5L357.3 216.8L358.2 216.6L358.9 218.4L360.4 224.0L361.9 224.6L361.9 226.8L359.8 229.5L360.7 230.4L365.6 230.9L365.7 234.2L367.8 232.0L371.3 233.2L376.0 235.2L377.3 237.0L376.9 238.8L380.1 237.8L385.5 239.5L389.7 239.4L393.8 242.1L397.4 245.7L399.6 246.6L402.0 246.7L403.0 247.8L404.0 251.9L404.5 253.8L403.5 259.1L402.2 261.2L398.4 265.7L396.8 269.4L394.8 272.2L394.1 272.2L393.5 274.6L394.0 280.7L393.4 285.6L393.3 287.8L392.5 289.0L392.3 293.4L389.8 297.6L389.5 300.9L387.4 302.3L387.0 304.3L384.0 304.3L379.8 305.5L378.1 307.0L375.1 307.9L372.2 310.5L370.2 313.7L370.1 316.1L370.7 317.9L370.6 321.2L370.2 322.8L368.5 324.6L366.3 330.3L364.3 332.8L362.7 334.4L361.9 337.4L360.5 339.3L359.7 341.3L357.0 343.1L355.0 342.5L353.6 342.8L350.9 341.4L349.2 341.5L347.3 339.7L347.4 341.4L351.2 344.2L351.2 346.4L353.1 347.8L353.2 349.4L351.5 353.6L348.0 355.3L343.0 356.0L340.1 355.6L341.0 357.6L341.0 360.0L341.9 361.6L340.6 362.7L338.1 363.2L335.3 362.0L334.5 362.8L335.7 366.0L337.6 367.0L338.8 366.0L339.9 367.6L337.8 368.6L336.3 370.6L336.7 373.8L336.6 375.5L334.2 375.5L332.7 377.2L332.7 379.5L335.8 381.8L338.3 382.5L338.3 385.3L335.9 387.1L335.4 390.7L333.6 392.0L333.1 393.4L334.9 396.6L337.1 398.4L336.1 398.3L333.9 398.2L333.0 399.0L331.2 400.1L331.9 403.0L330.9 403.0L327.8 402.1L324.3 399.9L320.7 398.2L319.2 396.2L319.2 394.4L317.3 392.3L315.1 387.0L315.2 384.0L317.0 381.5L312.9 380.6L314.4 377.8L313.7 372.5L316.8 373.7L316.3 367.1L314.3 366.2L314.6 370.2L312.9 369.8L312.4 365.2L311.7 359.2L312.3 357.0L310.8 353.9L309.7 350.2L310.8 350.1L311.2 344.9L311.9 339.7L312.1 334.9L310.5 330.1L310.8 327.4L309.8 323.4L310.7 319.4L310.2 313.1L310.1 306.4L310.0 299.2L309.2 293.9L308.2 289.3L305.2 287.5L304.8 286.1L299.1 282.9L293.8 279.4L291.5 277.4L290.1 274.7L290.5 273.8L287.8 269.5L284.7 263.6L281.7 257.2L280.5 255.7L279.5 253.3L277.2 251.2L275.2 249.9L276.0 248.5L274.6 245.4L275.4 243.2L277.6 241.1L279.0 238.7L278.4 237.3L277.3 238.8L275.6 237.4L276.2 236.5L275.7 233.6L276.7 233.1L277.2 231.1L278.2 229.0L278.0 227.7L279.6 227.0L281.5 225.7L281.1 224.7L282.2 224.5L282.1 222.9L282.7 221.7L284.1 221.5L285.3 219.5L286.4 217.8L285.4 217.0L286.0 215.1L285.5 212.2L286.1 211.3L285.7 208.6L284.7 206.9L283.8 206.0L283.3 204.2L284.0 203.4L283.3 203.2L282.9 202.1L281.6 201.2L280.3 201.4L279.7 202.5L278.5 203.3L277.9 203.4L277.6 204.1L278.9 205.9L278.1 206.3L277.7 206.7L276.4 206.9L276.0 205.0L275.6 205.5L274.7 205.3L274.2 204.1L273.1 203.8L272.4 203.5L271.2 203.5L271.0 204.2L270.8 203.7L269.3 203.0L268.8 202.3L269.1 201.7L269.1 201.0L268.3 200.2L267.3 199.6L266.4 199.2L266.2 198.3L265.5 197.7L265.7 198.6L265.1 199.4L264.5 198.5L263.6 198.2L263.3 197.5L263.4 196.5L263.8 195.5L263.1 195.1L263.7 194.4L262.9 193.4L261.7 192.1L261.2 191.0L260.1 190.0L258.8 188.6L259.2 188.1L259.6 188.6L259.8 188.3L259.4 187.3L258.6 187.0L258.2 187.8L256.7 187.8L255.7 187.4L254.6 186.8L253.1 186.6L252.4 185.9L251.0 185.3L249.3 185.3L248.1 184.6L246.8 183.3L244.1 179.8L242.8 178.8L240.6 177.9L239.0 178.2L236.7 179.4L235.3 179.7L233.4 178.9L231.4 178.3L229.1 176.8L227.1 176.3L224.2 174.8L222.1 173.3L221.5 172.4L220.0 172.2L217.4 171.2L216.5 169.7L213.8 167.9L212.8 165.8L212.4 164.3L213.4 163.9L213.3 163.0L214.0 162.2L214.3 161.1L213.6 159.6L213.6 158.3L213.0 156.7L211.3 153.5L209.1 150.9L208.2 148.9L206.2 147.6L205.9 146.8L206.8 144.8L205.6 144.0L204.4 142.5L204.3 140.2L202.9 139.9L201.8 138.2L201.0 136.6L201.2 135.6L200.4 133.2L200.2 130.7L200.6 129.5L199.1 128.2L198.1 128.3L196.9 127.4L196.1 128.7L196.0 130.3L195.6 132.7L196.1 134.1L197.5 136.3L197.7 137.1L198.0 137.3L198.1 138.4L198.6 138.4L198.6 140.5L199.2 141.3L199.4 142.4L200.7 144.1L200.9 147.1L201.4 148.5L201.8 150.0L201.5 151.7L202.8 151.9L203.6 153.3L204.2 154.8L204.1 155.4L202.7 156.5L202.2 156.5L201.9 154.6L200.5 152.7L198.9 151.1L197.7 150.3L198.3 147.9L198.4 146.2L197.3 145.2L195.8 143.7L195.4 144.2L194.9 143.3L193.5 142.5L192.4 140.6L192.6 140.4L193.7 140.6L195.0 139.4L195.5 137.9L194.1 135.6L192.8 134.7L192.4 132.7L192.0 130.5L191.6 128.0L191.4 125.0L191.5 123.4L190.4 121.5L189.3 121.1L189.4 120.2L187.9 120.0L187.3 119.2L185.0 118.8L184.5 118.3L184.8 116.6L183.5 113.3L183.1 108.8L183.4 108.1L182.7 107.0L181.8 104.3L182.6 101.7L182.0 99.9L183.8 97.3L184.9 94.5L185.2 92.0L187.7 89.0L191.2 83.3L192.9 79.0L193.6 76.3L193.7 74.9L194.3 74.3L197.3 75.3L197.0 78.3L198.1 77.5L199.0 74.9L199.6 72.3L199.3 72.3L196.3 69.2L195.3 67.9L191.7 66.6L192.0 63.9L193.6 62.0L191.3 60.7L192.5 58.2L191.1 56.0L192.1 54.4L191.6 53.3L190.2 52.3L191.4 49.7L190.2 47.2L191.1 44.4L189.0 44.2L185.4 44.2L183.3 43.3L181.0 40.2L179.3 39.7L176.2 38.6L172.8 38.9L169.5 37.5L167.9 36.3L164.8 36.9L163.5 38.9L162.1 39.1L158.9 39.7L156.0 40.7L153.0 41.4L154.2 39.6L157.8 36.7L161.0 35.8L161.0 35.1L156.7 36.7L153.4 38.7L148.2 40.8L148.6 42.2L144.5 44.3L141.0 45.6L137.9 46.5L136.1 47.8L131.1 49.4L129.2 50.8L125.3 52.1L123.9 51.9L121.0 52.7L117.7 53.7L114.9 54.7L110.1 55.6L110.2 55.1L114.0 53.7L117.1 52.8L121.0 51.1L124.2 50.8L126.5 49.5L131.3 47.7L132.3 47.1L135.0 46.1L137.4 43.8L140.1 42.1L136.6 43.0L136.4 42.4L134.1 43.5L134.0 42.0L132.4 43.1L132.9 41.6L129.5 42.8L128.1 42.8L129.6 41.0L131.0 39.9L130.5 38.9L127.0 39.5L126.4 38.1L125.5 37.4L127.2 35.7L126.7 34.5L129.2 32.8L132.7 31.2L135.0 29.7L137.0 29.5L138.1 30.0L141.3 28.6L142.7 28.8L145.3 28.0L146.2 26.7L145.5 26.1L148.2 25.0L146.9 25.1L143.9 25.7L142.6 26.3L141.5 25.7L138.0 26.0L135.5 25.3L135.9 24.2L134.9 22.6L139.2 21.4L145.6 20.0L147.4 20.0L145.5 21.4L150.2 21.3L150.4 19.6L148.9 18.5L148.9 17.1L148.2 15.9L146.3 15.1L149.1 13.6L153.0 13.6L157.1 12.3L159.1 11.0L162.7 9.7L165.1 9.4L170.5 8.2L172.2 8.4L177.0 7.0L179.5 7.5L179.7 8.7L181.2 8.2L184.5 8.4L183.7 9.0L186.4 9.4L188.8 9.2L192.3 10.0L196.0 10.3L197.3 10.6L200.5 10.2L202.9 11.0L204.7 11.4L208.0 12.0L210.1 13.3L212.0 13.6L215.0 12.5L218.3 11.6L221.1 11.9L225.4 10.8L229.5 10.1L229.9 11.2L232.0 10.6L233.7 9.3L234.8 9.6L236.2 12.0L240.6 10.2L239.1 12.2L242.0 11.8L243.5 11.0L245.9 11.1L248.2 12.3L252.3 13.3L254.8 13.8L257.0 13.6L258.8 15.0L254.7 16.3L258.1 16.9L264.1 16.6L266.3 16.1L267.3 17.8L270.7 16.4L269.4 15.2L271.5 14.3L274.2 14.1L276.1 13.9L277.3 14.5L278.3 16.0L280.9 15.8L283.8 17.0L287.4 16.6L290.5 16.7L291.4 15.0L293.6 14.5L296.3 15.4L294.5 18.0L297.4 15.8L299.0 15.9L301.8 13.1L300.7 11.5L299.0 10.4L301.2 7.4L305.0 5.5L307.5 5.9L308.7 7.1L309.5 10.1L306.8 11.4L310.3 12.0ZM268.8 2.3L266.7 3.5L271.9 2.7L273.6 4.0L277.1 2.7L278.2 3.6L277.8 6.2L279.7 5.1L280.5 2.4L282.6 2.0L284.2 2.4L285.7 3.5L284.9 6.0L284.1 7.9L286.6 9.3L289.4 10.5L288.3 11.7L284.7 11.9L285.3 13.0L283.9 14.0L280.3 13.6L277.2 12.8L274.7 13.0L270.0 13.9L263.3 14.4L260.3 14.6L260.2 13.3L257.9 12.6L255.8 12.9L255.0 10.7L256.6 10.4L260.2 10.0L263.1 10.1L266.2 9.6L262.7 9.0L258.0 9.2L255.1 9.1L254.9 8.2L260.6 7.1L257.4 7.1L254.4 6.4L257.9 4.4L260.3 3.4L267.2 1.8L268.8 2.3ZM289.1 1.5L285.9 3.2L284.2 1.4L285.2 1.0L288.0 0.9L289.1 1.5ZM345.7 2.3L345.4 3.1L343.3 3.0L341.1 2.9L338.7 3.3L338.2 3.1L336.8 1.7L337.5 0.8L338.6 0.6L343.0 0.9L345.7 2.3ZM325.0 2.2L325.5 3.8L328.8 1.7L334.6 0.6L336.4 3.3L335.0 5.1L339.5 4.3L342.1 3.3L345.9 4.6L348.0 5.9L347.6 7.0L351.8 6.4L353.0 8.1L357.5 9.2L358.8 10.3L359.6 12.8L355.1 14.1L359.2 15.9L362.3 16.5L364.3 19.0L367.6 19.2L366.1 21.2L361.0 24.5L358.8 23.2L356.5 20.5L353.6 20.9L352.6 22.5L354.2 24.1L356.6 25.4L357.2 26.2L357.4 29.0L355.8 31.1L353.3 30.3L348.7 28.0L350.8 30.5L352.4 32.2L352.4 33.2L346.8 32.1L342.7 30.4L340.6 29.0L341.8 28.2L339.2 26.7L336.6 25.4L336.3 26.2L329.7 26.6L328.3 25.7L330.8 23.6L334.9 23.5L339.6 23.2L339.4 22.2L340.8 20.8L344.9 18.0L344.9 16.8L344.6 15.9L342.0 14.5L338.2 13.6L340.0 12.9L338.7 11.2L336.9 11.1L335.8 10.1L334.2 11.0L330.2 11.3L322.9 10.7L319.0 9.9L315.8 9.5L314.7 8.5L317.7 7.3L314.7 7.3L315.9 4.6L319.1 2.3L321.9 1.2L327.6 0.5L325.0 2.2ZM298.4 0.4L300.3 0.9L304.2 0.6L304.1 1.4L301.3 2.6L303.5 3.8L301.4 6.1L297.3 7.2L295.5 7.0L294.8 5.9L291.3 3.9L291.9 3.1L295.9 3.4L295.0 1.7L298.4 0.4ZM792.6 2.0L789.6 2.1L785.1 1.8L784.6 1.6L785.4 0.6L787.6 0.4L791.6 1.4L792.6 2.0ZM310.8 3.2L307.2 5.2L304.9 5.1L305.3 2.8L306.3 1.5L308.2 0.4L310.7 -0.3L314.9 -0.3L318.3 0.4L313.6 2.7L310.8 3.2ZM251.8 6.8L245.2 8.2L245.2 7.0L241.7 5.6L243.2 4.7L246.9 2.5L250.3 0.8L249.9 -0.8L257.1 -1.2L259.5 -0.6L264.5 -0.5L265.7 0.3L266.9 1.4L263.7 2.0L257.1 3.9L252.9 5.7L251.8 6.8ZM801.3 -2.8L800.2 -1.8L796.8 -2.0L791.8 -3.0L791.3 -3.8L795.5 -3.4L801.3 -2.8ZM314.2 -2.5L312.3 -1.5L309.6 -1.7L307.7 -2.4L309.6 -3.5L313.0 -4.2L314.1 -3.3L314.2 -2.5ZM788.6 -4.0L789.3 -2.1L781.8 -2.2L779.2 -1.6L773.4 -3.2L772.4 -5.0L774.5 -5.4L779.8 -5.3L788.6 -4.0ZM308.1 -6.9L308.6 -5.7L307.6 -4.5L305.1 -2.6L301.6 -2.3L299.8 -2.7L301.1 -4.2L297.7 -4.0L299.3 -5.9L301.3 -5.9L305.0 -6.7L307.6 -6.6L308.1 -6.9ZM287.9 -5.6L287.8 -4.7L289.9 -5.1L291.9 -5.0L291.2 -3.8L288.9 -2.6L281.8 -2.2L275.7 -1.1L272.6 -1.0L273.1 -1.9L278.3 -3.0L269.0 -2.7L266.7 -3.1L271.8 -5.6L274.4 -6.3L279.1 -5.5L281.2 -4.0L284.5 -3.8L283.9 -6.2L286.6 -7.1L288.3 -6.8L287.9 -5.6ZM620.7 8.7L619.5 8.9L612.6 8.5L611.6 7.4L607.5 6.6L606.7 5.2L608.6 4.6L607.9 3.2L611.0 1.0L609.0 0.6L612.9 -1.6L611.8 -2.8L615.6 -4.1L621.3 -5.7L627.6 -6.2L630.4 -7.1L634.0 -7.4L636.0 -6.5L635.1 -5.7L628.8 -4.4L623.4 -3.2L618.4 -0.8L616.6 1.7L614.4 4.3L615.8 6.5L620.7 8.7ZM316.3 -7.8L317.8 -7.0L321.7 -7.0L322.7 -6.2L321.6 -5.3L323.4 -4.7L324.2 -4.1L326.8 -4.0L329.5 -3.8L333.1 -4.3L337.2 -4.6L340.3 -4.4L341.8 -3.4L341.6 -2.4L339.9 -1.7L336.5 -1.1L334.2 -1.5L328.1 -1.1L324.0 -1.0L321.0 -1.3L316.3 -2.2L316.6 -3.6L317.4 -4.8L316.3 -5.9L312.5 -6.2L310.9 -7.0L312.5 -8.0L316.3 -7.8ZM275.8 -9.2L273.6 -7.3L271.2 -6.4L269.2 -6.3L264.5 -5.2L260.9 -4.8L258.8 -5.4L264.1 -7.2L269.8 -8.8L272.8 -8.8L275.8 -9.2ZM287.6 -9.3L283.3 -8.6L281.2 -9.4L283.6 -10.1L286.6 -10.4L289.0 -10.0L287.6 -9.3ZM548.7 -9.7L544.6 -8.7L541.1 -9.2L542.3 -9.9L541.0 -10.6L544.8 -11.1L545.8 -10.2L548.7 -9.7ZM316.2 -10.1L312.9 -9.7L311.8 -10.2L311.8 -11.1L312.6 -12.1L315.0 -12.0L316.0 -11.8L317.5 -11.0L316.2 -10.1ZM308.6 -10.8L308.4 -9.8L305.5 -10.1L303.1 -10.8L298.9 -10.9L301.5 -11.6L299.8 -12.2L300.6 -13.1L304.0 -12.8L308.3 -11.9L308.6 -10.8ZM702.9 -10.7L693.0 -9.8L693.4 -12.9L694.7 -13.2L696.3 -13.0L702.5 -11.7L702.9 -10.7ZM535.4 -14.0L542.0 -12.3L537.4 -11.4L536.6 -9.6L535.0 -9.1L534.4 -7.1L532.1 -7.0L527.7 -8.5L529.3 -9.4L526.3 -10.1L522.4 -12.1L520.7 -13.9L525.7 -14.7L526.9 -13.9L529.5 -13.9L530.1 -14.7L532.9 -14.8L535.4 -14.0ZM548.6 -15.6L552.5 -14.8L550.0 -13.6L544.6 -13.3L538.9 -13.7L538.4 -14.3L535.7 -14.4L533.5 -15.4L539.1 -16.0L542.0 -15.5L543.7 -16.2L548.6 -15.6ZM596.5 -15.9L594.1 -15.6L592.5 -15.5L592.5 -15.1L590.5 -14.7L588.2 -15.2L588.9 -15.9L584.7 -16.0L588.1 -16.4L590.9 -16.4L591.6 -15.8L592.4 -16.4L594.0 -16.7L597.0 -16.3L596.5 -15.9ZM691.7 -12.1L687.8 -11.8L681.9 -12.5L677.8 -13.4L674.8 -15.0L671.8 -15.5L675.0 -17.0L678.5 -17.5L683.3 -16.4L690.0 -14.2L691.7 -12.1ZM336.4 -13.9L338.0 -13.2L334.8 -12.5L329.7 -10.7L326.2 -10.5L322.5 -10.8L321.3 -11.8L322.1 -12.7L324.2 -13.3L320.7 -13.3L319.4 -14.0L319.3 -15.1L321.6 -16.0L323.7 -16.7L325.7 -16.9L325.5 -17.4L329.9 -17.5L331.0 -16.3L333.7 -15.8L336.3 -15.4L336.4 -13.9ZM377.6 -21.3L382.3 -21.1L385.9 -20.9L388.8 -20.3L388.2 -19.8L383.0 -18.9L378.2 -18.5L376.2 -18.0L380.2 -18.0L374.8 -16.7L371.2 -16.1L366.6 -14.2L362.4 -13.9L360.8 -13.4L354.9 -13.1L357.3 -12.8L355.7 -12.4L356.4 -11.3L354.0 -10.5L350.5 -9.8L348.9 -8.8L345.6 -8.1L345.5 -7.5L348.9 -7.6L348.5 -7.0L342.3 -5.5L337.6 -6.2L331.6 -5.8L328.8 -6.1L325.2 -6.3L325.9 -7.5L330.0 -8.0L330.4 -9.8L331.8 -9.9L336.1 -8.9L334.7 -10.4L332.0 -10.9L334.3 -11.8L338.2 -12.4L339.4 -13.2L337.5 -14.1L337.8 -15.3L342.9 -15.2L344.1 -14.9L347.8 -15.7L343.8 -16.0L337.2 -15.9L334.6 -16.6L334.0 -17.5L332.6 -18.1L333.0 -18.8L336.2 -19.2L338.4 -19.3L342.4 -19.6L345.9 -20.4L348.1 -20.3L349.4 -19.7L352.0 -20.8L354.8 -21.1L358.2 -21.3L363.8 -21.4L364.6 -21.2L370.1 -21.5L373.9 -21.4L377.6 -21.3ZM452.5 -22.1L463.2 -20.5L459.6 -19.8L452.6 -19.7L442.7 -19.5L443.5 -19.1L450.0 -19.3L455.3 -18.6L459.1 -19.2L460.4 -18.5L458.0 -17.3L462.9 -18.1L472.0 -18.9L477.4 -18.5L478.3 -17.6L470.5 -16.0L469.4 -15.5L463.3 -15.1L467.6 -15.0L465.1 -13.3L463.2 -11.8L462.8 -9.1L464.9 -7.5L461.8 -7.4L458.4 -6.7L461.8 -5.3L461.9 -3.2L459.8 -3.0L462.0 -0.8L457.5 -0.6L459.7 0.5L458.9 1.4L455.9 1.8L453.1 1.8L455.3 3.6L455.2 4.8L451.3 3.7L450.1 4.4L452.8 5.0L455.2 6.7L455.6 8.8L451.8 9.3L450.4 8.3L448.1 6.8L448.5 8.6L445.8 10.0L451.3 10.1L454.2 10.2L448.1 12.6L442.0 14.8L435.6 15.7L433.2 15.7L430.8 16.8L427.1 19.7L422.0 21.7L420.5 21.8L417.4 22.5L414.1 23.2L411.8 24.9L411.2 26.9L409.6 28.8L405.4 31.1L405.7 33.3L404.0 35.7L402.1 38.6L398.9 38.8L396.2 36.4L391.7 36.4L389.9 34.8L389.3 31.9L386.6 28.4L386.1 26.5L386.6 24.0L384.5 21.4L386.0 19.3L384.9 18.3L388.2 15.1L391.8 14.1L393.1 12.9L394.3 10.8L391.5 11.8L390.2 12.2L388.2 12.5L385.9 11.7L386.5 9.8L387.9 8.4L389.9 8.3L393.8 9.1L390.9 7.4L389.4 6.4L387.2 6.8L385.8 6.2L389.1 3.7L388.2 2.7L387.4 0.9L386.2 -1.8L384.2 -2.8L384.7 -3.9L380.2 -5.4L376.1 -5.5L370.7 -5.4L365.8 -5.2L364.0 -6.0L361.6 -7.6L367.2 -8.4L371.2 -8.5L363.3 -9.1L359.6 -10.1L360.5 -11.0L368.5 -12.2L376.3 -13.3L377.6 -14.1L373.1 -15.0L375.4 -15.9L383.0 -17.4L385.9 -17.6L385.8 -18.6L390.6 -19.1L396.5 -19.5L402.1 -19.5L403.7 -18.8L409.3 -20.0L413.1 -19.2L415.6 -19.0L419.0 -18.3L415.3 -19.5L416.1 -20.3L423.0 -21.5L429.2 -21.4L431.9 -22.1L438.3 -22.3L452.5 -22.1Z"/></g>
+          <rect x="0" y="0" width="1000" height="52" fill="url(#topfade)" pointer-events="none"/>
+          <g id="relayPaths"></g>
+          <g id="relayPins"></g>
+        </svg>
+
+        <p class="map-note" id="mapNote" hidden>
+          <span aria-hidden="true">📌</span>
+          <span>점선 회색 핀은 서비스 소개용 <b>예시 카드</b>예요. 실제 친구가 올린 카드는 진한 핀으로 표시돼요.</span>
+        </p>
+        <div class="map-tools">
+          <label class="switch" id="demoToggleWrap">
+            <input type="checkbox" id="demoToggle"> 예시 카드 보기
+          </label>
+          <span class="live" id="liveCount"><span class="dot" aria-hidden="true"></span><span id="liveText">실제 카드 0장</span></span>
+        </div>
+
+        <div class="map-legend">
+          <span class="hint"><span class="k"></span> 핀을 눌러 친구의 릴레이 카드를 열어 보세요</span>
+          <span class="me">점선 = 바통이 지나간 길</span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <article class="relay-card" id="relayCard" aria-live="polite"></article>
+      </div>
+    </div>
+
+    <div class="feed" aria-labelledby="feed-title">
+      <div class="feed-head">
+        <h3 id="feed-title">이 주제의 릴레이 카드</h3>
+        <span id="feedCount">0장</span>
+      </div>
+      <div class="feed-track" id="feedTrack"></div>
+    </div>
+  </section>
+
+  <!-- ================= COMPOSE ================= -->
+  <section class="wrap sec" id="compose" aria-labelledby="compose-title">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">02 · MY TURN</span>
+        <h2 id="compose-title">이제, 내 차례예요</h2>
+        <p>주제와 도시를 고르고 사진 한 장과 한두 문장을 쓰면 돼요. 오른쪽에서 다른 나라 말로 어떻게 바뀌는지 바로 보여요. 올리면 지도와 지구촌 도감에 바로 나타나요.</p>
+      </div>
+    </div>
+
+    <div class="compose">
+      <form class="compose-card" id="composeForm" novalidate>
+        <div class="steps">
+          <div class="step">
+            <span class="step-no">1</span>
+            <div>
+              <span class="step-label">어떤 주제로 이어 쓸까요?</span>
+              <div class="chips" id="topicChips" role="group" aria-label="주제 선택">
+                <button type="button" class="chip" data-topic="beaver" aria-pressed="true" style="--tone:#0E7C7B">🦫 #Beaver 비버</button>
+                <button type="button" class="chip" data-topic="ai" aria-pressed="false" style="--tone:#6C5CE7">🤖 #AI AI실험</button>
+                <button type="button" class="chip" data-topic="daily" aria-pressed="false" style="--tone:#E4572E">🏘️ #Daily 일상</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step-no">2</span>
+            <div>
+              <span class="step-label">누가, 어디서 쓰나요?</span>
+              <div class="field-row">
+                <input class="input" id="authorName" type="text" maxlength="20" placeholder="이름 또는 별명 (예: 시연)" autocomplete="nickname" aria-label="이름 또는 별명">
+                <select class="select" id="citySelect" aria-label="도시 선택"></select>
+              </div>
+              <p class="lang-hint">목록에 없으면 가까운 큰 도시를 골라 주세요. 이름은 별명도 괜찮아요.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step-no">3</span>
+            <div>
+              <span class="step-label">사진 한 장 (선택)</span>
+              <button class="photo-box" type="button" id="photoPick">
+                <span class="ic" aria-hidden="true">📷</span>
+                <span class="tx">
+                  <b id="photoPickTitle">사진 올리기</b>
+                  <span id="photoPickSub">휴대폰 사진도 괜찮아요 · 5MB까지</span>
+                </span>
+              </button>
+              <input type="file" id="photoInput" accept="image/*" hidden>
+              <div class="photo-prev" id="photoPrev">
+                <img id="photoPrevImg" alt="올릴 사진 미리보기">
+                <button class="photo-clear" type="button" id="photoClear">사진 빼기</button>
+                <p class="photo-meta" id="photoMeta"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step-no">4</span>
+            <div>
+              <span class="step-label">오늘 본 것을 한두 문장으로</span>
+              <div class="week-badge" id="weekBadge">⏳ 이번 주 질문으로 쓰는 중</div>
+              <textarea id="postText" maxlength="200" placeholder="예) 오늘 우리 동네 개울에서 비버 댐을 찾았어요"></textarea>
+              <div class="ta-meta">
+                <span>한두 문장이면 충분해요 · 200자까지</span>
+                <span><b id="charCount">0</b> / 200</span>
+              </div>
+              <p class="lang-hint" id="langHint">한국어로 쓰면 <b>영어</b>로, 영어로 쓰면 <b>한국어</b>로 자동으로 바뀌어요.</p>
+              <div class="examples" id="examples">
+                <span class="ex-label">이렇게 써 볼까요?</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="compose-actions">
+          <button class="btn btn-primary" type="submit" id="submitBtn" disabled>릴레이 이어쓰기</button>
+          <p class="compose-note" id="composeNote">누르면 이 주제의 릴레이 카드와 지구촌 도감에 바로 반영돼요. 올린 글과 사진은 이 페이지를 여는 모든 사람이 볼 수 있어요.</p>
+        </div>
+      </form>
+
+      <aside class="preview" aria-labelledby="pv-title">
+        <div class="pv-head">
+          <span id="pv-title">번역 미리보기</span>
+          <span class="pv-pill live" id="pvPill">실시간 번역</span>
+        </div>
+        <p class="pv-en empty" id="pvEn">문장을 쓰면 여기에 상대 나라 말이 나타나요.</p>
+        <p class="pv-ko" id="pvKo"></p>
+        <div class="pv-hint" id="pvHint">
+          <b>💡 AI 문화 힌트</b>
+          <span id="pvHintText">레오(캐나다)는 비버 댐을 “자연의 설계도”라고 불러요. 물이나 댐 이야기를 넣으면 답장이 빨라져요.</span>
+        </div>
+        <div class="pv-flow" aria-hidden="true">
+          <div class="pv-step"><span>1</span><b>내 문장</b><em>내 언어로 편하게</em></div>
+          <div class="pv-arrow">→</div>
+          <div class="pv-step"><span>2</span><b>자동 번역</b><em>상대 나라 말로</em></div>
+          <div class="pv-arrow">→</div>
+          <div class="pv-step"><span>3</span><b>친구의 답장</b><em>자기 동네 버전</em></div>
+        </div>
+        <p class="pv-warn" id="pvWarn"></p>
+        <p class="pv-note" id="pvNote">번역은 무료 공개 번역 API(MyMemory)로 해요. 잠시 응답이 없으면 미리 준비된 단어 사전으로 대신 옮겨요. 올린 글은 한국어와 영어 두 가지로 함께 저장돼요.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= ATLAS ================= -->
+  <section class="wrap sec" id="atlas" aria-labelledby="atlas-title">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">03 · WORLD ATLAS</span>
+        <h2 id="atlas-title">지구촌 도감</h2>
+        <p>해마다 다른 나라 친구가 이어 줄수록 칸이 채워져요. 12칸을 모으면 세계 지도가 완성됩니다.</p>
+      </div>
+    </div>
+
+    <div class="atlas-card">
+      <div class="atlas-top">
+        <div>
+          <h2 style="font-size:1.1rem">지금까지 모인 나라</h2>
+          <p>내가 이어 쓴 카드도 도감에 내 이름으로 들어가요.</p>
+        </div>
+        <div class="atlas-count"><b id="atlasCount">0</b><span> / 12</span><em>모은 카드</em></div>
+      </div>
+      <div class="bar" role="progressbar" aria-labelledby="atlas-title" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="atlasBarWrap">
+        <span id="atlasBar" style="width:0%"></span>
+      </div>
+      <div class="stamps" id="stamps"></div>
+      <div class="atlas-legend">
+        <span><i class="k1"></i>실제로 올라온 나라</span>
+        <span><i class="k2"></i>예시 카드의 나라</span>
+      </div>
+      <p class="atlas-note" id="atlasNote">첫 번째 카드를 기다리고 있어요. 친구가 글을 올리면 그 나라 칸이 채워져요.</p>
+    </div>
+  </section>
+
+  <!-- ================= WHY ================= -->
+  <section class="wrap sec" id="why" aria-labelledby="why-title">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">04 · WHY BATON</span>
+        <h2 id="why-title">숏폼과 무엇이 다를까?</h2>
+        <p>짧게 보여 주는 건 그대로 가져오되, 남는 것은 ‘내 기록’과 ‘이어진 사람’이에요.</p>
+      </div>
+    </div>
+
+    <div class="why-grid">
+      <div class="cmp">
+        <div class="cmp-row">
+          <div class="cmp-cell old"><b>인스타 · 틱톡</b>내 사진을 올리고 좋아요를 기다린다</div>
+          <div class="cmp-vs">VS</div>
+          <div class="cmp-cell new"><b>바통</b>내 일상을 올리면 다음 친구가 자기 동네로 이어 쓴다</div>
+        </div>
+        <div class="cmp-row">
+          <div class="cmp-cell old"><b>성공의 기준</b>조회수와 팔로워</div>
+          <div class="cmp-vs">VS</div>
+          <div class="cmp-cell new"><b>성공의 기준</b>이어진 나라 수, 릴레이가 몇 칸까지 갔는지</div>
+        </div>
+        <div class="cmp-row">
+          <div class="cmp-cell old"><b>다음에 볼 것</b>알고리즘이 정해 준 다음 영상</div>
+          <div class="cmp-vs">VS</div>
+          <div class="cmp-cell new"><b>다음에 볼 것</b>내가 고른 주제방과 다음 순서의 친구</div>
+        </div>
+        <div class="cmp-row">
+          <div class="cmp-cell old"><b>남는 것</b>금방 사라지는 15초</div>
+          <div class="cmp-vs">VS</div>
+          <div class="cmp-cell new"><b>남는 것</b>주 1회 타임캡슐과 지구촌 도감 카드</div>
+        </div>
+      </div>
+
+      <div class="devices">
+        <div class="device"><div class="ic">⏳</div><h4>주 1회 타임캡슐</h4><p>매주 금요일에만 질문이 열려요. 기다리는 시간이 설렘이 됩니다.</p></div>
+        <div class="device"><div class="ic">🌐</div><h4>자동 번역 + 문화 힌트</h4><p>모국어로 써도 상대 나라 말로. 사진 속 문화 차이는 말풍선으로 설명해요.</p></div>
+        <div class="device"><div class="ic">✏️</div><h4>세 줄이면 충분</h4><p>길게 찍지 않아도 돼요. 사진 한 장과 세 줄이 릴레이의 한 칸이에요.</p></div>
+        <div class="device"><div class="ic">🗺️</div><h4>모으는 재미</h4><p>릴레이 카드가 도감 스탬프가 돼요. 12칸을 채우면 세계 지도가 완성돼요.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div style="max-width:52em">
+        <div class="foot-brand">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0E7C7B"/><path d="M9.5 22.5 L21.5 10.5" stroke="#FBF6EC" stroke-width="3.4" stroke-linecap="round"/><circle cx="22.6" cy="21.4" r="3.1" fill="#F2B33D"/></svg>
+          <span>바통 BATON</span>
+        </div>
+        <p class="foot-note">‘각 지역의 해외 친구들과 자기 일상을 사진으로 나누는 공간’ — 시연(Bobo)이 2026 코리아헤럴드 영어스피치에서 발표한 아이디어를, 친구들이 실제로 써 볼 수 있는 페이지로 옮겼습니다.</p>
+        <p class="foot-fine">
+          회색 점선 핀과 ‘예시’ 표시가 붙은 카드는 아이디어를 보여 주기 위해 지어낸 예시입니다.
+          실제로 올린 글과 사진은 이 페이지를 여는 모든 사람에게 공개되고, 지도와 도감에 함께 나타납니다.
+          이름은 별명으로도 괜찮아요. 전화번호·집 주소·학교 이름처럼 나를 찾아낼 수 있는 정보는 쓰지 말아 주세요.
+          사진은 5MB 이하만 올라가고, 나중에 내리려면 알려 주세요.
+        </p>
+      </div>
+      <div class="foot-tags">
+        <span>#Beaver</span><span>#AI실험</span><span>#우리동네일상</span><span>지구촌 도감</span><span>주간 타임캡슐</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============================================================
+   BATON — 세계 지도 위 주제 릴레이 (실서비스 버전)
+   외부 라이브러리 없이 Supabase REST + Storage, MyMemory 번역 API만 씁니다.
+   ============================================================ */
+(function () {
+  'use strict';
+
+  /* ---------- 설정 (빌드 시 주입) ---------- */
+  var SUPABASE_URL = '';
+  var SUPABASE_ANON_KEY = '';
+  var BUCKET = 'baton-photos';
+  var LIVE = SUPABASE_URL.indexOf('http') === 0 && SUPABASE_ANON_KEY.length > 40;
+
+  var NS = 'http://www.w3.org/2000/svg';
+
+  /* 화면 점검용: 콘솔 오류를 조용히 모아 둡니다(사용자 화면에는 영향 없음). */
+  window.__batonErrors = [];
+  window.addEventListener('error', function (e) {
+    try { window.__batonErrors.push('error: ' + (e.message || '') + ' @' + (e.filename || '') + ':' + (e.lineno || 0)); } catch (x) { }
+  });
+  window.addEventListener('unhandledrejection', function (e) {
+    try { window.__batonErrors.push('rejection: ' + ((e.reason && (e.reason.message || e.reason)) || '')); } catch (x) { }
+  });
+
+  /* ---------- 도시 목록 (Robinson 투영 좌표는 lat/lng에서 계산) ---------- */
+  var CITY_ROWS = [
+    ['anyang', '안양', 'Anyang', '대한민국', 'kr', 37.39, 126.95, 'below'],
+    ['seoul', '서울', 'Seoul', '대한민국', 'kr', 37.57, 126.98, 'above'],
+    ['daejeon', '대전', 'Daejeon', '대한민국', 'kr', 36.35, 127.38, 'below'],
+    ['busan', '부산', 'Busan', '대한민국', 'kr', 35.18, 129.08, 'below'],
+    ['gwangju', '광주', 'Gwangju', '대한민국', 'kr', 35.16, 126.85, 'left'],
+    ['jeju', '제주', 'Jeju', '대한민국', 'kr', 33.50, 126.53, 'right'],
+    ['incheon', '인천', 'Incheon', '대한민국', 'kr', 37.46, 126.71, 'left'],
+    ['daegu', '대구', 'Daegu', '대한민국', 'kr', 35.87, 128.60, 'right'],
+    ['suwon', '수원', 'Suwon', '대한민국', 'kr', 37.26, 127.03, 'below'],
+    ['tokyo', '도쿄', 'Tokyo', '일본', 'jp', 35.68, 139.69, 'right'],
+    ['sapporo', '삿포로', 'Sapporo', '일본', 'jp', 43.06, 141.35, 'above'],
+    ['osaka', '오사카', 'Osaka', '일본', 'jp', 34.69, 135.50, 'left'],
+    ['fukuoka', '후쿠오카', 'Fukuoka', '일본', 'jp', 33.59, 130.40, 'below'],
+    ['beijing', '베이징', 'Beijing', '중국', 'cn', 39.90, 116.41, 'left'],
+    ['shanghai', '상하이', 'Shanghai', '중국', 'cn', 31.23, 121.47, 'right'],
+    ['taipei', '타이베이', 'Taipei', '대만', 'tw', 25.03, 121.57, 'right'],
+    ['hongkong', '홍콩', 'Hong Kong', '홍콩', 'hk', 22.32, 114.17, 'below'],
+    ['singapore', '싱가포르', 'Singapore', '싱가포르', 'sg', 1.35, 103.82, 'below'],
+    ['hanoi', '하노이', 'Hanoi', '베트남', 'vn', 21.03, 105.85, 'left'],
+    ['bangkok', '방콕', 'Bangkok', '태국', 'th', 13.76, 100.50, 'left'],
+    ['manila', '마닐라', 'Manila', '필리핀', 'ph', 14.60, 120.98, 'right'],
+    ['jakarta', '자카르타', 'Jakarta', '인도네시아', 'id', -6.21, 106.85, 'below'],
+    ['delhi', '델리', 'Delhi', '인도', 'in', 28.61, 77.21, 'left'],
+    ['kualalumpur', '쿠알라룸푸르', 'Kuala Lumpur', '말레이시아', 'my', 3.14, 101.69, 'below'],
+    ['ulaanbaatar', '울란바토르', 'Ulaanbaatar', '몽골', 'mn', 47.89, 106.91, 'above'],
+    ['sydney', '시드니', 'Sydney', '호주', 'au', -33.87, 151.21, 'right'],
+    ['melbourne', '멜버른', 'Melbourne', '호주', 'au', -37.81, 144.96, 'below'],
+    ['auckland', '오클랜드', 'Auckland', '뉴질랜드', 'nz', -36.85, 174.76, 'right'],
+    ['newyork', '뉴욕', 'New York', '미국', 'us', 40.71, -74.01, 'left'],
+    ['losangeles', '로스앤젤레스', 'Los Angeles', '미국', 'us', 34.05, -118.24, 'right'],
+    ['seattle', '시애틀', 'Seattle', '미국', 'us', 47.61, -122.33, 'below'],
+    ['sanfrancisco', '샌프란시스코', 'San Francisco', '미국', 'us', 37.77, -122.42, 'below'],
+    ['chicago', '시카고', 'Chicago', '미국', 'us', 41.88, -87.63, 'above'],
+    ['honolulu', '호놀룰루', 'Honolulu', '미국', 'us', 21.31, -157.86, 'left'],
+    ['ottawa', '오타와', 'Ottawa', '캐나다', 'ca', 45.42, -75.70, 'below'],
+    ['toronto', '토론토', 'Toronto', '캐나다', 'ca', 43.65, -79.38, 'above'],
+    ['vancouver', '밴쿠버', 'Vancouver', '캐나다', 'ca', 49.28, -123.12, 'below'],
+    ['montreal', '몬트리올', 'Montreal', '캐나다', 'ca', 45.50, -73.57, 'left'],
+    ['mexicocity', '멕시코시티', 'Mexico City', '멕시코', 'mx', 19.43, -99.13, 'left'],
+    ['saopaulo', '상파울루', 'São Paulo', '브라질', 'br', -23.55, -46.63, 'left'],
+    ['rio', '리우데자네이루', 'Rio de Janeiro', '브라질', 'br', -22.91, -43.17, 'right'],
+    ['buenosaires', '부에노스아이레스', 'Buenos Aires', '아르헨티나', 'ar', -34.60, -58.38, 'left'],
+    ['santiago', '산티아고', 'Santiago', '칠레', 'cl', -33.45, -70.67, 'left'],
+    ['lima', '리마', 'Lima', '페루', 'pe', -12.05, -77.04, 'left'],
+    ['bogota', '보고타', 'Bogotá', '콜롬비아', 'co', 4.71, -74.07, 'left'],
+    ['london', '런던', 'London', '영국', 'gb', 51.51, -0.13, 'above'],
+    ['manchester', '맨체스터', 'Manchester', '영국', 'gb', 53.48, -2.24, 'left'],
+    ['dublin', '더블린', 'Dublin', '아일랜드', 'ie', 53.35, -6.26, 'left'],
+    ['paris', '파리', 'Paris', '프랑스', 'fr', 48.86, 2.35, 'below'],
+    ['munich', '뮌헨', 'Munich', '독일', 'de', 48.14, 11.58, 'left'],
+    ['berlin', '베를린', 'Berlin', '독일', 'de', 52.52, 13.40, 'right'],
+    ['frankfurt', '프랑크푸르트', 'Frankfurt', '독일', 'de', 50.11, 8.68, 'left'],
+    ['amsterdam', '암스테르담', 'Amsterdam', '네덜란드', 'nl', 52.37, 4.90, 'above'],
+    ['brussels', '브뤼셀', 'Brussels', '벨기에', 'be', 50.85, 4.35, 'below'],
+    ['madrid', '마드리드', 'Madrid', '스페인', 'es', 40.42, -3.70, 'left'],
+    ['barcelona', '바르셀로나', 'Barcelona', '스페인', 'es', 41.39, 2.17, 'right'],
+    ['rome', '로마', 'Rome', '이탈리아', 'it', 41.90, 12.50, 'below'],
+    ['milan', '밀라노', 'Milan', '이탈리아', 'it', 45.46, 9.19, 'above'],
+    ['lisbon', '리스본', 'Lisbon', '포르투갈', 'pt', 38.72, -9.14, 'left'],
+    ['stockholm', '스톡홀름', 'Stockholm', '스웨덴', 'se', 59.33, 18.07, 'right'],
+    ['oslo', '오슬로', 'Oslo', '노르웨이', 'no', 59.91, 10.75, 'left'],
+    ['copenhagen', '코펜하겐', 'Copenhagen', '덴마크', 'dk', 55.68, 12.57, 'right'],
+    ['helsinki', '헬싱키', 'Helsinki', '핀란드', 'fi', 60.17, 24.94, 'right'],
+    ['warsaw', '바르샤바', 'Warsaw', '폴란드', 'pl', 52.23, 21.01, 'right'],
+    ['prague', '프라하', 'Prague', '체코', 'cz', 50.08, 14.44, 'below'],
+    ['vienna', '빈', 'Vienna', '오스트리아', 'at', 48.21, 16.37, 'below'],
+    ['zurich', '취리히', 'Zurich', '스위스', 'ch', 47.38, 8.54, 'above'],
+    ['athens', '아테네', 'Athens', '그리스', 'gr', 37.98, 23.73, 'below'],
+    ['istanbul', '이스탄불', 'Istanbul', '튀르키예', 'tr', 41.01, 28.98, 'below'],
+    ['moscow', '모스크바', 'Moscow', '러시아', 'ru', 55.76, 37.62, 'above'],
+    ['vladivostok', '블라디보스토크', 'Vladivostok', '러시아', 'ru', 43.12, 131.89, 'below'],
+    ['almaty', '알마티', 'Almaty', '카자흐스탄', 'kz', 43.24, 76.89, 'left'],
+    ['tashkent', '타슈켄트', 'Tashkent', '우즈베키스탄', 'uz', 41.30, 69.24, 'left'],
+    ['dubai', '두바이', 'Dubai', '아랍에미리트', 'ae', 25.20, 55.27, 'right'],
+    ['riyadh', '리야드', 'Riyadh', '사우디아라비아', 'sa', 24.71, 46.68, 'left'],
+    ['doha', '도하', 'Doha', '카타르', 'qa', 25.29, 51.53, 'left'],
+    ['telaviv', '텔아비브', 'Tel Aviv', '이스라엘', 'il', 32.09, 34.78, 'left'],
+    ['cairo', '카이로', 'Cairo', '이집트', 'eg', 30.04, 31.24, 'left'],
+    ['nairobi', '나이로비', 'Nairobi', '케냐', 'ke', -1.29, 36.82, 'right'],
+    ['addis', '아디스아바바', 'Addis Ababa', '에티오피아', 'et', 9.02, 38.75, 'below'],
+    ['lagos', '라고스', 'Lagos', '나이지리아', 'ng', 6.52, 3.38, 'left'],
+    ['accra', '아크라', 'Accra', '가나', 'gh', 5.60, -0.19, 'below'],
+    ['capetown', '케이프타운', 'Cape Town', '남아프리카공화국', 'za', -33.92, 18.42, 'below'],
+    ['johannesburg', '요하네스버그', 'Johannesburg', '남아프리카공화국', 'za', -26.20, 28.05, 'right']
+  ];
+
+  var CITIES = {}, COUNTRY = {}, CITY_GROUPS = [];
+  (function () {
+    var groupMap = {};
+    for (var i = 0; i < CITY_ROWS.length; i++) {
+      var r = CITY_ROWS[i];
+      CITIES[r[0]] = { key: r[0], kr: r[1], en: r[2], country: r[3], cc: r[4], lat: r[5], lng: r[6], labelPos: r[7] };
+      COUNTRY[r[4]] = r[3];
+      if (!groupMap[r[3]]) { groupMap[r[3]] = { name: r[3], cc: r[4], items: [] }; CITY_GROUPS.push(groupMap[r[3]]); }
+      groupMap[r[3]].items.push(r[0]);
+    }
+  })();
+
+  /* ---------- Robinson 투영 (원본 지도에 맞춰 최소자승으로 맞춘 계수) ---------- */
+  var RX = [1.0000, 0.9986, 0.9954, 0.9900, 0.9822, 0.9730, 0.9600, 0.9427, 0.9216, 0.8962, 0.8679, 0.8350, 0.7986, 0.7597, 0.7186, 0.6732, 0.6213, 0.5722, 0.5322];
+  var RY = [0.0000, 0.0620, 0.1240, 0.1860, 0.2480, 0.3100, 0.3720, 0.4340, 0.4958, 0.5571, 0.6176, 0.6769, 0.7346, 0.7903, 0.8435, 0.8936, 0.9394, 0.9761, 1.0000];
+  function interp(tab, lat) {
+    var a = Math.abs(lat) / 5, i = Math.floor(a), f = a - i;
+    if (i >= tab.length - 1) { return tab[tab.length - 1]; }
+    return tab[i] + (tab[i + 1] - tab[i]) * f;
+  }
+  function project(lat, lng) {
+    lat = Math.max(-89.9, Math.min(89.9, Number(lat) || 0));
+    lng = Math.max(-180, Math.min(180, Number(lng) || 0));
+    return [500.75 + 2.7842 * lng * interp(RX, lat), 230.122 - 260.6023 * interp(RY, lat)];
+  }
+
+  /* ---------- 주제 + 예시 카드 ---------- */
+  var TOPICS = {
+    beaver: {
+      key: 'beaver', label: '#Beaver', kr: '비버', accent: '#0E7C7B', soft: '#E3F1ED',
+      question: '네 동네에 비버가 온다면, 어디에 댐을 지을까?',
+      hint: '레오(캐나다)는 비버 댐을 “자연의 설계도”라고 불러요. 물이나 댐 이야기를 넣으면 답장이 빨라져요.',
+      stops: [
+        { name: 'Bobo', city: '안양', cc: 'kr', cityKey: 'anyang', labelPos: 'left', passes: 12,
+          en: 'Korea has no wild beavers, so I looked for the closest thing: the stream behind my apartment. I drew a map of where a beaver would build a dam and marked the deepest spot with a red pen.',
+          ko: '한국에는 야생 비버가 없어서 가장 비슷한 곳을 찾았어요. 우리 아파트 뒤의 개울이에요. 비버가 살았다면 어디에 댐을 지을지 지도를 그렸고, 가장 깊은 곳을 빨간 펜으로 표시했어요.',
+          hint: '한국에는 야생 비버가 살지 않아요. 그래서 Bobo는 없는 동물을 상상해서 관찰하는 방법을 택했어요. 이 릴레이의 시작점이에요.' },
+        { name: 'Ren', city: '삿포로', cc: 'jp', cityKey: 'sapporo', labelPos: 'above', passes: 9,
+          en: 'Japan has no beavers either. But we have a place that does the same job: the Kushiro wetland cleans water like a beaver pond. I compared how clear the water was before and after the snow melted.',
+          ko: '일본에도 비버는 없어요. 그런데 같은 일을 하는 곳이 있어요. 구시로 습지는 비버 연못처럼 물을 맑게 해 줘요. 눈이 녹기 전과 후에 물이 얼마나 맑은지 비교했어요.',
+          hint: '홋카이도 구시로 습지는 일본이 자랑하는 습지예요. ‘비버가 없는 나라의 비버’를 찾는 방식이 인상적이에요.' },
+        { name: 'Mia', city: '뮌헨', cc: 'de', cityKey: 'munich', labelPos: 'left', passes: 21,
+          en: 'My class used a satellite map to find beaver dams along the Isar River. We counted 14. My AI model called one beaver lodge “a pile of branches”, so I labeled 40 more photos to teach it.',
+          ko: '우리 반은 위성지도로 이자르강을 따라 있는 비버 댐을 찾았어요. 14개를 셌죠. 그런데 내 AI 모델은 비버 집 하나를 ‘나뭇가지 더미’라고 불렀어요. 그래서 사진 40장을 더 표시해서 다시 가르쳤어요.',
+          hint: '뮌헨의 이자르강은 도시 한가운데를 흐르는 강이에요. 독일 학교는 위성사진으로 실제 생태를 관찰하는 수업을 해요.' },
+        { name: 'Ivy', city: '런던', cc: 'gb', cityKey: 'london', labelPos: 'above', passes: 17,
+          en: 'Beavers came back to London in 2022, after 400 years. They live in a wetland in Enfield, and our class watched them on a live camera. The water above their dam looked clearer than the water below.',
+          ko: '런던에 2022년, 400년 만에 비버가 돌아왔어요. 엔필드의 습지에 살고 있는데 우리 반은 실시간 카메라로 비버를 봤어요. 댐 위쪽 물이 아래쪽보다 더 맑아 보였어요.',
+          hint: '영국은 비버를 다시 데려와 도시 하천을 되살리는 실험을 하고 있어요. 런던 한복판에도 비버가 살아요.' },
+        { name: 'Leo', city: '오타와', cc: 'ca', cityKey: 'ottawa', labelPos: 'below', passes: 24,
+          en: 'Behind my school there is a real beaver dam. After two nights of rain the water rose about 20 cm, and the beavers fixed the wall before I got to school. I took a photo of the new sticks.',
+          ko: '우리 학교 뒤에 진짜 비버 댐이 있어요. 이틀 밤 비가 온 뒤 물이 20cm쯤 올랐는데, 내가 학교에 도착하기 전에 비버들이 벽을 고쳐 놓았어요. 새로 쌓인 나뭇가지 사진을 찍었어요.',
+          hint: '캐나다에서는 비버가 마을 하천을 실제로 바꿔 놓아요. 댐을 고치는 속도가 사람 손보다 빠를 때도 있어요.' }
+      ]
+    },
+    ai: {
+      key: 'ai', label: '#AI', kr: 'AI실험', accent: '#6C5CE7', soft: '#ECE9FD',
+      question: 'AI에게 우리 동네를 설명한다면, 무엇을 먼저 보여줄까?',
+      hint: '미아(독일)는 AI를 직접 가르쳐 봤어요. “몇 퍼센트 맞혔는지”를 숫자로 쓰면 릴레이가 더 진짜처럼 보여요.',
+      stops: [
+        { name: 'Bobo', city: '안양', cc: 'kr', cityKey: 'anyang', labelPos: 'below', passes: 8,
+          en: 'I asked an AI to guess what I drew. It called my beaver “a large hamster”. That is when I learned that AI needs many examples, not just one picture.',
+          ko: 'AI에게 내 그림이 뭔지 맞혀 보라고 했어요. AI는 내 비버를 ‘커다란 햄스터’라고 했어요. AI는 사진 한 장이 아니라 많은 예가 필요하다는 걸 그때 알았어요.',
+          hint: 'AI가 틀리는 순간이 오히려 배울 점이 돼요. Bobo는 “왜 틀렸을까”를 노트에 적었어요.' },
+        { name: 'Ren', city: '도쿄', cc: 'jp', cityKey: 'tokyo', labelPos: 'right', passes: 13,
+          en: 'At lunch I took 20 photos of my tray and asked AI to count the leftovers. It counted the rice well, but it missed the soup. Next week I will take the photos from above.',
+          ko: '점심에 내 식판 사진을 20장 찍어서 AI에게 남은 음식을 세어 달라고 했어요. AI는 밥은 잘 셌지만 국은 놓쳤어요. 다음 주에는 위에서 찍어 보려고요.',
+          hint: '일본 학교는 급식일지에 남은 음식을 기록해요. AI로 바꾸면 어떤 점이 편해질까요?' },
+        { name: 'Mia', city: '뮌헨', cc: 'de', cityKey: 'munich', labelPos: 'left', passes: 19,
+          en: 'Our class trained a model to sort leaves by shape. It was right 92% of the time for oak leaves, but only 51% for maple leaves, because every maple leaf looks different.',
+          ko: '우리 반은 잎을 모양으로 분류하는 모델을 직접 학습시켰어요. 참나무 잎은 92% 맞혔지만 단풍잎은 51%밖에 못 맞혔어요. 단풍잎은 다 다르게 생겼기 때문이에요.',
+          hint: '독일 학교에서는 AI를 직접 가르쳐 보고, 정확도가 낮은 이유를 찾는 것이 숙제예요.' },
+        { name: 'Zuri', city: '나이로비', cc: 'ke', cityKey: 'nairobi', labelPos: 'right', passes: 11,
+          en: 'We used a phone AI to identify animal tracks in the mud near school. It found a mongoose track, not an elephant. Everyone laughed, then we checked the track in a book.',
+          ko: '학교 근처 진흙에서 동물 발자국을 알아보는 데 휴대폰 AI를 썼어요. 코끼리가 아니라 몽구스 발자국이었어요. 다들 웃고 나서 책에서 발자국을 다시 확인했어요.',
+          hint: '케냐에서는 야생동물 보호에 AI를 많이 써요. 스마트폰 하나로 발자국을 알아볼 수 있어요.' },
+        { name: 'Leo', city: '오타와', cc: 'ca', cityKey: 'ottawa', labelPos: 'below', passes: 16,
+          en: 'I used a free satellite tool to find beaver dams near my town. The AI found 31 dams, but 9 of them were just piles of rocks. My teacher said the mistakes show what the model cannot see.',
+          ko: '무료 위성 도구로 우리 동네 근처 비버 댐을 찾았어요. AI는 31개를 찾았는데 그중 9개는 그냥 돌무더기였어요. 선생님은 “실수는 모델이 무엇을 못 보는지 알려 준다”고 하셨어요.',
+          hint: '위성사진과 AI를 합치면 사람이 걸어 다니지 않고도 넓은 지역을 볼 수 있어요.' }
+      ]
+    },
+    daily: {
+      key: 'daily', label: '#Daily', kr: '우리동네 일상', accent: '#E4572E', soft: '#FCE7DF',
+      question: '오늘 네 동네에서 가장 먼저 변한 것은?',
+      hint: '렌(일본)은 급식 이야기를 했어요. “우리 반은 이렇게 해”라는 한 줄이 가장 좋은 릴레이 카드가 돼요.',
+      stops: [
+        { name: 'Bobo', city: '안양', cc: 'kr', cityKey: 'anyang', labelPos: 'below', passes: 15,
+          en: 'On my way to piano class I pass a bakery, a bus stop, and one tree that turns yellow before all the others. I take a photo of it every Monday. My friend in Japan says her street tree turns red first.',
+          ko: '피아노 학원에 가는 길에 빵집, 버스 정류장, 그리고 다른 나무보다 먼저 노래지는 나무 한 그루를 지나요. 매주 월요일마다 그 나무 사진을 찍어요. 일본 친구는 자기 동네 나무는 먼저 빨개진대요.',
+          hint: '같은 질문에도 나라마다 다른 계절이 보여요. 그래서 ‘우리동네 일상’은 릴레이가 가장 길게 이어지는 주제예요.' },
+        { name: 'Ren', city: '도쿄', cc: 'jp', cityKey: 'tokyo', labelPos: 'right', passes: 22,
+          en: 'Today’s school lunch was curry rice with a tiny flag on the milk carton. After we finish, we carry our trays to the hallway and bow to the cook. I want to see how your class eats lunch.',
+          ko: '오늘 급식은 카레라이스였고 우유 팩에는 작은 깃발이 꽂혀 있었어요. 다 먹으면 식판을 복도로 옮기고 요리사 선생님께 인사해요. 너희 반은 어떻게 점심을 먹는지 궁금해요.',
+          hint: '일본 학교는 교실에서 급식을 먹고, 다 먹은 식판을 복도에 정리해요. 우유 팩을 펴서 말리는 것도 숙제예요.' },
+        { name: 'Mia', city: '뮌헨', cc: 'de', cityKey: 'munich', labelPos: 'left', passes: 18,
+          en: 'Most of my class comes to school by bike. There is a bike garage with 300 spaces and a repair stand inside. In winter, when the hill path is icy, we take the bus instead.',
+          ko: '우리 반은 대부분 자전거로 학교에 와요. 300대를 세울 수 있는 자전거 주차장이 있고, 안에 수리대도 있어요. 겨울에 언덕길이 얼면 버스를 타요.',
+          hint: '뮌헨은 자전거 통학이 흔한 도시예요. 학교 안에 자전거 수리 공간이 있다는 점이 재미있어요.' },
+        { name: 'Leo', city: '오타와', cc: 'ca', cityKey: 'ottawa', labelPos: 'below', passes: 26,
+          en: 'It snowed 12 cm last night. My dad shovels the driveway before breakfast and the school bus is 15 minutes late. Everyone waits outside in snow pants, throwing snowballs.',
+          ko: '어젯밤 눈이 12cm 왔어요. 아빠는 아침 먹기 전에 진입로 눈을 치우고, 통학버스는 15분 늦게 와요. 다들 눈바지를 입고 밖에서 눈싸움하며 기다려요.',
+          hint: '캐나다 오타와는 겨울이 길어요. 눈을 치우는 일이 아침 일과가 돼요.' },
+        { name: 'Aria', city: '상파울루', cc: 'br', cityKey: 'saopaulo', labelPos: 'left', passes: 10,
+          en: 'I ride a school van for 40 minutes. The driver knows every dog on the route by name. We pass a long wall with painted birds, and last month our class painted two more birds on it.',
+          ko: '40분 동안 학교 밴을 타요. 기사 아저씨는 길에 있는 개들 이름을 다 알아요. 새가 그려진 긴 벽을 지나는데, 지난달에 우리 반이 새 두 마리를 더 그렸어요.',
+          hint: '상파울루는 도시가 넓어서 학교 차량으로 통학하는 친구가 많아요. 벽화로 동네를 꾸미는 문화도 있어요.' }
+      ]
+    }
+  };
+  var TOPIC_ORDER = ['beaver', 'ai', 'daily'];
+  var DEMO_CCS = ['kr', 'ca', 'de', 'jp', 'gb', 'ke', 'br'];
+  var STAMP_TOTAL = 12;
+
+  /* ---------- 예시 문장 / 힌트 ---------- */
+  var EXAMPLES = {
+    beaver: ['오늘 우리 동네 개울에서 비버 댐을 찾았어요', '어제 작은 댐을 만들었어요', '비버 댐이 신기했어요'],
+    ai: ['오늘 우리 동네 사진을 찍었어요', 'AI에게 내 그림을 보여줬어요', '정말 신기했어요'],
+    daily: ['오늘 급식을 먹었어요', '어제 눈이 많이 왔어요', '우리 반은 자전거로 학교에 가요']
+  };
+  var HINTS = {
+    beaver: [
+      { kw: ['댐', '물', '강', '개울', '연못'], text: '레오(캐나다)는 댐을 “자연의 설계도”라고 불러요. 물 이야기를 넣으면 레오가 답장할 확률이 높아요!' },
+      { kw: ['나무', '이빨', '가지'], text: '미아(독일)는 위성사진으로 비버 집을 찾아요. “어떻게 찾았는지”를 한 줄 더하면 릴레이가 이어져요.' }
+    ],
+    ai: [
+      { kw: ['사진', '찍', '모델', '분류'], text: '미아(독일)는 AI 정확도를 숫자로 적었어요. “몇 장 중 몇 장을 맞혔는지”를 넣으면 비교가 돼요.' },
+      { kw: ['틀', '실수', '못'], text: '레오(캐나다)는 AI가 틀린 이유를 기록했어요. 틀린 순간이 가장 좋은 탐구 질문이 돼요.' }
+    ],
+    daily: [
+      { kw: ['급식', '점심', '밥'], text: '렌(일본)은 급식 이야기를 했어요. “우리 반은 이렇게 해”라는 한 줄이 가장 좋은 카드가 돼요.' },
+      { kw: ['버스', '자전거', '등교', '학원'], text: '미아(독일)는 자전거 통학, 아리아(브라질)는 학교 밴을 이야기했어요. 통학 길 하나만 골라도 충분해요.' }
+    ]
+  };
+
+  /* ---------- 상태 ---------- */
+  var state = {
+    topic: 'beaver', sel: 0, koOpen: false, list: [], posts: [], showDemo: true,
+    ready: false, saving: false, myName: '', photoBlob: null, photoName: '', lastTr: null, trSeq: 0
+  };
+
+  /* ---------- 유틸 ---------- */
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function svgEl(tag, attrs) {
+    var n = document.createElementNS(NS, tag);
+    if (attrs) { for (var k in attrs) { if (Object.prototype.hasOwnProperty.call(attrs, k)) { n.setAttribute(k, attrs[k]); } } }
+    return n;
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function cur() { return TOPICS[state.topic]; }
+  function ctry(cc) { return COUNTRY[cc] || String(cc || '').toUpperCase(); }
+  function flagMarkup(cc, cls) {
+    if (DEMO_CCS.indexOf(cc) !== -1) {
+      return '<svg class="flag ' + (cls || '') + '" aria-hidden="true"><use href="#f-' + cc + '"/></svg>';
+    }
+    return '<span class="cc-badge ' + (cls || '') + '">' + esc(String(cc || '').toUpperCase()) + '</span>';
+  }
+  function toast(msg, ms) {
+    var el = $('toast');
+    if (!el) { return; }
+    el.textContent = msg;
+    el.className = 'toast on';
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { el.className = 'toast'; }, ms || 4200);
+  }
+
+  /* ---------- Supabase ---------- */
+  function sbHeaders(extra) {
+    var h = { apikey: SUPABASE_ANON_KEY, Authorization: 'Bearer ' + SUPABASE_ANON_KEY };
+    if (extra) { for (var k in extra) { if (Object.prototype.hasOwnProperty.call(extra, k)) { h[k] = extra[k]; } } }
+    return h;
+  }
+  function loadPosts() {
+    if (!LIVE) { return Promise.resolve([]); }
+    var url = SUPABASE_URL + '/rest/v1/posts?select=id,created_at,topic,author_name,city,country_code,lat,lng,body_ko,body_en,photo_url&order=created_at.asc&limit=500';
+    return fetch(url, { headers: sbHeaders(), cache: 'no-store' }).then(function (r) {
+      if (!r.ok) { return r.text().then(function (t) { throw new Error('load ' + r.status + ' ' + t.slice(0, 120)); }); }
+      return r.json();
+    });
+  }
+  function insertPost(row) {
+    var url = SUPABASE_URL + '/rest/v1/posts';
+    return fetch(url, {
+      method: 'POST',
+      headers: sbHeaders({ 'Content-Type': 'application/json', Prefer: 'return=representation' }),
+      body: JSON.stringify(row)
+    }).then(function (r) {
+      if (!r.ok) { return r.text().then(function (t) { throw new Error(r.status + ' ' + t.slice(0, 200)); }); }
+      return r.json();
+    });
+  }
+  function uploadPhoto(blob) {
+    var name = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8) + '.jpg';
+    var url = SUPABASE_URL + '/storage/v1/object/' + BUCKET + '/' + name;
+    return fetch(url, {
+      method: 'POST',
+      headers: sbHeaders({ 'Content-Type': 'image/jpeg', 'x-upsert': 'false', 'cache-control': 'max-age=31536000' }),
+      body: blob
+    }).then(function (r) {
+      if (!r.ok) { return r.text().then(function (t) { throw new Error('photo ' + r.status + ' ' + t.slice(0, 200)); }); }
+      return SUPABASE_URL + '/storage/v1/object/public/' + BUCKET + '/' + name;
+    });
+  }
+
+  /* ---------- 번역 (MyMemory → 사전 폴백) ---------- */
+  var trCache = {};
+  try { trCache = JSON.parse(localStorage.getItem('baton.tr') || '{}') || {}; } catch (e) { trCache = {}; }
+  function saveTr() {
+    try {
+      var keys = Object.keys(trCache);
+      if (keys.length > 300) { keys.slice(0, keys.length - 300).forEach(function (k) { delete trCache[k]; }); }
+      localStorage.setItem('baton.tr', JSON.stringify(trCache));
+    } catch (e) { /* 저장 공간이 없으면 무시 */ }
+  }
+  function byteLen(s) {
+    try { return new TextEncoder().encode(s).length; } catch (e) { return s.length * 3; }
+  }
+  function splitSentences(text) {
+    var out = [], buf = '', stops = '.!?…。？！';
+    for (var i = 0; i < text.length; i++) {
+      var ch = text.charAt(i);
+      buf += ch;
+      if (stops.indexOf(ch) !== -1) { out.push(buf); buf = ''; }
+    }
+    if (buf.replace(/\s+/g, '')) { out.push(buf); }
+    return out;
+  }
+  function chunkText(text, maxBytes) {
+    var parts = splitSentences(String(text).replace(/\s+/g, ' ').trim());
+    var out = [], buf = '';
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (buf && byteLen(buf + ' ' + p) > maxBytes) { out.push(buf); buf = p; continue; }
+      if (!buf && byteLen(p) > maxBytes) {
+        var words = p.split(' '), line = '';
+        for (var j = 0; j < words.length; j++) {
+          if (line && byteLen(line + ' ' + words[j]) > maxBytes) { out.push(line); line = words[j]; }
+          else { line = line ? line + ' ' + words[j] : words[j]; }
+        }
+        buf = line; continue;
+      }
+      buf = buf ? buf + ' ' + p : p;
+    }
+    if (buf) { out.push(buf); }
+    return out;
+  }
+  function myMemory(q, from, to) {
+    var url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(q) + '&langpair=' + from + '%7C' + to;
+    return fetch(url, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) { throw new Error('tr ' + r.status); }
+      return r.json();
+    }).then(function (d) {
+      var t = d && d.responseData && d.responseData.translatedText;
+      if (!t) { throw new Error('tr empty'); }
+      if (/MYMEMORY WARNING|PLEASE SELECT TWO DISTINCT|QUERY LENGTH LIMIT|INVALID/i.test(t)) { throw new Error('tr limit'); }
+      return t;
+    });
+  }
+  function translate(text, from, to) {
+    var clean = String(text).replace(/\s+/g, ' ').trim();
+    if (!clean) { return Promise.resolve({ text: '', source: 'none' }); }
+    if (from === to) { return Promise.resolve({ text: clean, source: 'same' }); }
+    var key = from + '|' + to + '|' + clean;
+    if (trCache[key]) { return Promise.resolve({ text: trCache[key], source: 'cache' }); }
+    var chunks = chunkText(clean, 460);
+    var chain = Promise.resolve([]);
+    chunks.forEach(function (c) {
+      chain = chain.then(function (acc) {
+        return myMemory(c, from, to).then(function (t) { acc.push(t); return acc; });
+      });
+    });
+    return chain.then(function (acc) {
+      var out = acc.join(' ').replace(/\s+/g, ' ').trim();
+      if (!out) { throw new Error('tr empty'); }
+      trCache[key] = out; saveTr();
+      return { text: out, source: 'api' };
+    }).catch(function (err) {
+      var fb = translateLine(clean, 'anyang', state.composeTopic);
+      return { text: fb.en, source: 'dict', error: err };
+    });
+  }
+
+  /* ---------- 사전 기반 폴백 번역 (원본 시안 로직) ---------- */
+  var LEX = {
+    '오늘': ['T', 'today'], '어제': ['T', 'yesterday'], '내일': ['T', 'tomorrow'],
+    '아침': ['T', 'this morning'], '저녁': ['T', 'this evening'], '주말': ['T', 'this weekend'],
+    '지금': ['T', 'right now'], '매일': ['M', 'every day'], '오늘도': ['T', 'again today'],
+    '우리 동네': ['P', 'in my neighborhood'], '우리 학교': ['P', 'at my school'],
+    '우리 반': ['S', 'my class'], '동네': ['P', 'in my neighborhood'],
+    '집': ['P', 'at home'], '학교': ['P', 'at school'], '공원': ['P', 'at the park'],
+    '도서관': ['P', 'at the library'], '시장': ['P', 'at the market'], '마트': ['P', 'at the store'],
+    '학원': ['P', 'at my academy'], '놀이터': ['P', 'at the playground'], '숲': ['P', 'in the forest'],
+    '산': ['P', 'on the mountain'], '바다': ['P', 'at the sea'], '강가': ['P', 'by the river'],
+    '나': ['S', 'I'], '친구': ['S', 'my friend'], '친구들': ['S', 'my friends'], '반': ['S', 'my class'],
+    '자전거로': ['M', 'by bike'], '버스로': ['M', 'by bus'], '걸어서': ['M', 'on foot'], '같이': ['M', 'together'],
+    '엄마': ['S', 'my mom'], '아빠': ['S', 'my dad'],
+    '내': ['DET', 'my'], '제': ['DET', 'my'], '우리': ['DET', 'our'], '저희': ['DET', 'our'],
+    '선생님': ['S', 'my teacher'], '시연': ['S', 'Siyeon'], '기사 아저씨': ['S', 'the driver'],
+    '비버': ['O', 'a beaver'], '비버 댐': ['O', 'a beaver dam'], '비버 집': ['O', 'a beaver lodge'],
+    '댐': ['O', 'a dam'], '나무': ['O', 'a tree'], '나뭇가지': ['O', 'a twig'], '돌': ['O', 'a stone'],
+    '흙': ['O', 'soil'], '물': ['O', 'water'], '얼음': ['O', 'ice'], '눈': ['O', 'snow'],
+    '꽃': ['O', 'flowers'], '식물': ['O', 'plants'], '잎': ['O', 'a leaf'], '새': ['O', 'birds'],
+    '물고기': ['O', 'fish'], '수달': ['O', 'an otter'], '사진': ['O', 'a photo'],
+    '그림': ['O', 'a drawing'], '지도': ['O', 'a map'], '책': ['O', 'a book'],
+    '피아노': ['O', 'the piano'], '인형': ['O', 'a doll'], '로봇': ['O', 'a robot'],
+    '실험': ['O', 'an experiment'], '모형': ['O', 'a model'], '컴퓨터': ['O', 'a computer'],
+    '휴대폰': ['O', 'a phone'], '급식': ['O', 'school lunch'], '식판': ['O', 'a lunch tray'],
+    '우유': ['O', 'milk'], '밥': ['O', 'rice'], '김치': ['O', 'kimchi'], '자전거': ['O', 'a bike'],
+    '버스': ['O', 'the bus'], '지하철': ['O', 'the subway'], '쓰레기': ['O', 'litter'],
+    '한국': ['P', 'in Korea'], '일본': ['P', 'in Japan'], '캐나다': ['P', 'in Canada'],
+    'AI': ['O', 'AI'], '인공지능': ['O', 'AI'], '발자국': ['O', 'animal tracks'],
+    '햄스터': ['O', 'a hamster'], '강아지': ['O', 'a puppy'], '나무뿌리': ['O', 'tree roots'],
+    '이야기': ['O', 'a story'], '점심': ['O', 'lunch'], '개울': ['P', 'at the stream'],
+    '자리': ['O', 'a spot'], '모양': ['O', 'a shape'], '정확도': ['O', 'accuracy'],
+    '비': ['O', 'rain'], '바람': ['O', 'the wind'],
+    '개': ['O', 'a dog'], '고양이': ['O', 'a cat'], '빵': ['O', 'bread'], '카레': ['O', 'curry'],
+    '봤': ['V', 'saw'], '보았': ['V', 'saw'], '만들었': ['V', 'made'], '만났': ['V', 'met'],
+    '찾았': ['V', 'found'], '찍었': ['V', 'took'], '배웠': ['V', 'learned about'],
+    '먹었': ['V', 'ate'], '읽었': ['V', 'read'], '놀았': ['V', 'played with'],
+    '관찰했': ['V', 'observed'], '실험했': ['V', 'tested'], '물어봤': ['V', 'asked about'],
+    '생각했': ['V', 'thought about'], '들었': ['V', 'heard'], '그렸': ['V', 'drew'],
+    '썼': ['V', 'wrote about'], '느꼈': ['V', 'felt'], '도와줬': ['V', 'helped'],
+    '걸었': ['V', 'walked'], '셌': ['V', 'counted'], '비교했': ['V', 'compared'],
+    '왔': ['V', 'came'], '가요': ['V', 'go'], '갈': ['V', 'go'], '읽어요': ['V', 'read'],
+    '만들어요': ['V', 'make'], '만들어': ['V', 'make'], '없어요': ['V', 'do not have'],
+    '있어요': ['V', 'have'], '살아요': ['V', 'live'], '자라요': ['V', 'grow'],
+    '했': ['V', 'did'], '말했': ['V', 'said'], '갔': ['V', 'went'], '올랐': ['V', 'rose'],
+    '녹았': ['V', 'melted'], '불었': ['V', 'blew'], '웃었': ['V', 'laughed'],
+    '보여줬': ['V', 'showed'], '가르쳤': ['V', 'taught'], '사용했': ['V', 'used'],
+    '기다렸': ['V', 'waited for'], '들어봤': ['V', 'listened to'], '만져봤': ['V', 'touched'],
+    '신기했': ['A', 'was amazing'], '재밌었': ['A', 'was fun'], '재미있었': ['A', 'was fun'],
+    '무서웠': ['A', 'was scary'], '예뻤': ['A', 'was beautiful'], '슬펐': ['A', 'was sad'],
+    '기뻤': ['A', 'was happy'], '힘들었': ['A', 'was hard'], '좋았': ['A', 'was great'],
+    '정말': ['M', 'really'], '아주': ['M', 'very'], '많이': ['M', 'a lot'], '조금': ['M', 'a little'],
+    '자주': ['M', 'often'], '커다란': ['J', 'big'], '작은': ['J', 'small'], '예쁜': ['J', 'pretty'],
+    '신기한': ['J', 'amazing'], '새로운': ['J', 'new'], '따뜻한': ['J', 'warm'],
+    '차가운': ['J', 'cold'], '노란': ['J', 'yellow'], '재미있는': ['J', 'fun'],
+    '라고': ['X', ''], '이라고': ['X', ''], '그리고': ['X', ''], '그런데': ['X', '']
+  };
+  var PAIRS = { '우리 동네': 1, '우리 학교': 1, '우리 반': 1, '비버 댐': 1, '비버 집': 1, '기사 아저씨': 1 };
+  var PARTICLES = ['에서는', '에게는', '으로는', '에서도', '에게', '에서', '으로', '부터', '까지',
+    '보다', '처럼', '만큼', '이랑', '하고', '을', '를', '이', '가', '은', '는', '에', '도',
+    '와', '과', '로', '의', '만', '랑', '야', '아', '께', '나'];
+  var ENDINGS = ['', '요', '어요', '아요', '었어요', '았어요', '했습니다', '습니다',
+    '다', '고', '서', '는데', '지만', '네요', '죠', '지', '어', '아', '게', '면', '면서', '니까', '러', '려고',
+    '라고', '이라고', '라는', '이라고요'];
+  var SUBJ_PARTICLES = { '이': 1, '가': 1, '은': 1, '는': 1, '께서': 1 };
+
+  function stripToken(tok) {
+    var i, p, base;
+    if (LEX[tok]) { return { base: tok, info: LEX[tok], subj: false }; }
+    for (i = 0; i < PARTICLES.length; i++) {
+      p = PARTICLES[i];
+      if (tok.length > p.length && tok.slice(-p.length) === p) {
+        base = tok.slice(0, -p.length);
+        if (LEX[base]) { return { base: base, info: LEX[base], subj: !!SUBJ_PARTICLES[p] }; }
+      }
+    }
+    for (i = 0; i < ENDINGS.length; i++) {
+      p = ENDINGS[i];
+      if (!p) { continue; }
+      if (tok.length > p.length && tok.slice(-p.length) === p) {
+        base = tok.slice(0, -p.length);
+        if (LEX[base]) { return { base: base, info: LEX[base], subj: false }; }
+      }
+    }
+    for (base in LEX) {
+      if (Object.prototype.hasOwnProperty.call(LEX, base) && tok.indexOf(base) === 0) {
+        var rest = tok.slice(base.length);
+        if (rest.length === 0 || rest.length > 3) { continue; }
+        for (i = 0; i < ENDINGS.length; i++) { if (rest === ENDINGS[i]) { return { base: base, info: LEX[base], subj: false }; } }
+        for (i = 0; i < PARTICLES.length; i++) { if (rest === PARTICLES[i]) { return { base: base, info: LEX[base], subj: !!SUBJ_PARTICLES[rest] }; } }
+      }
+    }
+    return null;
+  }
+  function articleFor(word) { return (/^[aeiou]/i.test(word) ? 'an ' : 'a ') + word; }
+
+  function translateLine(text, cityKey, topicKey) {
+    var clean = String(text).replace(/[\r\n]+/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!clean) { return { en: '', unknown: 0, empty: true }; }
+    var hangul = (clean.match(/[가-힣]/g) || []).length;
+    if (hangul < 2) {
+      return { en: clean.charAt(0).toUpperCase() + clean.slice(1), unknown: 0, empty: false };
+    }
+    var raw = clean.replace(/[.,!?~"'“”‘’]/g, ' ').split(' ');
+    var tokens = [], unknown = 0, i;
+    for (i = 0; i < raw.length; i++) {
+      var tok = raw[i];
+      if (!tok) { continue; }
+      if (/^[A-Za-z0-9\-']+$/.test(tok)) { tokens.push({ en: tok, role: 'O', base: tok, ascii: true }); continue; }
+      var found = stripToken(tok);
+      if (found) { tokens.push({ en: found.info[1], role: found.info[0], base: found.base, subj: found.subj }); }
+      else if (/[가-힣]/.test(tok)) { unknown++; }
+    }
+    var merged = [];
+    for (i = 0; i < tokens.length; i++) {
+      var a = tokens[i], b = tokens[i + 1];
+      if (b && !a.ascii && !b.ascii && PAIRS[a.base + ' ' + b.base]) {
+        var info = LEX[a.base + ' ' + b.base];
+        merged.push({ en: info[1], role: info[0], base: a.base + ' ' + b.base });
+        i++;
+      } else { merged.push(a); }
+    }
+    tokens = merged;
+    var T = [], P = [], S = [], M = [], J = [], O = [], V = null, A = null, pending = '';
+    for (i = 0; i < tokens.length; i++) {
+      var tk = tokens[i], val = tk.en;
+      if (tk.role === 'DET') { pending = tk.en; continue; }
+      if (tk.role === 'X') { continue; }
+      if (pending && (tk.role === 'O' || tk.role === 'S' || tk.role === 'P' || tk.role === 'J')) {
+        val = pending + ' ' + val.replace(/^(a|an|the|my|our) /, '');
+        pending = '';
+      }
+      if (tk.role === 'T') { T.push(val); }
+      else if (tk.role === 'P') { P.push(val); }
+      else if (tk.role === 'S') { S.push(val); }
+      else if (tk.role === 'M') { M.push(val); }
+      else if (tk.role === 'J') { J.push(val); }
+      else if (tk.role === 'V') { V = val; }
+      else if (tk.role === 'A') { A = val; }
+      else if (tk.subj && S.length === 0) { S.push(val); }
+      else { O.push(val); }
+    }
+    if (P.length > 2) { P = P.slice(P.length - 2); }
+    var subject = S.length ? S[0] : 'I';
+    var objectPhrase = '';
+    if (O.length) {
+      var first = O[0];
+      if (J.length) {
+        var noun = first.replace(/^(a|an|the) /, '');
+        first = /s$/.test(noun) ? J[0] + ' ' + noun : articleFor(J[0]) + ' ' + noun;
+      }
+      objectPhrase = first;
+      if (O.length > 1) { objectPhrase += ' and ' + O.slice(1).join(' and '); }
+    } else if (J.length) { objectPhrase = J[0]; }
+    var INTENSITY = { 'really': 1, 'very': 1, 'a little': 1 };
+    var preM = [], postM = [];
+    for (i = 0; i < M.length; i++) { (INTENSITY[M[i]] ? preM : postM).push(M[i]); }
+    var clause = '';
+    if (V) {
+      var PRESENT = { make: 1, go: 1, have: 1, live: 1, grow: 1, love: 1, need: 1, use: 1 };
+      if (subject !== 'I' && PRESENT[V]) { V = V === 'go' ? 'goes' : (V === 'have' ? 'has' : V + 's'); }
+      clause = subject + ' ' + (preM.length ? preM.join(' ') + ' ' : '') + V;
+      if (objectPhrase) { clause += ' ' + objectPhrase; }
+      if (postM.length) { clause += ' ' + postM.join(' '); }
+    } else if (A) {
+      if (objectPhrase) { clause = objectPhrase + ' ' + A; }
+      else if (S.length) { clause = S[0] + ' ' + A; }
+      else { clause = 'It ' + A; }
+    } else if (objectPhrase) {
+      clause = 'I wrote about ' + objectPhrase; P = [];
+    }
+    var sentence = '';
+    if (T.length && P.length) { sentence = T[0] + ', ' + P.join(' ') + ', ' + clause; }
+    else if (T.length) { sentence = T[0] + ', ' + clause; }
+    else if (P.length) { sentence = P.join(' ') + ', ' + clause; }
+    else { sentence = clause; }
+    if (!sentence) {
+      sentence = 'Today I wrote about my day in ' + ((CITIES[cityKey] || CITIES.anyang).en) + '.';
+    }
+    if (A && V) { sentence += ', and it ' + A + '.'; }
+    else if (!/[.!?]$/.test(sentence)) { sentence += '.'; }
+    sentence = sentence.charAt(0).toUpperCase() + sentence.slice(1);
+    return { en: sentence, unknown: unknown, empty: false };
+  }
+
+  function hintFor(topicKey, text) {
+    var list = HINTS[topicKey] || [];
+    for (var i = 0; i < list.length; i++) {
+      for (var j = 0; j < list[i].kw.length; j++) {
+        if (text.indexOf(list[i].kw[j]) !== -1) { return list[i].text; }
+      }
+    }
+    return TOPICS[topicKey].hint;
+  }
+
+  /* ---------- 자료 변환 ---------- */
+  function demoStops() {
+    var t = cur();
+    return t.stops.map(function (s, i) {
+      var c = CITIES[s.cityKey] || CITIES.anyang;
+      return {
+        id: 'demo-' + t.key + '-' + i, name: s.name, city: s.city, cc: s.cc,
+        country: ctry(s.cc), lat: c.lat, lng: c.lng, labelPos: s.labelPos, passes: s.passes,
+        ko: s.ko, en: s.en, hint: s.hint, photo: null, isDemo: true, created_at: null
+      };
+    });
+  }
+  function postToStop(p) {
+    var cityKey = null;
+    for (var k in CITIES) {
+      if (CITIES[k].kr === p.city && CITIES[k].cc === p.country_code) { cityKey = k; break; }
+    }
+    return {
+      id: p.id, name: p.author_name, city: p.city, cc: p.country_code, country: ctry(p.country_code),
+      lat: Number(p.lat), lng: Number(p.lng), labelPos: (cityKey && CITIES[cityKey].labelPos) || 'below',
+      passes: 0, ko: p.body_ko, en: p.body_en, hint: hintFor(p.topic, p.body_ko + ' ' + p.body_en),
+      photo: p.photo_url, isDemo: false, created_at: p.created_at, mine: p.author_name === state.myName
+    };
+  }
+  function postsFor(topicKey) {
+    return state.posts.filter(function (p) { return p.topic === topicKey; });
+  }
+  function buildList() {
+    var real = postsFor(state.topic).map(postToStop);
+    var list = real.slice();
+    if (state.showDemo) { list = list.concat(demoStops()); }
+    state.list = list;
+    if (state.sel >= list.length) { state.sel = Math.max(0, real.length - 1); }
+  }
+
+  /* ---------- 지도 ---------- */
+  function setTopicAccent(t) {
+    var root = document.documentElement;
+    root.style.setProperty('--topic', t.accent);
+    root.style.setProperty('--topic-soft', t.soft);
+  }
+  function pathBetween(a, b) {
+    var dx = b[0] - a[0], dy = b[1] - a[1];
+    var len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var nx = -dy / len, ny = dx / len;
+    if (ny > 0) { nx = -nx; ny = -ny; }
+    var bow = Math.min(52, Math.max(18, len * 0.16));
+    var cx = (a[0] + b[0]) / 2 + nx * bow;
+    var cy = (a[1] + b[1]) / 2 + ny * bow;
+    return 'M' + a[0].toFixed(1) + ' ' + a[1].toFixed(1) +
+      ' Q' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ' ' + b[0].toFixed(1) + ' ' + b[1].toFixed(1);
+  }
+  function renderMap() {
+    var t = cur();
+    setTopicAccent(t);
+    var gPaths = $('relayPaths'), gPins = $('relayPins');
+    if (!gPaths || !gPins) { return; }
+    while (gPaths.firstChild) { gPaths.removeChild(gPaths.firstChild); }
+    while (gPins.firstChild) { gPins.removeChild(gPins.firstChild); }
+
+    var real = state.list.filter(function (s) { return !s.isDemo; });
+    var demo = state.list.filter(function (s) { return s.isDemo; });
+    var pathSet = real.length >= 2 ? real : demo;
+
+    /* 같은 도시에 카드가 여러 장이면 핀이 겹치므로 조금씩 비켜 놓습니다. */
+    var seen = {};
+    state.list.forEach(function (s) {
+      var base = project(s.lat, s.lng);
+      var key = Math.round(base[0]) + ':' + Math.round(base[1]);
+      var n = seen[key] || 0;
+      seen[key] = n + 1;
+      var off = [[0, 0], [14, -12], [-14, 12], [28, -24], [-28, 24], [42, -36]][n % 6];
+      s._xy = [base[0] + off[0], base[1] + off[1]];
+    });
+
+    var pts = pathSet.map(function (s) { return s._xy; });
+
+    var d = '';
+    for (var i = 0; i < pts.length - 1; i++) { d += pathBetween(pts[i], pts[i + 1]); }
+    if (d) {
+      gPaths.appendChild(svgEl('path', { 'class': 'relay-glow', d: d }));
+      gPaths.appendChild(svgEl('path', { 'class': 'relay-line', d: d }));
+    }
+
+    state.list.forEach(function (s, idx) {
+      gPins.appendChild(makePin(s, idx, s._xy, 0));
+    });
+  }
+  function makePin(stop, i, xy, nth) {
+    var g = svgEl('g', {
+      'class': 'pin' + (i === state.sel ? ' is-active' : '') + (stop.isDemo ? ' is-demo' : '') +
+        (stop.mine ? ' is-mine' : '') + (stop.photo ? ' has-photo' : ''),
+      transform: 'translate(' + xy[0].toFixed(1) + ',' + xy[1].toFixed(1) + ')',
+      role: 'button', tabindex: '0',
+      'aria-label': stop.name + ' (' + stop.city + ') 릴레이 카드 열기',
+      'data-i': i
+    });
+    var inner = svgEl('g', { 'class': 'pin-inner' });
+    inner.appendChild(svgEl('circle', { 'class': 'pin-ring', r: 13.5 }));
+    inner.appendChild(svgEl('circle', { 'class': 'pin-body', r: 12.5, filter: 'url(#pinShadow)' }));
+    inner.appendChild(svgEl('rect', {
+      x: -8.4, y: -5.7, width: 16.8, height: 11.4, rx: 1.4,
+      fill: '#FFFFFF', stroke: 'rgba(20,40,36,.22)', 'stroke-width': 0.7
+    }));
+    if (DEMO_CCS.indexOf(stop.cc) !== -1) {
+      inner.appendChild(svgEl('use', { href: '#f-' + stop.cc, x: -8.2, y: -5.5, width: 16.4, height: 11 }));
+    } else {
+      var ccTxt = svgEl('text', {
+        x: 0, y: 0.9, 'text-anchor': 'middle', 'font-size': '7.6', 'font-weight': '800',
+        fill: '#0A5F5E', 'font-family': 'system-ui,sans-serif'
+      });
+      ccTxt.textContent = String(stop.cc || '').toUpperCase();
+      inner.appendChild(ccTxt);
+    }
+    var badge = svgEl('g', { transform: 'translate(10.5,-10.5)' });
+    badge.appendChild(svgEl('circle', { 'class': 'pin-no-bg', r: 6.8 }));
+    var no = svgEl('text', { 'class': 'pin-no', x: 0, y: 0.6 });
+    no.textContent = String(i + 1);
+    badge.appendChild(no);
+    inner.appendChild(badge);
+
+    var pos = stop.labelPos || 'below';
+    var lx = 0, ly = 28, anchor = 'middle';
+    if (pos === 'above') { ly = -22; }
+    else if (pos === 'left') { lx = -20; ly = 5; anchor = 'end'; }
+    else if (pos === 'right') { lx = 20; ly = 5; anchor = 'start'; }
+    var label = svgEl('text', { 'class': 'pin-label', x: lx, y: ly, 'text-anchor': anchor });
+    label.textContent = stop.mine ? (stop.name + ' · 나') : stop.name;
+    inner.appendChild(label);
+
+    inner.appendChild(svgEl('circle', { r: 22, fill: '#FFFFFF', 'fill-opacity': 0, 'pointer-events': 'all' }));
+    g.appendChild(inner);
+    g.addEventListener('click', function () { selectStop(i); });
+    g.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ' || e.keyCode === 13 || e.keyCode === 32) {
+        e.preventDefault(); selectStop(i);
+      }
+    });
+    return g;
+  }
+
+  /* ---------- 카드 ---------- */
+  function fmtDate(iso) {
+    if (!iso) { return ''; }
+    var d = new Date(iso);
+    if (isNaN(d)) { return ''; }
+    var now = new Date();
+    var sameDay = d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate();
+    if (sameDay) { return '오늘 ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()); }
+    return (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
+  }
+  function isKorean(s) { return /[가-힣]/.test(String(s || '')); }
+
+  function renderCard() {
+    var t = cur();
+    var card = $('relayCard');
+    if (!card) { return; }
+    var s = state.list[state.sel];
+    card.style.setProperty('--topic', t.accent);
+    card.style.setProperty('--topic-soft', t.soft);
+
+    if (!state.ready) {
+      card.innerHTML = '<div class="rc-head"><span class="rc-no">·</span><div class="rc-who"><b>불러오는 중…</b><span>릴레이 카드를 가져오고 있어요</span></div></div>' +
+        '<p class="rc-en" style="opacity:.4"><span class="skel" style="display:block;height:16px;margin-bottom:8px"></span><span class="skel" style="display:block;height:16px;width:80%"></span></p>';
+      return;
+    }
+    if (!s) {
+      card.innerHTML = '<div class="rc-empty">이 주제방에는 아직 카드가 없어요.<br>첫 번째 바통을 이어받아 볼까요?<div class="rc-actions" style="justify-content:center"><button class="btn-mini solid" type="button" id="cardWrite">첫 카드 쓰기</button></div></div>';
+      var w = $('cardWrite');
+      if (w) { w.addEventListener('click', function () { goCompose(state.topic); }); }
+      return;
+    }
+
+    var primary = s.isDemo ? s.en : (isKorean(s.ko) ? s.ko : (s.en || s.ko));
+    var secondary = s.isDemo ? s.ko : (isKorean(s.ko) ? s.en : s.ko);
+    var primaryLang = s.isDemo ? 'en' : (isKorean(s.ko) ? 'ko' : 'en');
+    var toggleLabel = state.koOpen ? (primaryLang === 'ko' ? 'English 접기' : '한국어 번역 접기')
+      : (primaryLang === 'ko' ? 'English로 보기' : '한국어 번역 보기');
+
+    var html = '<div class="rc-head">' +
+      '<span class="rc-no">' + (state.sel + 1) + '</span>' +
+      '<span class="rc-flag" aria-hidden="true">' + flagMarkup(s.cc, 'flag-lg') + '</span>' +
+      '<div class="rc-who"><b>' + esc(s.name) + '</b><span>' + esc(s.city) + ' · ' + esc(s.country) + '</span>' +
+      (s.created_at ? '<span class="rc-when">' + esc(fmtDate(s.created_at)) + '</span>' : '') + '</div>' +
+      '<div class="rc-tagrow">' +
+      (s.isDemo ? '<span class="rc-badge">예시 카드</span>' : '') +
+      '<span class="rc-topic' + (s.mine ? ' rc-mine' : '') + '">' + (s.mine ? '내 카드' : t.label) + '</span>' +
+      '</div></div>' +
+      (s.photo ? '<div class="rc-photo"><img src="' + esc(s.photo) + '" alt="' + esc(s.name) + '의 사진" loading="lazy" referrerpolicy="no-referrer"></div>' : '') +
+      '<p class="rc-en" lang="' + primaryLang + '">' + esc(primary) + '</p>' +
+      (secondary ? '<button class="rc-toggle" type="button" id="koToggle" aria-expanded="' + (state.koOpen ? 'true' : 'false') + '">' + toggleLabel + '</button>' +
+        '<div class="rc-ko"' + (state.koOpen ? '' : ' hidden') + '><p lang="' + (primaryLang === 'ko' ? 'en' : 'ko') + '">' + esc(secondary) + '</p></div>' : '') +
+      '<div class="rc-hint"><b>💡 AI 문화 힌트</b><p>' + esc(s.hint) + '</p></div>' +
+      '<div class="rc-actions">' +
+      '<button class="btn-mini" type="button" id="cardShare">🔗 이 카드 링크 복사</button>' +
+      '<button class="btn-mini solid" type="button" id="cardNext">이 주제로 이어쓰기</button>' +
+      '</div>' +
+      '<div class="rc-foot"><span class="rc-pass">' +
+      (s.isDemo ? '예시 · <b>' + s.passes + '</b>명이 이어받은 이야기' : '실제로 올라온 카드') +
+      '</span><button class="rc-next" type="button" id="nextStop">다음 바통 보기 →</button></div>';
+
+    card.innerHTML = html;
+    if ($('koToggle')) {
+      $('koToggle').addEventListener('click', function () { state.koOpen = !state.koOpen; renderCard(); });
+    }
+    if ($('nextStop')) {
+      $('nextStop').addEventListener('click', function () { selectStop((state.sel + 1) % state.list.length); });
+    }
+    if ($('cardShare')) {
+      $('cardShare').addEventListener('click', function () {
+        copyLink(pageUrl() + (s.isDemo ? '' : '#p=' + s.id), s.isDemo ? '이 페이지 주소를 복사했어요.' : '이 카드 링크를 복사했어요.');
+      });
+    }
+    if ($('cardNext')) {
+      $('cardNext').addEventListener('click', function () { goCompose(state.topic); });
+    }
+  }
+
+  function renderFeed() {
+    var t = cur();
+    var track = $('feedTrack');
+    if (!track) { return; }
+    var html = '';
+    for (var i = 0; i < state.list.length; i++) {
+      var s = state.list[i];
+      html += '<button type="button" class="feed-item' + (i === state.sel ? ' is-active' : '') + '" data-i="' + i + '">' +
+        (s.photo ? '<img class="fi-thumb" src="' + esc(s.photo) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '') +
+        '<span class="fi-top"><span class="no">' + (i + 1) + '</span>' + t.label +
+        (s.isDemo ? ' <span class="fi-demo">예시</span>' : (s.mine ? ' · 내 카드' : '')) + '</span>' +
+        '<span class="fi-who">' + flagMarkup(s.cc, 'flag-sm') + esc(s.name) + ' · ' + esc(s.city) + '</span>' +
+        '<span class="fi-snip" lang="' + (s.isDemo ? 'en' : (isKorean(s.ko) ? 'ko' : 'en')) + '">' + esc(s.isDemo ? s.en : (isKorean(s.ko) ? s.ko : s.en)) + '</span>' +
+        '</button>';
+    }
+    track.innerHTML = html;
+    var items = track.querySelectorAll('.feed-item');
+    for (var j = 0; j < items.length; j++) {
+      items[j].addEventListener('click', function () {
+        selectStop(parseInt(this.getAttribute('data-i'), 10));
+      });
+    }
+    $('feedCount').textContent = state.list.length + '장';
+  }
+
+  function renderStats() {
+    var t = cur();
+    var real = postsFor(state.topic);
+    var ccs = {};
+    real.forEach(function (p) { ccs[p.country_code] = 1; });
+    $('mapCountries').textContent = Object.keys(ccs).length;
+    $('mapStops').textContent = real.length;
+    $('mapQuestion').textContent = t.question;
+    $('capTopicLabel').textContent = t.label + ' · 이번 주 질문';
+    $('capQuestion').textContent = t.question;
+
+    var allCcs = {};
+    state.posts.forEach(function (p) { allCcs[p.country_code] = 1; });
+    var authors = {};
+    state.posts.forEach(function (p) { authors[p.author_name] = 1; });
+    $('statCountries').textContent = Object.keys(allCcs).length;
+    $('statPosts').textContent = state.posts.length;
+    $('capPeople').textContent = Object.keys(authors).length;
+
+    var flagsRow = $('capFlagsRow'), flagsBox = $('capFlags');
+    if (flagsBox) {
+      var keys = Object.keys(allCcs).slice(0, 5);
+      if (keys.length) {
+        flagsBox.hidden = false;
+        flagsRow.innerHTML = keys.map(function (cc) { return flagMarkup(cc, 'flag-sm'); }).join('') +
+          (Object.keys(allCcs).length > 5 ? '<b>+' + (Object.keys(allCcs).length - 5) + '</b>' : '');
+      } else { flagsBox.hidden = true; }
+    }
+
+    $('liveText').textContent = '실제 카드 ' + real.length + '장';
+    var note = $('mapNote');
+    if (note) { note.hidden = !(state.showDemo && real.length > 0); }
+    var real_total = postsFor(state.topic).length;
+    $('demoToggle').checked = state.showDemo;
+    $('demoToggleWrap').style.display = real_total ? 'inline-flex' : 'none';
+
+    renderRibbon();
+  }
+
+  function renderRibbon() {
+    var el = $('ribbon');
+    if (!el) { return; }
+    var recent = state.posts.slice(-5);
+    var items = recent.map(function (p) {
+      return { cc: p.country_code, text: p.city + ' · ' + p.author_name };
+    });
+    var prefix = '';
+    if (!items.length) {
+      var demo = demoStops().slice(0, 5);
+      items = demo.map(function (s) { return { cc: s.cc, text: s.city + ' · ' + s.name }; });
+      prefix = '<span class="stop" style="opacity:.75">예시 릴레이</span><span class="arrow">›››</span>';
+    }
+    var html = prefix;
+    for (var i = 0; i < items.length; i++) {
+      html += '<span class="stop">' + flagMarkup(items[i].cc, 'flag-sm') + ' ' + esc(items[i].text) + '</span>';
+      if (i < items.length - 1) { html += '<span class="arrow">›››</span>'; }
+    }
+    el.innerHTML = html;
+  }
+
+  function selectStop(i) {
+    if (i < 0 || i >= state.list.length) { return; }
+    state.sel = i;
+    state.koOpen = false;
+    renderMap();
+    renderCard();
+    renderFeed();
+    var act = document.querySelector('#feedTrack .feed-item.is-active');
+    if (act && act.scrollIntoView) {
+      try { act.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); } catch (e) { }
+    }
+  }
+
+  /* ---------- 도감 ---------- */
+  function renderStamps() {
+    var box = $('stamps');
+    if (!box) { return; }
+    var seen = {}, real = [];
+    state.posts.forEach(function (p) {
+      if (!seen[p.country_code]) { seen[p.country_code] = { cc: p.country_code, name: ctry(p.country_code), n: 0 }; real.push(seen[p.country_code]); }
+      seen[p.country_code].n++;
+    });
+    var demoSeen = {};
+    demoStops().forEach(function (s) { demoSeen[s.cc] = 1; });
+    var html = '';
+    var used = 0;
+    real.forEach(function (c) {
+      html += '<div class="stamp">' +
+        '<span class="tick">✓</span>' + flagMarkup(c.cc) + '<span class="nm">' + esc(c.name) + '</span></div>';
+      used++;
+    });
+    var demoOnly = DEMO_CCS.filter(function (cc) { return !seen[cc]; });
+    for (var i = 0; i < demoOnly.length && used < STAMP_TOTAL; i++) {
+      html += '<div class="stamp demo"><span class="tick">예시</span>' + flagMarkup(demoOnly[i]) +
+        '<span class="nm">' + esc(ctry(demoOnly[i])) + '</span></div>';
+      used++;
+    }
+    for (var j = used; j < STAMP_TOTAL; j++) {
+      html += '<div class="stamp empty"><span class="stamp-plus" aria-hidden="true">＋</span><span class="nm">다음 바통</span></div>';
+    }
+    box.innerHTML = html;
+    var n = Math.min(STAMP_TOTAL, real.length);
+    $('atlasCount').textContent = n;
+    $('atlasBar').style.width = (n / STAMP_TOTAL * 100).toFixed(1) + '%';
+    $('atlasBarWrap').setAttribute('aria-valuenow', String(n));
+    var note = $('atlasNote');
+    if (note) {
+      if (!real.length) { note.textContent = '첫 번째 카드를 기다리고 있어요. 친구가 글을 올리면 그 나라 칸이 채워져요.'; }
+      else {
+        note.textContent = real.map(function (c) { return c.name + ' ' + c.n + '장'; }).join(' · ') +
+          ' — 이렇게 ' + n + '개국이 모였어요.' + (n < STAMP_TOTAL ? ' 점선 칸은 예시 카드의 나라예요.' : '');
+      }
+    }
+  }
+
+  /* ---------- 주제 전환 ---------- */
+  function setTopic(key, fromCompose) {
+    if (!TOPICS[key]) { return; }
+    state.topic = key;
+    state.sel = 0;
+    state.koOpen = false;
+    TOPIC_ORDER.forEach(function (k) {
+      var b = $('tab-' + k);
+      if (b) { b.setAttribute('aria-selected', k === key ? 'true' : 'false'); }
+    });
+    if (!fromCompose) {
+      state.composeTopic = key;
+      syncChips();
+      syncPreview();
+    }
+    buildList();
+    var real = state.list.filter(function (s) { return !s.isDemo; });
+    state.sel = real.length ? real.length - 1 : 0;
+    renderMap();
+    renderCard();
+    renderFeed();
+    renderStats();
+  }
+
+  function syncChips() {
+    var chips = $('topicChips').getElementsByTagName('button');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute('aria-pressed', chips[i].getAttribute('data-topic') === state.composeTopic ? 'true' : 'false');
+    }
+    renderExamples();
+  }
+  function renderExamples() {
+    var box = $('examples');
+    if (!box) { return; }
+    var list = EXAMPLES[state.composeTopic] || [];
+    box.innerHTML = '<span class="ex-label">이렇게 써 볼까요?</span>';
+    list.forEach(function (ex) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'ex';
+      b.textContent = ex;
+      b.addEventListener('click', function () {
+        var area = $('postText');
+        area.value = ex;
+        area.dispatchEvent(new Event('input', { bubbles: true }));
+        area.focus();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  /* ---------- 미리보기 ---------- */
+  var pvTimer = null;
+  function syncPreview() {
+    var text = $('postText').value.trim();
+    var pvEn = $('pvEn'), pvKo = $('pvKo'), warn = $('pvWarn'), pill = $('pvPill');
+    if (!text) {
+      var sample = (EXAMPLES[state.composeTopic] || [''])[0];
+      pvEn.textContent = '문장을 쓰면 여기에 상대 나라 말이 나타나요.';
+      pvEn.className = 'pv-en empty';
+      pvKo.textContent = '예) ' + sample;
+      warn.className = 'pv-warn';
+      warn.textContent = '';
+      pill.textContent = '실시간 번역';
+      $('pvHintText').textContent = TOPICS[state.composeTopic].hint;
+      return;
+    }
+    var from = isKorean(text) ? 'ko' : 'en';
+    var to = from === 'ko' ? 'en' : 'ko';
+    pvEn.textContent = '번역하는 중…';
+    pvEn.className = 'pv-en empty';
+    pvKo.textContent = '내가 쓴 문장 · ' + text;
+    clearTimeout(pvTimer);
+    pvTimer = setTimeout(function () {
+      var seq = ++state.trSeq;
+      translate(text, from, to).then(function (res) {
+        if (seq !== state.trSeq) { return; }
+        if ($('postText').value.trim() !== text) { return; }
+        pvEn.textContent = '“' + res.text + '”';
+        pvEn.className = 'pv-en';
+        pill.textContent = res.source === 'api' || res.source === 'cache' ? '실시간 번역' : '사전 번역';
+        if (res.source === 'dict') {
+          warn.className = 'pv-warn on';
+          warn.textContent = '지금 번역 서버 응답이 없어서 준비된 단어 사전으로 대신 옮겼어요. 올릴 때 다시 시도합니다.';
+        } else {
+          warn.className = 'pv-warn';
+          warn.textContent = '';
+        }
+        state.lastTr = { text: text, from: from, to: to, out: res.text, source: res.source };
+      });
+      $('pvHintText').textContent = hintFor(state.composeTopic, text);
+    }, 650);
+  }
+
+  /* ---------- 사진 ---------- */
+  function compressImage(file) {
+    return new Promise(function (resolve, reject) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        var max = 1500, w = img.naturalWidth || img.width, h = img.naturalHeight || img.height;
+        if (!w || !h) { URL.revokeObjectURL(url); reject(new Error('image')); return; }
+        var scale = Math.min(1, max / Math.max(w, h));
+        w = Math.round(w * scale); h = Math.round(h * scale);
+        var c = document.createElement('canvas');
+        c.width = w; c.height = h;
+        var ctx = c.getContext('2d');
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, w, h);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        c.toBlob(function (b) { b ? resolve(b) : reject(new Error('encode')); }, 'image/jpeg', 0.85);
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); reject(new Error('image')); };
+      img.src = url;
+    });
+  }
+  function setPhoto(file) {
+    if (!file) { return; }
+    if (!/^image\//.test(file.type) && !/\.(jpe?g|png|webp|heic|heif)$/i.test(file.name)) {
+      toast('사진 파일만 올릴 수 있어요.'); return;
+    }
+    if (file.size > 20 * 1024 * 1024) { toast('사진이 너무 커요. 20MB 이하 사진을 골라 주세요.'); return; }
+    compressImage(file).then(function (blob) {
+      if (blob.size > 5 * 1024 * 1024) { toast('사진이 5MB를 넘어요. 조금 작은 사진으로 골라 주세요.'); return; }
+      state.photoBlob = blob;
+      state.photoName = file.name || 'photo.jpg';
+      var img = $('photoPrevImg');
+      img.src = URL.createObjectURL(blob);
+      $('photoPrev').className = 'photo-prev on';
+      $('photoMeta').textContent = '올릴 사진 · ' + Math.round(blob.size / 1024) + 'KB (자동으로 줄여서 올려요)';
+      $('photoPickTitle').textContent = '사진 바꾸기';
+      $('photoPickSub').textContent = '다른 사진을 고르면 바뀌어요';
+    }).catch(function () {
+      toast('이 사진은 브라우저에서 열 수 없어요. JPG나 PNG로 다시 골라 주세요.');
+    });
+  }
+  function clearPhoto() {
+    state.photoBlob = null; state.photoName = '';
+    $('photoPrev').className = 'photo-prev';
+    $('photoPrevImg').removeAttribute('src');
+    $('photoMeta').textContent = '';
+    $('photoPickTitle').textContent = '사진 올리기';
+    $('photoPickSub').textContent = '휴대폰 사진도 괜찮아요 · 5MB까지';
+    $('photoInput').value = '';
+  }
+
+  /* ---------- 공유 ---------- */
+  function pageUrl() {
+    return location.origin + location.pathname.replace(/index\.html$/, '');
+  }
+  function copyLink(url, okMsg) {
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      toast(ok ? okMsg : '주소를 복사하지 못했어요. 주소창의 주소를 복사해 주세요: ' + url, 6000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { toast(okMsg); }, fallback);
+    } else { fallback(); }
+  }
+  function sharePage() {
+    var url = pageUrl();
+    if (navigator.share) {
+      navigator.share({ title: '바통 BATON', text: '세계 지도 위 주제 릴레이 — 내 동네 이야기를 이어 써 봐!', url: url })
+        .catch(function () { copyLink(url, '링크를 복사했어요. 친구에게 붙여 넣어 보내세요.'); });
+      return;
+    }
+    copyLink(url, '링크를 복사했어요. 친구에게 붙여 넣어 보내세요.');
+  }
+
+  /* ---------- 제출 ---------- */
+  function goCompose(topic) {
+    state.composeTopic = topic;
+    syncChips();
+    syncPreview();
+    $('weekBadge').className = 'week-badge on';
+    $('weekBadge').textContent = '⏳ 이번 주 질문 · ' + TOPICS[topic].question;
+    var target = $('compose');
+    if (target && target.scrollIntoView) {
+      try { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { }
+    }
+    setTimeout(function () { $('postText').focus(); }, 320);
+  }
+
+  function submitPost(e) {
+    if (e && e.preventDefault) { e.preventDefault(); }
+    if (state.saving) { return; }
+    if (!LIVE) {
+      toast('지금은 화면 확인용 모드예요. 저장소를 연결하면 친구들이 올린 글과 사진이 함께 보여요.');
+      return;
+    }
+    var area = $('postText');
+    var text = area.value.trim();
+    var name = ($('authorName').value || '').trim();
+    var cityKey = $('citySelect').value;
+
+    if (name.length < 1) { toast('이름이나 별명을 먼저 적어 주세요.'); $('authorName').focus(); return; }
+    if (text.length < 5) { toast('한 문장만 더 써 볼까요? 다섯 글자부터 이어쓸 수 있어요.'); area.focus(); return; }
+    if (!cityKey || !CITIES[cityKey]) { toast('도시를 골라 주세요.'); $('citySelect').focus(); return; }
+
+    var btn = $('submitBtn');
+    state.saving = true;
+    btn.disabled = true;
+    btn.textContent = '올리는 중…';
+
+    var from = isKorean(text) ? 'ko' : 'en';
+    var to = from === 'ko' ? 'en' : 'ko';
+    var translation;
+    if (state.lastTr && state.lastTr.text === text && state.lastTr.from === from && state.lastTr.source !== 'dict') {
+      translation = Promise.resolve({ text: state.lastTr.out, source: state.lastTr.source });
+    } else {
+      translation = translate(text, from, to);
+    }
+
+    translation.then(function (tr) {
+      var bodyKo = from === 'ko' ? text : tr.text;
+      var bodyEn = from === 'ko' ? tr.text : text;
+      if (!bodyKo) { bodyKo = text; }
+      if (!bodyEn) { bodyEn = text; }
+      var photoStep = state.photoBlob ? uploadPhoto(state.photoBlob) : Promise.resolve(null);
+      return photoStep.then(function (photoUrl) {
+        var c = CITIES[cityKey];
+        return insertPost({
+          topic: state.composeTopic,
+          author_name: name.slice(0, 20),
+          city: c.kr,
+          country_code: c.cc,
+          lat: c.lat,
+          lng: c.lng,
+          body_ko: bodyKo.slice(0, 600),
+          body_en: bodyEn.slice(0, 600),
+          photo_url: photoUrl
+        });
+      });
+    }).then(function (row) {
+      state.myName = name.slice(0, 20);
+      try { localStorage.setItem('baton.name', state.myName); localStorage.setItem('baton.city', cityKey); } catch (err) { }
+      return loadPosts().then(function (rows) {
+        state.posts = rows || [];
+        state.showDemo = true;
+        state.topic = state.composeTopic;
+        TOPIC_ORDER.forEach(function (k) {
+          var b = $('tab-' + k);
+          if (b) { b.setAttribute('aria-selected', k === state.topic ? 'true' : 'false'); }
+        });
+        buildList();
+        var idx = -1;
+        state.list.forEach(function (s, i) { if (!s.isDemo && row && row[0] && s.id === row[0].id) { idx = i; } });
+        state.sel = idx >= 0 ? idx : 0;
+        state.koOpen = false;
+        renderMap(); renderCard(); renderFeed(); renderStats(); renderStamps();
+        area.value = '';
+        $('charCount').textContent = '0';
+        $('submitBtn').disabled = true;
+        clearPhoto();
+        syncPreview();
+        toast('바통을 이어받았어요! 지도와 지구촌 도감에 카드가 생겼어요.', 5000);
+        var mapEl = $('map');
+        if (mapEl && mapEl.scrollIntoView) {
+          try { mapEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { }
+        }
+      });
+    }).catch(function (err) {
+      var msg = String(err && err.message || '');
+      if (/too soon|rate/i.test(msg)) { toast('방금 올린 카드가 있어요. 15초 뒤에 다시 올려 주세요.'); }
+      else if (/photo/i.test(msg)) { toast('사진을 올리지 못했어요. 사진 없이 다시 시도해 보세요.'); }
+      else if (/Failed to fetch|NetworkError/i.test(msg)) { toast('인터넷 연결을 확인하고 다시 눌러 주세요.'); }
+      else { toast('올리지 못했어요: ' + msg.slice(0, 90), 7000); }
+    }).then(function () {
+      state.saving = false;
+      btn.disabled = false;
+      btn.textContent = '릴레이 이어쓰기';
+    });
+  }
+
+  /* ---------- 타임캡슐 ---------- */
+  function nextCapsule() {
+    var now = new Date();
+    var d = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 21, 0, 0, 0);
+    var diff = (5 - d.getDay() + 7) % 7;
+    d.setDate(d.getDate() + diff);
+    if (d.getTime() <= now.getTime()) { d.setDate(d.getDate() + 7); }
+    return d;
+  }
+  function tickCapsule() {
+    var now = new Date();
+    var target = nextCapsule();
+    var total = Math.max(0, Math.floor((target.getTime() - now.getTime()) / 1000));
+    $('capDays').textContent = Math.floor(total / 86400);
+    $('capClock').textContent = pad2(Math.floor((total % 86400) / 3600)) + ':' + pad2(Math.floor((total % 3600) / 60)) + ':' + pad2(total % 60);
+  }
+
+  /* ---------- 초기화 ---------- */
+  function fillCities() {
+    var sel = $('citySelect');
+    var html = '';
+    CITY_GROUPS.forEach(function (g) {
+      html += '<optgroup label="' + esc(g.name) + '">';
+      g.items.forEach(function (key) {
+        var c = CITIES[key];
+        html += '<option value="' + key + '">' + esc(c.kr + ' (' + c.country + ')') + '</option>';
+      });
+      html += '</optgroup>';
+    });
+    sel.innerHTML = html;
+    var saved = null;
+    try { saved = localStorage.getItem('baton.city'); } catch (e) { }
+    sel.value = (saved && CITIES[saved]) ? saved : 'anyang';
+  }
+
+  function onHash() {
+    var m = /#p=([\w-]+)/.exec(location.hash || '');
+    if (!m) { return; }
+    var id = m[1];
+    var post = null;
+    for (var i = 0; i < state.posts.length; i++) { if (String(state.posts[i].id) === id) { post = state.posts[i]; } }
+    if (!post) { return; }
+    if (state.topic !== post.topic) { setTopic(post.topic); }
+    for (var j = 0; j < state.list.length; j++) {
+      if (!state.list[j].isDemo && String(state.list[j].id) === id) { selectStop(j); break; }
+    }
+    var mapEl = $('map');
+    if (mapEl && mapEl.scrollIntoView) { try { mapEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { } }
+  }
+
+  function init() {
+    fillCities();
+    try {
+      var nm = localStorage.getItem('baton.name') || '';
+      if (nm) { state.myName = nm; $('authorName').value = nm; }
+    } catch (e) { }
+
+    TOPIC_ORDER.forEach(function (key) {
+      var tab = $('tab-' + key);
+      if (tab) { tab.addEventListener('click', function () { setTopic(key); }); }
+      var chips = $('topicChips').getElementsByTagName('button');
+      for (var j = 0; j < chips.length; j++) {
+        if (chips[j].getAttribute('data-topic') === key) {
+          chips[j].addEventListener('click', function () {
+            state.composeTopic = key;
+            syncChips();
+            setTopic(key, true);
+            syncPreview();
+          });
+        }
+      }
+    });
+
+    var area = $('postText');
+    area.addEventListener('input', function () {
+      $('charCount').textContent = area.value.length;
+      $('submitBtn').disabled = area.value.trim().length < 5 || state.saving;
+      syncPreview();
+    });
+    $('citySelect').addEventListener('change', function () {
+      try { localStorage.setItem('baton.city', $('citySelect').value); } catch (e) { }
+    });
+    $('authorName').addEventListener('change', function () {
+      state.myName = $('authorName').value.trim();
+      try { localStorage.setItem('baton.name', state.myName); } catch (e) { }
+      buildList(); renderMap(); renderCard(); renderFeed();
+    });
+    $('composeForm').addEventListener('submit', submitPost);
+
+    $('photoPick').addEventListener('click', function () { $('photoInput').click(); });
+    $('photoInput').addEventListener('change', function () { setPhoto(this.files && this.files[0]); });
+    $('photoClear').addEventListener('click', clearPhoto);
+    ['dragover', 'dragenter'].forEach(function (ev) {
+      $('photoPick').addEventListener(ev, function (e) { e.preventDefault(); this.classList.add('drag'); });
+    });
+    ['dragleave', 'drop'].forEach(function (ev) {
+      $('photoPick').addEventListener(ev, function (e) { e.preventDefault(); this.classList.remove('drag'); });
+    });
+    $('photoPick').addEventListener('drop', function (e) {
+      if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) { setPhoto(e.dataTransfer.files[0]); }
+    });
+
+    $('capJoin').addEventListener('click', function () { goCompose(state.topic); });
+    if ($('navShare')) { $('navShare').addEventListener('click', sharePage); }
+    if ($('demoToggle')) {
+      $('demoToggle').addEventListener('change', function () {
+        state.showDemo = this.checked;
+        buildList();
+        if (state.sel >= state.list.length) { state.sel = 0; }
+        renderMap(); renderCard(); renderFeed(); renderStats();
+      });
+    }
+    if ($('svcNoteClose')) {
+      $('svcNoteClose').addEventListener('click', function () { $('svcNote').className = 'svc-note'; });
+    }
+    window.addEventListener('hashchange', onHash);
+
+    renderStamps();
+    setTopic('beaver');
+    syncChips();
+    syncPreview();
+    tickCapsule();
+    setInterval(tickCapsule, 1000);
+
+    if (!LIVE) {
+      $('svcNoteText').innerHTML = '<b>지금은 화면 확인용 모드예요.</b> 저장소가 연결되지 않아 올린 카드가 이 브라우저 안에서만 보입니다.';
+      $('svcNote').className = 'svc-note on';
+      state.ready = true;
+      return;
+    }
+
+    loadPosts().then(function (rows) {
+      state.posts = rows || [];
+      state.ready = true;
+      buildList();
+      var real = state.list.filter(function (s) { return !s.isDemo; });
+      state.sel = real.length ? real.length - 1 : 0;
+      renderMap(); renderCard(); renderFeed(); renderStats(); renderStamps();
+      onHash();
+    }).catch(function (err) {
+      state.ready = true;
+      $('svcNoteText').innerHTML = '<b>카드를 불러오지 못했어요.</b> 잠시 뒤 새로고침해 주세요. (' + esc(String(err.message || '').slice(0, 80)) + ')';
+      $('svcNote').className = 'svc-note on';
+      buildList(); renderMap(); renderCard(); renderFeed(); renderStats();
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+})();
+
+</script>
+</body>
+</html>
