@@ -2,7 +2,7 @@
 
 시연(Bobo)이 2026 코리아헤럴드 영어스피치에서 발표한 아이디어 — "각 지역의 해외 친구들과 자기 일상을 사진으로 나누는 공간" — 을 실제로 친구들이 링크로 접속해 써 볼 수 있는 페이지로 만든 것입니다.
 
-- **공개 주소**: https://shinyungeum.github.io/baton/
+- **공개 주소**: https://bobo-siyeon.github.io/baton/
 - **구성**: `index.html` 한 파일. HTML·CSS·JS가 모두 들어 있어 다른 파일이나 라이브러리 없이 그대로 동작합니다. (GitHub Pages가 이 파일을 그대로 보여 줍니다.)
 
 ## 무엇이 되나요
