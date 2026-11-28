@@ -987,7 +987,7 @@
       <div>
         <span class="sec-num">03 · WORLD ATLAS</span>
         <h2 id="atlas-title">지구촌 도감</h2>
-        <p>해마다 다른 나라 친구가 이어 줄수록 칸이 채워져요. 12칸을 모으면 세계 지도가 완성됩니다.</p>
+        <p>다른 나라 친구가 이어 줄수록 칸이 채워져요. 12칸을 모으면 세계 지도가 완성됩니다.</p>
       </div>
     </div>
 
@@ -1090,8 +1090,8 @@
   'use strict';
 
   /* ---------- 설정 (빌드 시 주입) ---------- */
-  var SUPABASE_URL = '';
-  var SUPABASE_ANON_KEY = '';
+  var SUPABASE_URL = 'https://uyhmekxzqvritiwacuei.supabase.co';
+  var SUPABASE_ANON_KEY = 'sb_publishable_K5OQbyUZJB-FZJuc4Bt0AA_3vTQ-I7d';
   var BUCKET = 'baton-photos';
   var LIVE = SUPABASE_URL.indexOf('http') === 0 && SUPABASE_ANON_KEY.length > 40;
 
@@ -2445,6 +2445,8 @@
       $('svcNoteText').innerHTML = '<b>지금은 화면 확인용 모드예요.</b> 저장소가 연결되지 않아 올린 카드가 이 브라우저 안에서만 보입니다.';
       $('svcNote').className = 'svc-note on';
       state.ready = true;
+      buildList();
+      renderMap(); renderCard(); renderFeed(); renderStats(); renderStamps();
       return;
     }
 
