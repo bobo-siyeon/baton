@@ -44,6 +44,18 @@
 
 만든 `index.html`을 GitHub에 올리면 1~2분 안에 사이트에 반영됩니다.
 
+## 기존 프로젝트를 이어 쓸 때
+
+예전 3주제(`beaver`·`ai`·`daily`)로 만든 테이블이 남아 있다면, 아래 두 줄을 Supabase SQL Editor에서 한 번 실행해 주세요.
+
+```sql
+alter table public.posts drop constraint if exists posts_topic_check;
+alter table public.posts add constraint posts_topic_check
+  check (topic in ('lunch','kpop','pets','city','hobby'));
+```
+
+`sql/schema.sql`은 새 프로젝트를 처음 만들 때 쓰는 초기 스크립트입니다.
+
 ## 주의
 
 - 올린 글·사진은 누구나 볼 수 있습니다. 이름은 별명도 괜찮지만 전화번호·집 주소·학교 이름은 쓰지 않도록 안내하고 있습니다.
