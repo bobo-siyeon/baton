@@ -123,7 +123,7 @@
   .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,290px);gap:clamp(18px,3vw,40px);align-items:end}
   .hero-main .kicker{margin-bottom:clamp(14px,2vw,22px)}
   h1{
-    font-size:clamp(2.3rem,7vw,5rem);line-height:1.06;letter-spacing:-.045em;font-weight:900;
+    font-size:clamp(2.25rem,6.6vw,4.7rem);line-height:1.16;letter-spacing:-.045em;font-weight:900;
     display:flex;flex-direction:column;
   }
   h1 span{display:block}
@@ -155,9 +155,11 @@
   .join .micro{font-size:.56rem;letter-spacing:.14em;color:var(--ink-2)}
   .avatars{display:flex;align-items:center;margin-top:9px}
   .avatars .av{
-    width:30px;height:30px;border-radius:50%;border:2px solid #fff;margin-left:-9px;
-    display:grid;place-items:center;font-size:.62rem;font-weight:900;color:#fff;letter-spacing:0;
+    width:32px;height:32px;border-radius:50%;border:2px solid #fff;margin-left:-10px;
+    display:grid;place-items:center;font-size:.7rem;font-weight:900;color:#fff;letter-spacing:0;overflow:hidden;
+    background:var(--wash-2);
   }
+  .avatars .av .flag{width:20px;height:13px;border-radius:2px;box-shadow:none}
   .avatars .av:first-child{margin-left:0}
   .avatars .av.more{background:var(--ink);font-size:.58rem}
   .avatars .lbl{margin-left:9px;font-size:.68rem;font-weight:800;color:var(--ink-2)}
@@ -207,16 +209,16 @@
   .tile-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
   .tile-title{
     display:block;
-    font-size:clamp(1.1rem,1.85vw,1.62rem);font-weight:900;line-height:1.02;letter-spacing:-.03em;text-transform:uppercase;
+    font-size:clamp(1.05rem,1.75vw,1.5rem);font-weight:900;line-height:1.1;letter-spacing:-.03em;text-transform:uppercase;
   }
-  .tile-kr{display:block;margin-top:7px;font-size:.72rem;font-weight:800;line-height:1.35;letter-spacing:.02em;color:rgba(255,255,255,.85)}
+  .tile-kr{display:block;margin-top:9px;font-size:.7rem;font-weight:800;line-height:1.4;letter-spacing:.02em;color:rgba(255,255,255,.85)}
   .tile-cta{
     flex:none;font-size:.6rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;
     background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;
     padding:5px 9px;backdrop-filter:blur(4px);
   }
   .bubble{
-    align-self:flex-start;max-width:calc(100% - 100px);
+    align-self:flex-start;max-width:calc(100% - 92px);
     background:rgba(255,255,255,.9);color:var(--ink);
     border-radius:14px 14px 14px 3px;padding:9px 12px;
     box-shadow:0 14px 30px -20px rgba(0,0,0,.6);
@@ -236,7 +238,7 @@
   /* 여권 도장 */
   .stamp-badge{
     --tone:#fff;
-    position:absolute;width:clamp(64px,7vw,92px);height:clamp(64px,7vw,92px);border-radius:50%;
+    position:absolute;width:clamp(58px,5.4vw,78px);height:clamp(58px,5.4vw,78px);border-radius:50%;
     display:grid;place-items:center;text-align:center;
     border:2px dashed var(--tone);color:var(--tone);
     transform:rotate(-13deg);opacity:.96;pointer-events:none;
@@ -266,7 +268,7 @@
   .t-translate{grid-column:span 7}
   .t-myturn{grid-column:span 5}
 
-  .t-lunch .tile-title{font-size:clamp(1.6rem,3.2vw,2.7rem)}
+  .t-lunch .tile-title{font-size:clamp(1.5rem,2.9vw,2.5rem)}
   .t-lunch .tile-body{padding:clamp(14px,1.8vw,24px)}
 
   /* 번역 타일 */
@@ -1848,15 +1850,23 @@
     var box = $('avatars');
     if (!box) { return; }
     var palette = ['#1D2BF0', '#7A2BF0', '#0C7C74', '#B8632A', '#111'];
-    var list = names.slice(0, 5);
-    if (!list.length) { list = ['지우', 'Ren', 'Mia', 'Leo', 'Sora']; }
     var html = '';
-    list.forEach(function (n, i) {
-      html += '<span class="av" style="background:' + palette[i % palette.length] + '">' + esc(String(n).charAt(0)) + '</span>';
-    });
-    var extra = all.length ? Math.max(0, names.length - 5) : 7;
-    html += '<span class="av more">+' + extra + '</span>';
-    html += '<span class="lbl">' + (all.length ? Object.keys(ccs).length + '개국이 함께' : '세계 친구들') + '</span>';
+    var list = names.slice(0, 5);
+    if (list.length) {
+      list.forEach(function (n, i) {
+        html += '<span class="av" style="background:' + palette[i % palette.length] + '">' + esc(String(n).charAt(0)) + '</span>';
+      });
+      var extra = Math.max(0, names.length - 5);
+      html += '<span class="av more">+' + (extra || 1) + '</span>';
+      html += '<span class="lbl">' + Object.keys(ccs).length + '개국이 함께</span>';
+    } else {
+      var demoFlags = ['kr', 'br', 'ca', 'de', 'jp'];
+      demoFlags.forEach(function (cc) {
+        html += '<span class="av">' + flagMarkup(cc, 'flag-sm') + '</span>';
+      });
+      html += '<span class="av more">+</span>';
+      html += '<span class="lbl">세계 친구들</span>';
+    }
     box.innerHTML = html;
   }
 
