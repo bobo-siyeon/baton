@@ -123,7 +123,7 @@
   .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,290px);gap:clamp(18px,3vw,40px);align-items:end}
   .hero-main .kicker{margin-bottom:clamp(14px,2vw,22px)}
   h1{
-    font-size:clamp(2.35rem,7.4vw,5.4rem);line-height:.93;letter-spacing:-.045em;font-weight:900;
+    font-size:clamp(2.3rem,7vw,5rem);line-height:1.06;letter-spacing:-.045em;font-weight:900;
     display:flex;flex-direction:column;
   }
   h1 span{display:block}
@@ -207,16 +207,16 @@
   .tile-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
   .tile-title{
     display:block;
-    font-size:clamp(1.1rem,1.85vw,1.62rem);font-weight:900;line-height:.98;letter-spacing:-.03em;text-transform:uppercase;
+    font-size:clamp(1.1rem,1.85vw,1.62rem);font-weight:900;line-height:1.02;letter-spacing:-.03em;text-transform:uppercase;
   }
-  .tile-kr{display:block;margin-top:5px;font-size:.72rem;font-weight:800;letter-spacing:.02em;color:rgba(255,255,255,.82)}
+  .tile-kr{display:block;margin-top:7px;font-size:.72rem;font-weight:800;line-height:1.35;letter-spacing:.02em;color:rgba(255,255,255,.85)}
   .tile-cta{
     flex:none;font-size:.6rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;
     background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;
     padding:5px 9px;backdrop-filter:blur(4px);
   }
   .bubble{
-    align-self:flex-start;max-width:min(100%,26em);
+    align-self:flex-start;max-width:calc(100% - 100px);
     background:rgba(255,255,255,.9);color:var(--ink);
     border-radius:14px 14px 14px 3px;padding:9px 12px;
     box-shadow:0 14px 30px -20px rgba(0,0,0,.6);
@@ -263,7 +263,8 @@
   .t-pets{grid-column:span 3}
   .t-city{grid-column:span 4}
   .t-hobby{grid-column:span 3}
-  .t-translate{grid-column:span 5}
+  .t-translate{grid-column:span 7}
+  .t-myturn{grid-column:span 5}
 
   .t-lunch .tile-title{font-size:clamp(1.6rem,3.2vw,2.7rem)}
   .t-lunch .tile-body{padding:clamp(14px,1.8vw,24px)}
@@ -294,17 +295,34 @@
   .lang-pill.to{background:var(--lime);border-color:var(--lime);color:#10210A}
   .lang-arrow{color:rgba(255,255,255,.6);font-size:.8rem}
 
+  /* 내 차례 타일 */
+  .t-myturn{
+    background:var(--lime);color:#10210A;display:flex;flex-direction:column;justify-content:space-between;
+    padding:clamp(14px,1.7vw,22px);text-align:left;
+  }
+  .t-myturn .micro{color:rgba(16,33,10,.62)}
+  .t-myturn .mt-h{display:block;font-size:clamp(1.2rem,2.2vw,1.8rem);font-weight:900;line-height:1.05;letter-spacing:-.04em;margin-top:8px}
+  .t-myturn .mt-p{display:block;font-size:.72rem;font-weight:800;line-height:1.45;color:rgba(16,33,10,.7);margin-top:6px}
+  .t-myturn .go{
+    display:inline-flex;align-items:center;gap:6px;align-self:flex-start;margin-top:10px;
+    background:#10210A;color:#F6FFD9;border-radius:999px;padding:9px 14px;font-size:.7rem;font-weight:900;letter-spacing:.04em;
+  }
+
   @media (max-width:1024px){
     .bento{grid-template-columns:repeat(6,minmax(0,1fr))}
     .t-lunch{grid-column:span 6;grid-row:span 1;min-height:clamp(220px,34vw,330px)}
     .t-kpop,.t-pets,.t-city,.t-hobby{grid-column:span 3}
     .t-translate{grid-column:span 6;min-height:190px}
+    .t-myturn{grid-column:span 6;min-height:160px}
   }
   @media (max-width:620px){
     .bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(160px,44vw,220px)}
     .t-lunch{grid-column:span 2;min-height:clamp(250px,62vw,340px)}
     .t-kpop,.t-pets,.t-city,.t-hobby{grid-column:span 1}
     .t-translate{grid-column:span 2;min-height:180px}
+    .t-myturn{grid-column:span 2;min-height:150px}
+    .bubble{max-width:100%}
+    .tile .stamp-badge{display:none}
     .tile-title{font-size:1rem}
     .t-lunch .tile-title{font-size:1.7rem}
     .tile-kr{font-size:.64rem}
@@ -395,8 +413,6 @@
     margin:0 clamp(14px,1.6vw,20px) 8px;padding:10px 12px;border-left:2px solid var(--blue);
     background:var(--blue-soft);border-radius:0 10px 10px 0;font-size:.8rem;line-height:1.6;color:var(--ink-2);
   }
-  .card.wide{grid-column:span 6}
-  .card.wide .c-media img{aspect-ratio:16/9}
 
   .empty-state{
     grid-column:1/-1;border:2px dashed var(--line-2);border-radius:var(--r);
@@ -407,8 +423,8 @@
   .empty-state p{margin:6px auto 0;max-width:34em;font-size:.82rem;color:var(--ink-2);line-height:1.6}
   .empty-state .btn{margin-top:14px}
 
-  @media (max-width:1024px){ .card{grid-column:span 6} .card.wide{grid-column:span 6} }
-  @media (max-width:640px){ .card,.card.wide{grid-column:span 12} }
+  @media (max-width:1024px){ .card{grid-column:span 6} }
+  @media (max-width:640px){ .card{grid-column:span 12} }
 
   /* ============ map ============ */
   .map-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,1fr);gap:clamp(12px,1.4vw,18px);align-items:start}
@@ -519,7 +535,9 @@
   .pp-count span{font-size:.86rem;font-weight:800;color:rgba(246,246,242,.55)}
   .pp-bar{height:4px;border-radius:99px;background:rgba(246,246,242,.14);overflow:hidden;margin:18px 0 clamp(18px,2.4vw,26px)}
   .pp-bar span{display:block;height:100%;background:var(--lime);border-radius:99px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
-  .stamps{display:flex;flex-wrap:wrap;gap:clamp(10px,1.6vw,20px)}
+  .stamps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,1.8vw,22px) clamp(8px,1.2vw,16px);justify-items:center}
+  @media (max-width:820px){ .stamps{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  @media (max-width:520px){ .stamps{grid-template-columns:repeat(3,minmax(0,1fr))} }
   .stamp{
     width:clamp(84px,8vw,104px);height:clamp(84px,8vw,104px);border-radius:50%;
     border:2px dashed rgba(246,246,242,.5);display:grid;place-items:center;text-align:center;
@@ -536,8 +554,9 @@
   .stamp.empty{border:2px dashed rgba(246,246,242,.18);color:rgba(246,246,242,.3)}
   .stamp.empty .st-plus{font-size:1.1rem;line-height:1;font-weight:700}
   .pp-legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:clamp(18px,2.4vw,26px);font-size:.66rem;font-weight:700;color:rgba(246,246,242,.55)}
-  .pp-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px dashed currentColor}
-  .pp-legend .k1{color:var(--lime);border-style:solid}
+  .pp-legend span{display:inline-flex;align-items:center;gap:6px}
+  .pp-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;border:1.5px dashed rgba(246,246,242,.5)}
+  .pp-legend .k1 i{border-style:solid;border-color:var(--lime);background:var(--lime)}
   .pp-note{margin-top:12px;font-size:.72rem;line-height:1.65;color:rgba(246,246,242,.62);max-width:56em}
   .pp-city{
     margin-top:clamp(16px,2vw,22px);padding-top:clamp(14px,2vw,18px);border-top:1px solid rgba(246,246,242,.14);
@@ -964,6 +983,15 @@
           <span class="lang-pill">日本語</span>
         </div>
       </div>
+
+      <button class="tile t-myturn" type="button" id="tileMyTurn">
+        <span>
+          <span class="micro"><i class="dot" style="background:#10210A"></i>My turn</span>
+          <span class="mt-h">당신 차례입니다</span>
+          <span class="mt-p">사진 한 장, 두 문장.<br>지금 내 동네 이야기를 올려 보세요.</span>
+        </span>
+        <span class="go">내 차례 쓰기 ↗</span>
+      </button>
 
     </div>
   </section>
@@ -1764,14 +1792,16 @@
   /* ---------- 자료 ---------- */
   function demoCards(themeKey) {
     var keys = themeKey === 'all' ? ORDER : [themeKey];
+    var pick = { lunch: 0, kpop: 1, pets: 1, city: 1, hobby: 0 };
     var out = [];
     keys.forEach(function (k) {
       var t = THEMES[k];
-      var arr = themeKey === 'all' ? t.demo.slice(0, 1) : t.demo;
+      var arr = themeKey === 'all' ? [t.demo[pick[k] || 0]] : t.demo;
       arr.forEach(function (d, i) {
+        if (!d) { return; }
         var c = CITIES[d.cityKey] || CITIES.anyang;
         out.push({
-          id: 'demo-' + k + '-' + i, theme: k, name: d.name, city: d.city, cc: d.cc, country: ctry(d.cc),
+          id: 'demo-' + k + '-' + d.cityKey, theme: k, name: d.name, city: d.city, cc: d.cc, country: ctry(d.cc),
           lat: c.lat, lng: c.lng, labelPos: c.labelPos, ko: d.ko, en: d.en, hint: d.hint,
           photo: null, isDemo: true, created_at: null, cityKey: d.cityKey
         });
@@ -1822,7 +1852,7 @@
     if (!list.length) { list = ['지우', 'Ren', 'Mia', 'Leo', 'Sora']; }
     var html = '';
     list.forEach(function (n, i) {
-      html += '<span class="av" style="background:' + palette[i % palette.length] + '">' + esc(String(n).slice(0, 2)) + '</span>';
+      html += '<span class="av" style="background:' + palette[i % palette.length] + '">' + esc(String(n).charAt(0)) + '</span>';
     });
     var extra = all.length ? Math.max(0, names.length - 5) : 7;
     html += '<span class="av more">+' + extra + '</span>';
@@ -1868,8 +1898,8 @@
     var primary = isKorean(c.ko) ? c.ko : (c.en || c.ko);
     var second = isKorean(c.ko) ? c.en : c.ko;
     var open = !!state.altOpen[c.id];
-    var wide = idx % 5 === 0 && !c.photo;
-    var cls = 'card' + (c.photo ? '' : ' no-photo') + (c.mine ? ' is-mine' : '') + (wide ? ' wide' : '');
+    var wide = false;
+    var cls = 'card' + (c.photo ? '' : ' no-photo') + (c.mine ? ' is-mine' : '');
     var html = '<article class="' + cls + '" data-id="' + esc(c.id) + '">';
     html += '<div class="c-head">' +
       (c.cc ? flagMarkup(c.cc, 'flag-sm') : '') +
@@ -2107,7 +2137,7 @@
       if (realCities.length) {
         cities.innerHTML = '<span>도시</span> <b>' + realCities.slice(0, 12).map(esc).join('</b> <span class="sep">·</span> <b>') + '</b>';
       } else {
-        cities.innerHTML = '<span>도시</span> <b>아직 없음</b> <span class="sep">·</span> <span>카드가 올라오면 시시가 하나씩 늘어납니다</span>';
+        cities.innerHTML = '<span>도시</span> <b>아직 없음</b> <span class="sep">·</span> <span>카드가 올라오면 도시가 하나씩 늘어납니다</span>';
       }
     }
   }
@@ -2448,7 +2478,7 @@
 
   function bind() {
     /* 최상단 CTA · 떠 있는 버튼 · 모달 */
-    ['ctaTop', 'ctaStories', 'ctaFab', 'tickerGo'].forEach(function (id) {
+    ['ctaTop', 'ctaStories', 'ctaFab', 'tickerGo', 'tileMyTurn'].forEach(function (id) {
       var el = $(id);
       if (el) { el.addEventListener('click', function () { openCompose(state.theme); }); }
     });
