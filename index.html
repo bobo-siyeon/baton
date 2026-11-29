@@ -123,7 +123,7 @@
   .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,290px);gap:clamp(18px,3vw,40px);align-items:end}
   .hero-main .kicker{margin-bottom:clamp(14px,2vw,22px)}
   h1{
-    font-size:clamp(2.2rem,6.2vw,4.5rem);line-height:1.24;letter-spacing:-.045em;font-weight:900;
+    font-size:clamp(2.2rem,6.2vw,4.5rem);line-height:1.32;letter-spacing:-.045em;font-weight:900;
     display:flex;flex-direction:column;
   }
   h1 span{display:block}
@@ -624,7 +624,7 @@
     display:grid;place-items:center;font-size:.9rem;color:var(--ink-2);transition:.16s;background:var(--paper);
   }
   .sheet-close:hover{background:var(--ink);border-color:var(--ink);color:#fff}
-  .sheet-body{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(14px,2vw,26px);padding:clamp(14px,2vw,22px) clamp(16px,2vw,26px) clamp(18px,2.4vw,26px)}
+  .sheet-body{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(14px,2vw,26px);padding:clamp(14px,2vw,22px) clamp(16px,2vw,26px) clamp(18px,2.4vw,26px);align-items:start}
   @media (max-width:880px){ .sheet-body{grid-template-columns:1fr} }
 
   .step{margin-bottom:clamp(14px,2vw,20px)}
@@ -678,7 +678,7 @@
   /* 번역 미리보기 */
   .pv{
     background:var(--blue);color:#fff;border-radius:var(--r);padding:clamp(14px,1.8vw,20px);
-    display:flex;flex-direction:column;gap:10px;min-height:100%;
+    display:flex;flex-direction:column;gap:10px;position:sticky;top:12px;
   }
   .pv-head{display:flex;align-items:center;gap:8px}
   .pv-head .micro{color:rgba(255,255,255,.7);font-size:.56rem}
@@ -697,6 +697,15 @@
   .pv-src{margin-top:auto;padding-top:10px;border-top:1px solid rgba(255,255,255,.22);font-size:.72rem;line-height:1.55;color:rgba(255,255,255,.72)}
   .pv-hint{background:rgba(255,255,255,.1);border-radius:10px;padding:9px 11px;font-size:.72rem;line-height:1.55;color:#F0F2C9}
   .pv-hint b{display:block;font-size:.54rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:3px}
+  .pv-flow{display:flex;align-items:stretch;gap:6px;margin-top:2px}
+  .pv-flow .pv-step{
+    flex:1;text-align:center;background:rgba(255,255,255,.1);border-radius:9px;padding:7px 4px;
+    display:flex;flex-direction:column;gap:1px;
+  }
+  .pv-flow .pv-step i{font-style:normal;font-size:.5rem;font-weight:900;color:var(--lime);letter-spacing:.08em}
+  .pv-flow .pv-step b{font-size:.66rem;font-weight:900;color:#fff;line-height:1.2}
+  .pv-flow .pv-step em{font-style:normal;font-size:.54rem;color:rgba(255,255,255,.6);line-height:1.25}
+  .pv-flow .pv-arw{align-self:center;color:rgba(255,255,255,.45);font-size:.7rem}
   .pv-warn{margin-top:2px;font-size:.66rem;font-weight:700;color:#FFE08A;display:none}
   .pv-warn.on{display:block}
   .pv-note{font-size:.6rem;line-height:1.5;color:rgba(255,255,255,.55)}
@@ -1200,13 +1209,20 @@
           <p class="pv-out empty" id="pvOut">문장을 쓰면 여기에 상대 나라 말이 나타나요.</p>
           <p class="pv-src" id="pvSrc"></p>
           <div class="pv-hint"><b>Culture hint</b><span id="pvHintText">일본 학교는 급식 뒤 식판을 복도로 옮기고 우유 팩을 펴서 말려요. “다 먹고 나서 하는 일”을 적으면 답장이 빨라져요.</span></div>
+          <div class="pv-flow" aria-hidden="true">
+            <span class="pv-step"><i>1</i><b>내 문장</b><em>내 언어로 편하게</em></span>
+            <span class="pv-arw">→</span>
+            <span class="pv-step"><i>2</i><b>자동 번역</b><em>상대 나라 말로</em></span>
+            <span class="pv-arw">→</span>
+            <span class="pv-step"><i>3</i><b>친구의 답장</b><em>자기 동네 버전</em></span>
+          </div>
           <p class="pv-warn" id="pvWarn"></p>
           <p class="pv-note">번역은 무료 공개 번역 API(MyMemory)로 해요. 응답이 없으면 준비된 단어 사전으로 대신 옮깁니다. 올린 글은 한국어와 영어 두 가지로 저장돼요.</p>
         </aside>
       </div>
 
       <div class="sheet-foot">
-        <button class="btn btn-blue" type="submit" id="submitBtn">바통 이어받기 <span aria-hidden="true">↗</span></button>
+        <button class="btn btn-blue" type="submit" id="submitBtn" disabled>바통 이어받기 <span aria-hidden="true">↗</span></button>
         <button class="btn btn-line" type="button" id="cancelBtn">닫기</button>
         <p class="sheet-note">누르면 이 주제의 카드와 지도·여권에 바로 반영됩니다. 올린 글과 사진은 이 페이지를 여는 모든 사람이 볼 수 있어요.</p>
       </div>
@@ -2196,7 +2212,10 @@
     document.body.style.overflow = 'hidden';
     var hint = $('weekHint');
     if (hint) { hint.innerHTML = '이번 주 질문 · <b>' + esc(THEMES[state.composeTheme].question) + '</b>'; }
+    var sb = $('submitBtn');
+    if (sb) { sb.disabled = ((($('postText') || {}).value || '').trim().length < 5) || state.saving; }
     setTimeout(function () {
+      if (window.innerWidth < 720) { return; }
       var a = $('authorName');
       if (a) { try { a.focus({ preventScroll: true }); } catch (e) { } }
     }, 220);
